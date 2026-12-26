@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Carte Blanche | Private Pitch Advisory</title>
     <meta name="description" content="For Country GMs, Regional Leaders & Brand Presidents in Luxury and Consumer. In Asia since 2018. Working across Asia & Europe. Sessions in English or French.">
-    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Carte Blanche | Private Pitch Advisory">
     <meta property="og:description" content="For Country GMs, Regional Leaders & Brand Presidents in Luxury and Consumer. In Asia since 2018. Working across Asia & Europe. Sessions in English or French.">
@@ -17,23 +17,22 @@
     <meta name="twitter:title" content="Carte Blanche | Private Pitch Advisory">
     <meta name="twitter:description" content="For Country GMs, Regional Leaders & Brand Presidents in Luxury and Consumer. In Asia since 2018. Working across Asia & Europe. Sessions in English or French.">
     <meta name="twitter:image" content="https://carteblanche.paris/og-image.jpg?v=7">
+    <meta name="theme-color" content="#050409">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&family=Inter:wght@400;500;600;700;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-    <script>document.documentElement.classList.add('js')</script>
     <style>
-        *, *::before, *::after {
+        *,
+        *::before,
+        *::after {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
         }
-
-        /* ── TOKENS: flat ink, flat cream, gold kept for the full stops ── */
         :root {
             --ink:          #050409;
             --ink-2:        #0B0A10;
             --cream:        #F2EDE3;
-
             --t-ink:        #F2EDE3;
             --t-ink-body:   rgba(242, 237, 227, 0.86);
             --t-ink-mute:   rgba(242, 237, 227, 0.66);
@@ -43,38 +42,29 @@
             --rule-ink:     rgba(242, 237, 227, 0.14);
             --rule-cream:   rgba(26, 20, 12, 0.16);
             --edge-ink:     rgba(242, 237, 227, 0.09);
-
             --gold:         #C9A876;
             --gold-cream:   #8C7551;
-
             --sans:  'Inter', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif;
             --mono:  'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, monospace;
             --serif: 'Cormorant Garamond', Georgia, serif;
-
             --gutter:   3rem;
             --pad:      3rem;
             --gap:      14px;
             --space:    clamp(5.5rem, 9vw, 8.5rem);
-
             --label:    0.75rem;
             --label-c:  0.8125rem;
             --track:    0.12em;
-
             --fs-body:  1.0625rem;
             --fs-lead:  1.125rem;
             --fs-card:  1rem;
             --lh:       1.6;
-
             --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
-
-            /* surface-aware values: ink by default, cream surfaces override */
             --body:  var(--t-ink-body);
             --mute:  var(--t-ink-mute);
             --rule:  var(--rule-ink);
             --dot:   var(--gold);
             --focus: var(--gold);
         }
-
         .cream {
             background-color: var(--cream);
             color: var(--t-cream);
@@ -84,7 +74,6 @@
             --dot:   var(--gold-cream);
             --focus: var(--t-cream);
         }
-
         html {
             font-size: 16px;
             font-synthesis: none;
@@ -93,7 +82,6 @@
             text-size-adjust: 100%;
             -webkit-tap-highlight-color: rgba(201, 168, 118, 0.2);
         }
-
         body {
             background: var(--ink);
             color: var(--t-ink);
@@ -104,26 +92,19 @@
             -webkit-font-smoothing: antialiased;
             overflow-x: hidden;
         }
-
         img { display: block; max-width: 100%; }
-
         ::selection { background: var(--gold); color: var(--ink); }
-
         a:focus-visible {
             outline: 2px solid var(--focus);
             outline-offset: 4px;
         }
         a:focus:not(:focus-visible) { outline: none; }
-
         .dot { color: var(--dot); }
-
         .wrap {
             max-width: 1280px;
             margin: 0 auto;
             padding: 0 var(--gutter);
         }
-
-        /* ── TYPE SYSTEM ── */
         .label {
             font-family: var(--mono);
             font-size: var(--label);
@@ -133,7 +114,6 @@
             text-transform: uppercase;
             color: var(--mute);
         }
-
         .display {
             font-family: var(--sans);
             font-weight: 900;
@@ -141,10 +121,8 @@
             font-feature-settings: "case" 1;
             text-wrap: balance;
         }
-
-        p, li { text-wrap: pretty; }
-
-        /* ── NAV ── */
+        p,
+        li { text-wrap: pretty; }
         nav {
             position: fixed;
             top: 0;
@@ -158,7 +136,6 @@
             background: rgba(5, 4, 9, 0.94);
             border-bottom: 1px solid rgba(242, 237, 227, 0.08);
         }
-
         .nav-logo {
             text-decoration: none;
             display: flex;
@@ -172,9 +149,7 @@
             white-space: nowrap;
             color: var(--gold);
         }
-
         .nav-logo:focus-visible { outline-offset: 6px; }
-
         .nav-contact {
             display: inline-flex;
             align-items: center;
@@ -191,15 +166,12 @@
             text-decoration: none;
             transition: background-color 0.25s var(--ease), color 0.25s var(--ease), border-color 0.25s var(--ease);
         }
-
         .nav-contact:hover,
         .nav-contact:focus-visible {
             background: var(--cream);
             border-color: var(--cream);
             color: var(--ink);
         }
-
-        /* ── BUTTON: solid ink on cream, outline on hover ── */
         .btn {
             display: inline-flex;
             align-items: center;
@@ -217,23 +189,18 @@
             text-decoration: none;
             transition: background-color 0.25s var(--ease), color 0.25s var(--ease);
         }
-
         .btn:hover,
         .btn:focus-visible {
             background: transparent;
             color: var(--ink);
         }
-
-        /* ── HERO ── */
         .hero { padding-top: calc(77px + 2.25rem); }
-
         .hero-card {
             --split: 0.5833;
             display: grid;
             grid-template-columns: 7fr 5fr;
             min-height: clamp(560px, calc(100vh - 77px - 8.5rem), 760px);
         }
-
         .hero-left {
             background: var(--ink-2);
             border: 1px solid var(--edge-ink);
@@ -244,7 +211,6 @@
             justify-content: space-between;
             gap: 2.25rem;
         }
-
         .hero-title {
             font-size: clamp(2.75rem, calc(((min(100vw, 1280px) - 2 * var(--gutter)) * var(--split) - 2 * var(--pad)) / 6.3), 6rem);
             line-height: 0.9;
@@ -252,9 +218,7 @@
             color: var(--t-ink);
             white-space: nowrap;
         }
-
         .hero-title .gold { color: var(--gold); }
-
         .hero-promise {
             margin-top: 2rem;
             max-width: 29em;
@@ -263,24 +227,13 @@
             line-height: 1.5;
             color: var(--t-ink);
         }
-
-        .hero-for {
-            margin-top: 0.875rem;
-            max-width: 32em;
-            font-size: var(--fs-body);
-            line-height: 1.55;
-            color: var(--t-ink-body);
-        }
-
         .hero-geo,
         .hero-meta {
             padding-top: 1.125rem;
             border-top: 1px solid var(--rule);
             min-height: calc(1.125rem + 1.45em + 1px);
         }
-
         .hero-geo { color: rgba(242, 237, 227, 0.74); }
-
         .hero-right {
             border-block: 1px solid transparent;
             padding: 3rem var(--pad);
@@ -289,512 +242,44 @@
             justify-content: space-between;
             gap: 2.5rem;
         }
-
-        /* top of the cream panel: who it is for, then the Asia-to-HQ line */
-        .hero-who .hero-for {
-            margin-top: 0;
-            max-width: 23em;
-            font-size: var(--fs-lead);
-            color: var(--t-cream-body);
-        }
-
-        .hero-context {
-            max-width: 23em;
-            font-size: var(--fs-lead);
-            line-height: 1.55;
-            color: var(--t-cream);
-        }
-
-        .hero-who .hero-context { margin-top: 0.875rem; }
-
-        @media (min-width: 901px) {
-            .hero-who { padding-top: 4rem; }
-        }
-
-        /* bottom of the cream panel: the invitation, the button, the meta row */
-        .hero-act {
-            display: flex;
-            flex-direction: column;
-            gap: 2.5rem;
-        }
-
-        .hero-invite {
-            font-size: var(--fs-lead);
-            font-weight: 600;
-            line-height: 1.5;
-            color: var(--t-cream);
-        }
-
-        .hero-ask .btn { margin-top: 1.75rem; }
-
         .hero-meta {
             display: flex;
             flex-wrap: wrap;
             gap: 0.4rem 2.25rem;
         }
-
         .hero-meta span { white-space: nowrap; }
-
-        /* ── EDITORIAL BANDS: full width, flat edges ── */
-        .band {
-            position: relative;
-            overflow: hidden;
-            background: var(--ink-2);
-        }
-
-        .band img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-        }
-
-        .band-tokyo {
-            margin-top: clamp(2.5rem, 4vw, 3.5rem);
-            height: clamp(300px, 31vw, 500px);
-        }
-
-        .band-tokyo img {
-            object-position: 50% 52%;
-            filter: saturate(0.6) brightness(0.92);
-        }
-
-        /* ── CLIENT LOGOS ── */
-        .logos { padding-top: clamp(3.5rem, 6vw, 5rem); }
-
-        .logos-row {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: space-between;
-            align-items: center;
-            gap: 24px;
-            padding: 0 var(--pad);
-        }
-
         .client-logo {
             width: auto;
             max-width: 100%;
             opacity: 0.86;
         }
-        .client-logo[alt="L'Oréal"]  { height: 21px; }
+        .client-logo[alt="L'Oréal"] { height: 21px; }
         .client-logo[alt="Marriott"] { height: 45px; }
-        .client-logo[alt="P&G"]      { height: 27px; }
+        .client-logo[alt="P&G"] { height: 27px; }
         .client-logo[alt="Unilever"] { height: 49px; }
-        .client-logo[alt="Disney"]   { height: 33px; }
-        .client-logo[alt="Dole"]     { height: 36px; }
-
-        .logos-note {
-            margin-top: clamp(2.25rem, 3.5vw, 3rem);
-            text-align: center;
-            color: rgba(242, 237, 227, 0.76);
-            padding-left: var(--track);
-            text-wrap: balance;
-        }
-
-        /* ── SECTIONS ── */
+        .client-logo[alt="Disney"] { height: 33px; }
+        .client-logo[alt="Dole"] { height: 36px; }
         .sec { padding-top: var(--space); }
-
         .sec-head {
             border-top: 1px solid var(--rule);
             padding-top: 1.5rem;
             margin-bottom: clamp(2.5rem, 4.5vw, 3.75rem);
         }
-
         .tag {
             display: flex;
             align-items: baseline;
             margin-bottom: 1.5rem;
         }
-
-        .tag .idx { color: var(--t-ink-body); }
-
-        .tag .idx::after {
-            content: '/';
-            color: rgba(242, 237, 227, 0.3);
-            margin: 0 0.7em 0 0.6em;
-        }
-
         .sec-title {
             font-size: clamp(2.5rem, 5vw, 4.5rem);
             line-height: 0.92;
             letter-spacing: -0.04em;
             color: var(--t-ink);
         }
-
-        .sec-head.is-partner .sec-title {
-            font-size: clamp(3rem, 7.2vw, 6.5rem);
-            line-height: 0.88;
-        }
-
-        /* ── CARDS ── */
-        .grid-2 {
-            display: grid;
-            grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-            gap: var(--gap);
-        }
-
-        .card {
-            padding: var(--pad);
-            display: flex;
-            flex-direction: column;
-        }
-
-        .card.ink {
-            background: var(--ink-2);
-            border: 1px solid var(--edge-ink);
-        }
-
-        .card-label {
-            display: flex;
-            justify-content: space-between;
-            gap: 1rem;
-            padding-bottom: 1rem;
-            border-bottom: 1px solid var(--rule);
-            margin-bottom: 2rem;
-        }
-
-        .card-label > span:last-child { margin-right: calc(var(--track) * -1); }
-
-        .card-title {
-            font-size: clamp(1.875rem, 2.8vw, 2.5rem);
-            line-height: 0.95;
-            letter-spacing: -0.035em;
-            margin-bottom: 2rem;
-        }
-
-        /* the situations: a plain ruled list */
-        .sit-list { list-style: none; }
-
-        .sit-list li {
-            padding: 1.05rem 0;
-            border-bottom: 1px solid var(--rule);
-            font-size: var(--fs-body);
-            font-weight: 500;
-            line-height: 1.45;
-            color: var(--t-cream);
-        }
-
-        .sit-list li:first-child { border-top: 1px solid var(--rule); }
-
-        /* the terms: three forms spread down the card */
-        .terms-list {
-            flex: 1;
-            display: flex;
-            flex-direction: column;
-            justify-content: space-evenly;
-            gap: 1.5rem;
-            margin-bottom: 2rem;
-        }
-
-        .term-name {
-            font-size: var(--fs-body);
-            font-weight: 600;
-            line-height: 1.4;
-            color: var(--t-ink);
-            margin-bottom: 0.375rem;
-        }
-
-        .term-line {
-            font-size: var(--fs-card);
-            line-height: 1.6;
-            color: var(--body);
-        }
-
-        .terms-note {
-            padding-top: 1.25rem;
-            border-top: 1px solid var(--rule);
-            font-size: var(--fs-card);
-            line-height: 1.6;
-            color: var(--body);
-        }
-
-        /* ── TESTIMONIAL BANDS: the image carries the subject, the quote sits in its shadow ── */
-        .quote-band {
-            position: relative;
-            overflow: hidden;
-            margin-top: var(--space);
-            min-height: clamp(540px, 46vw, 720px);
-            display: flex;
-            align-items: center;
-            background: var(--ink);
-        }
-
-        .quote-band > img {
-            position: absolute;
-            inset: 0;
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            object-position: var(--pos, 50% 50%);
-        }
-
-        .quote-band::after {
-            content: '';
-            position: absolute;
-            inset: 0;
-            background: linear-gradient(90deg, rgba(5, 4, 9, 0.9) 0%, rgba(5, 4, 9, 0.84) 30%, rgba(5, 4, 9, 0.5) 50%, rgba(5, 4, 9, 0.12) 66%, rgba(5, 4, 9, 0) 78%);
-            pointer-events: none;
-        }
-
-        .qb-jacket { --pos: 60% 58%; --pos-m: 62% 55%; }
-        .qb-material { --pos: 58% 40%; --pos-m: 66% 40%; }
-        .sig-rules .sig-list li { grid-template-columns: minmax(0, 15rem) minmax(0, 1fr); }
-        @media (max-width: 900px) { .sig-rules .sig-list li { grid-template-columns: 1fr; } }
-
-        /* testimonial 2: type alone on flat ink, no photo */
-        .qb-glass { min-height: 0; }
-        .qb-glass::after { display: none; }
-
-        .qb-inner {
-            position: relative;
-            z-index: 1;
-            width: 100%;
-            padding-block: clamp(4rem, 7vw, 6rem);
-        }
-
-        .qb-fig { max-width: min(38rem, 52%); }
-
-        .qb-fig .label { margin-bottom: clamp(1.75rem, 3vw, 2.5rem); color: rgba(242, 237, 227, 0.72); }
-
-        .quote-text {
-            font-family: var(--serif);
-            font-weight: 500;
-            font-style: normal;
-            font-size: clamp(1.875rem, 2.9vw, 2.75rem);
-            line-height: 1.18;
-            color: var(--t-ink);
-            font-variant-ligatures: no-common-ligatures;
-            text-indent: -0.5em;
-            text-wrap: pretty;
-        }
-
-        .quote-by {
-            display: flex;
-            align-items: center;
-            gap: 1rem;
-            margin-top: clamp(2rem, 3.5vw, 2.75rem);
-            color: rgba(242, 237, 227, 0.86);
-            text-wrap: balance;
-        }
-
-        .quote-by::before {
-            content: '';
-            width: 32px;
-            height: 1px;
-            flex: none;
-            background: rgba(242, 237, 227, 0.4);
-        }
-
-        /* ── SIGNATURE TEST: no card, a hairline between items ── */
-        .sig {
-            display: grid;
-            grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
-            gap: clamp(2.5rem, 5vw, 5rem);
-            align-items: start;
-        }
-
-        .sig-intro {
-            max-width: 21em;
-            font-size: clamp(1.25rem, 1.75vw, 1.5rem);
-            font-weight: 500;
-            line-height: 1.42;
-            color: var(--t-ink);
-        }
-
-        .sig-list {
-            list-style: none;
-            border-top: 1px solid var(--rule);
-        }
-
-        .sig-list li {
-            display: grid;
-            grid-template-columns: minmax(0, 11.5rem) minmax(0, 1fr);
-            column-gap: 1.75rem;
-            row-gap: 0.4rem;
-            align-items: baseline;
-            padding: 1.4rem 0;
-            border-bottom: 1px solid var(--rule);
-        }
-
-        .sig-name {
-            font-size: 1.0625rem;
-            line-height: 1.3;
-            letter-spacing: -0.01em;
-        }
-
-        .sig-text {
-            font-size: var(--fs-body);
-            line-height: 1.6;
-            color: var(--body);
-        }
-
-        /* ── CASES: plain columns, no frames, four labelled beats, rows aligned across ── */
-        .cases {
-            display: grid;
-            grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-            column-gap: clamp(2rem, 4vw, 3.5rem);
-        }
-
-        .case {
-            padding: 1.5rem 0 0;
-            border-top: 1px solid var(--rule);
-            display: grid;
-            grid-row: span 5;
-            grid-template-rows: subgrid;
-            row-gap: 0;
-        }
-
-        .case-num { margin-bottom: 1.25rem; }
-
-        .case-title {
-            font-size: clamp(1.625rem, 2.3vw, 2.125rem);
-            line-height: 0.98;
-            letter-spacing: -0.03em;
-            margin-bottom: 2rem;
-        }
-
-        .beat {
-            padding: 1.1rem 0 1.2rem;
-            border-top: 1px solid var(--rule);
-        }
-
-        .beat .label {
-            display: block;
-            font-size: var(--label-c);
-            margin-bottom: 0.4rem;
-        }
-
-        .beat-text {
-            font-size: var(--fs-body);
-            line-height: 1.55;
-            color: var(--body);
-        }
-
-        .beat.is-after .beat-text {
-            font-weight: 600;
-            color: var(--t-ink);
-        }
-
-        /* a single case on the page: label and title left, the beats right, as in the Signature Test */
-        @media (min-width: 901px) {
-            .case:only-child {
-                grid-column: 1 / -1;
-                grid-row: auto;
-                grid-template-rows: none;
-                grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
-                column-gap: clamp(2.5rem, 5vw, 5rem);
-                align-items: start;
-            }
-
-            .case:only-child > .case-head { grid-column: 1; grid-row: 1 / span 4; }
-            .case:only-child > .beat { grid-column: 2; }
-
-            .case:only-child > .beat:first-of-type {
-                padding-top: 0;
-                border-top: 0;
-            }
-        }
-
-        /* ── PROTOCOL ── */
-        .protocol {
-            display: grid;
-            grid-template-columns: repeat(3, minmax(0, 1fr));
-            gap: var(--gap);
-        }
-
-        .phase {
-            background: var(--ink-2);
-            border: 1px solid var(--edge-ink);
-            padding: 2.25rem 2.25rem 2.5rem;
-            display: flex;
-            flex-direction: column;
-        }
-
-        .phase.cream {
-            background: var(--cream);
-            border-color: transparent;
-        }
-
-        .phase-num {
-            padding-bottom: 1rem;
-            border-bottom: 1px solid var(--rule);
-            margin-bottom: 1.5rem;
-        }
-
-        .phase-name {
-            font-size: 1.375rem;
-            line-height: 1.06;
-            letter-spacing: -0.025em;
-            min-height: 2.12em;
-            margin-bottom: 1rem;
-        }
-
-        .phase-line {
-            font-size: var(--fs-card);
-            line-height: 1.6;
-            color: var(--body);
-        }
-
-        .phase-out {
-            margin-top: auto;
-            padding-top: 1.5rem;
-        }
-
-        .phase-out p {
-            padding-top: 1rem;
-            border-top: 1px solid var(--rule);
-            font-size: var(--fs-card);
-            line-height: 1.6;
-            color: var(--t-ink);
-        }
-
-        .phase-out .label {
-            font-size: var(--label-c);
-            margin-right: 0.3em;
-        }
-
-        .phase.cream .phase-name { color: var(--t-cream); }
-        .phase.cream .phase-line { color: var(--t-cream); font-size: var(--fs-body); }
-
-        /* ── PRINCIPLES ── */
-        .principles {
-            display: grid;
-            grid-template-columns: repeat(4, minmax(0, 1fr));
-            column-gap: clamp(1.75rem, 3vw, 3rem);
-        }
-
-        @media (min-width: 901px) and (max-width: 1180px) {
-            .principles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-        }
-
-        .principle {
-            display: grid;
-            grid-row: span 2;
-            grid-template-rows: subgrid;
-            row-gap: 0;
-            border-top: 1px solid var(--rule);
-            padding-top: 1.5rem;
-        }
-
-        .principle-name {
-            font-size: clamp(1.375rem, 1.9vw, 1.75rem);
-            line-height: 1.04;
-            letter-spacing: -0.03em;
-            margin-bottom: 1rem;
-        }
-
-        .principle-line {
-            max-width: 22em;
-            font-size: var(--fs-body);
-            line-height: 1.6;
-            color: var(--body);
-        }
-
-        /* ── PARTNER ── */
         .about {
             display: grid;
             grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
         }
-
         .about-left {
             padding: 3.25rem var(--pad);
             display: flex;
@@ -802,7 +287,6 @@
             justify-content: space-between;
             gap: 2.5rem;
         }
-
         .about-photo {
             width: 100%;
             max-width: 360px;
@@ -812,14 +296,6 @@
             object-position: 50% 30%;
             filter: grayscale(1) sepia(0.1) contrast(1.03);
         }
-
-        .about-stat {
-            margin-bottom: 2rem;
-            font-size: clamp(1.5rem, 2.7vw, 2.5rem);
-            line-height: 0.95;
-            letter-spacing: -0.035em;
-        }
-
         .about-right {
             padding: 3.25rem var(--pad);
             border-left: 1px solid var(--rule);
@@ -827,41 +303,31 @@
             flex-direction: column;
             justify-content: space-between;
         }
-
         .about-text {
             max-width: 30em;
             font-size: var(--fs-body);
             line-height: 1.65;
             color: var(--body);
         }
-
         .about-text + .about-text { margin-top: 1.1rem; }
-
         .about-base {
             margin-top: 2.25rem;
             padding-top: 1.5rem;
             border-top: 1px solid var(--rule);
         }
-
         .about-base .label { margin-bottom: 0.6rem; }
-
-        /* ── CONTACT ── */
         #contact { scroll-margin-top: 6rem; }
-
         .contact {
             padding: clamp(4.5rem, 8vw, 7rem) var(--pad);
             text-align: center;
         }
-
         .nw { white-space: nowrap; }
-
         .contact-title {
             font-size: clamp(2.5rem, 5.2vw, 4.5rem);
             line-height: 0.92;
             letter-spacing: -0.04em;
             margin-bottom: 1.75rem;
         }
-
         .contact-text {
             max-width: 29em;
             margin: 0 auto 2.5rem;
@@ -869,14 +335,11 @@
             line-height: 1.6;
             color: var(--body);
         }
-
         .contact .btn {
             min-height: 60px;
             padding: 0 2.5rem;
             font-size: 1.0625rem;
         }
-
-        /* ── FOOTER ── */
         .footer {
             display: flex;
             justify-content: space-between;
@@ -886,171 +349,72 @@
             padding: 1.75rem 0 calc(2.25rem + env(safe-area-inset-bottom));
             border-top: 1px solid var(--rule);
         }
-
         .footer .label { text-wrap: balance; }
-
-        /* ── MOTION: fade and a 12px rise, only when motion is welcome ── */
-        @media (prefers-reduced-motion: no-preference) {
-            .js .reveal {
-                opacity: 0;
-                translate: 0 12px;
-                transition: opacity 0.9s var(--ease) var(--d, 0s), translate 0.9s var(--ease) var(--d, 0s);
-            }
-
-            .js .reveal.visible {
-                opacity: 1;
-                translate: none;
-            }
-
-            .js .hero-card.reveal,
-            .js .band.reveal { translate: none; }
-        }
-
         @media (prefers-reduced-motion: reduce) {
             html { scroll-behavior: auto; }
-            *, *::before, *::after { transition: none !important; }
+            *,
+            *::before,
+            *::after { transition: none !important; }
         }
-
-        /* ── RESPONSIVE ── */
         @media (min-width: 901px) and (max-width: 1180px) {
             .hero-geo,
             .hero-meta { min-height: calc(1.125rem + 2.9em + 1px); }
         }
-
         @media (max-width: 1100px) {
             .hero-card {
                 --split: 0.5;
                 grid-template-columns: 1fr 1fr;
             }
-
-            .protocol { grid-template-columns: repeat(2, minmax(0, 1fr)); }
         }
-
-        @media (min-width: 1025px) {
-            .sig-intro {
-                position: sticky;
-                top: 7.5rem;
-            }
-        }
-
         @media (max-width: 1024px) {
-            .client-logo[alt="L'Oréal"]  { height: 18px; }
+            .client-logo[alt="L'Oréal"] { height: 18px; }
             .client-logo[alt="Marriott"] { height: 40px; }
-            .client-logo[alt="P&G"]      { height: 24px; }
+            .client-logo[alt="P&G"] { height: 24px; }
             .client-logo[alt="Unilever"] { height: 43px; }
-            .client-logo[alt="Disney"]   { height: 29px; }
-            .client-logo[alt="Dole"]     { height: 32px; }
-
-            .sig { grid-template-columns: 1fr; gap: 2.25rem; }
-            .sig-intro { max-width: 30em; }
+            .client-logo[alt="Disney"] { height: 29px; }
+            .client-logo[alt="Dole"] { height: 32px; }
         }
-
         @media (max-width: 900px) {
             :root {
                 --gutter: 1.5rem;
                 --pad: 2.25rem;
             }
-
             nav { padding: 1rem 1.5rem; }
-
             .hero { padding-top: calc(77px + 1.5rem); }
-
             .hero-card,
-            .grid-2,
-            .cases,
-            .principles,
             .about { grid-template-columns: minmax(0, 1fr); }
-
             .hero-card { min-height: 0; }
-
             .hero-left {
                 border-right: 1px solid var(--edge-ink);
                 border-bottom: 0;
             }
-
             .hero-title { font-size: clamp(2.75rem, 9vw, 4.5rem); }
-
             .hero-geo,
             .hero-meta { min-height: 0; }
-
-            .hero-right,
-            .hero-act { gap: 2rem; }
-
-            .grid-2 { gap: 10px; }
-
-            .case + .case { margin-top: 3rem; }
-
-            .principle { grid-row: auto; grid-template-rows: none; }
-            .principle + .principle { margin-top: 2.5rem; }
-
+            .hero-right { gap: 2rem; }
             .about-right {
                 border-left: 0;
                 border-top: 1px solid var(--rule);
             }
-
             .about-photo { max-width: 300px; }
-
             .footer {
                 flex-direction: column;
                 align-items: flex-start;
                 gap: 0.75rem;
             }
         }
-
-        /* testimonial bands on phones: the image above, the quote on flat ink */
-        @media (max-width: 760px) {
-            .quote-band {
-                display: block;
-                min-height: 0;
-            }
-
-            .quote-band > img {
-                position: relative;
-                height: auto;
-                aspect-ratio: 4 / 3;
-                object-position: var(--pos-m, 80% 50%);
-            }
-
-            .quote-band::after { display: none; }
-
-            .qb-inner { padding-block: 2.5rem 0; }
-
-            .qb-fig { max-width: none; }
-
-            .band-tokyo {
-                height: auto;
-                aspect-ratio: 4 / 3;
-            }
-
-            .band-tokyo img { object-position: 70% 50%; }
-        }
-
         @media (max-width: 768px) {
-            .logos { padding-top: 3rem; }
-            .logos-row {
-                display: grid;
-                grid-template-columns: repeat(3, minmax(0, 1fr));
-                gap: 30px 16px;
-                place-items: center;
-                padding: 0;
-            }
             .client-logo {
                 min-width: 0;
                 object-fit: contain;
             }
-            .client-logo[alt="L'Oréal"]  { height: 15px; }
+            .client-logo[alt="L'Oréal"] { height: 15px; }
             .client-logo[alt="Marriott"] { height: 35px; }
-            .client-logo[alt="P&G"]      { height: 21px; }
+            .client-logo[alt="P&G"] { height: 21px; }
             .client-logo[alt="Unilever"] { height: 38px; }
-            .client-logo[alt="Disney"]   { height: 27px; }
-            .client-logo[alt="Dole"]     { height: 30px; }
+            .client-logo[alt="Disney"] { height: 27px; }
+            .client-logo[alt="Dole"] { height: 30px; }
         }
-
-        @media (max-width: 640px) {
-            .protocol { grid-template-columns: minmax(0, 1fr); gap: 10px; }
-            .phase-name { min-height: 0; }
-        }
-
         @media (max-width: 600px) {
             :root {
                 --gutter: 1.25rem;
@@ -1058,724 +422,933 @@
                 --space: 4.75rem;
                 --fs-body: 1.0625rem;
             }
-
             nav { padding: 0.875rem 1.25rem; }
-
             .hero { padding-top: calc(72px + 0.75rem); }
-
             .hero-left,
             .hero-right { padding: 1.75rem var(--pad); }
-
             .hero-left { gap: 1rem; }
-
-            /* the footer repeats the cities; the hero keeps the line and the button higher */
             .hero-geo { display: none; }
-
             .hero-promise {
                 margin-top: 1.25rem;
                 font-size: 1.0625rem;
             }
-
-            .hero-who .hero-for,
-            .hero-context,
-            .hero-invite { font-size: 1.0625rem; }
-
-            .hero-ask .btn {
-                display: flex;
-                margin-top: 1rem;
-            }
-
             .hero-right { gap: 1.25rem; }
-            .hero-act { gap: 1.75rem; }
-
             .hero-meta { gap: 0.4rem 1.75rem; }
-
-            .card,
             .about-left,
             .about-right { padding: 2.25rem var(--pad); }
-
-            .phase { padding: 2rem var(--pad) 2.25rem; }
-
             .sec-head { padding-top: 1.25rem; }
-
             .tag { margin-bottom: 1.25rem; }
-
-            /* display heads sized to keep their composed lines down to 320 */
             .sec-title { font-size: min(2.5rem, calc((100vw - 40px) / 9.3)); }
-            .sec-head.is-partner .sec-title { font-size: min(3.5rem, calc(15.6vw - 8px)); }
-            .card-title { font-size: min(1.875rem, calc((100vw - 2 * var(--gutter) - 2 * var(--pad) - 2px) / 8.9)); }
-            .case-title { font-size: min(1.625rem, calc((100vw - 2 * var(--gutter) - 2 * var(--pad)) / 10.1)); }
-            .about-stat { font-size: min(1.875rem, calc((100vw - 2 * var(--gutter) - 2 * var(--pad)) / 11.2)); }
             .contact-title { font-size: min(2.25rem, calc((100vw - 2 * var(--gutter) - 2 * var(--pad)) / 10)); }
-            .contact-title br { display: none; }
-
-            .phase-name,
-            .principle-name { font-size: 1.375rem; }
-
-            .sig-list li {
-                grid-template-columns: minmax(0, 1fr);
-                padding: 1.25rem 0;
-            }
-
-            .quote-text {
-                font-size: clamp(1.75rem, 7.4vw, 2rem);
-                text-indent: 0;
-            }
-
-            .logos-note,
             .footer .label { letter-spacing: 0.1em; }
-
             .contact { padding: 3.75rem var(--pad); }
-
             .contact .btn {
                 display: flex;
                 padding: 0 1rem;
                 font-size: 1rem;
             }
         }
-
         @media (max-width: 400px) {
             .nav-logo { font-size: 1.25rem; }
             .nav-contact { padding: 0 1rem 0 calc(1rem + 0.14em); }
             .hero-title { font-size: min(3rem, calc((100vw - 2 * var(--gutter) - 2 * var(--pad) - 2px) / 6.3)); }
         }
-    
-        /* ── LINE BREAKS: balanced headings, no orphans in text ── */
-        h1, h2, h3, h4, .sig-intro, .hero-promise, .hero-context, .case-title { text-wrap: balance; }
-        p, li, figcaption, blockquote p, .beat-text, .term-line { text-wrap: pretty; }
+        h1,
+        h2,
+        h3,
+        .hero-promise { text-wrap: balance; }
+        p,
+        li,
+        figcaption,
+        blockquote p { text-wrap: pretty; }
         @media (max-width: 600px) {
             .contact-title { font-size: min(2rem, calc((100vw - 2 * var(--gutter) - 2 * var(--pad)) / 9.4)); }
-            .contact-title br { display: inline; }
         }
-
-        /* ── HERO HOOK (Sofian's 4 lines, restored) ── */
-        .hero-hook p {
-            font-size: clamp(1rem, 1.15vw, 1.0625rem);
-            line-height: 1.62;
-            color: #1A140C;
-            max-width: 27em;
-            text-wrap: pretty;
+        :root {
+            --label:   0.8125rem;
+            --fs-body: 1.125rem;
+            --fs-card: 1.125rem;
         }
-        .hero-hook p + p { margin-top: 1rem; }
-        .hero-hook .hook-last { font-weight: 600; }
-        .hero-act { display: flex; flex-direction: column; align-items: flex-start; gap: 1.75rem; }
-
-        /* ── TESTIMONIALS: one phrase per line on desktop, natural flow on small screens ── */
-        .quote-text .ql { display: block; }
-        @media (min-width: 901px) { .qb-fig { max-width: min(42rem, 58%); } }
-        @media (max-width: 900px) { .qb-fig { max-width: none; } }
-        .hero-hook .hl { display: block; }
-
-        /* ── THE AUDIENCE BAND: logos set on the room they come from ── */
-        .band-audience {
-            margin-top: clamp(2.5rem, 4vw, 3.5rem);
-            height: clamp(440px, 44vw, 700px);
-        }
-        .band-audience img { object-position: 50% 30%; filter: saturate(0.85); }
-        .band-logos {
-            position: absolute;
-            left: 0; right: 0; bottom: 0;
-            padding: clamp(1.4rem, 2.2vw, 2rem) var(--pad) clamp(1rem, 1.6vw, 1.4rem);
-            background: linear-gradient(to bottom, rgba(5, 4, 9, 0.55) 0%, rgba(5, 4, 9, 0.78) 45%, rgba(5, 4, 9, 0.86) 100%);
-            -webkit-backdrop-filter: blur(6px);
-            backdrop-filter: blur(6px);
-            border-top: 1px solid rgba(242, 237, 227, 0.1);
-        }
-        .band-logos .logos-row { max-width: 1184px; margin: 0 auto; padding: 0; }
-        .band-logos .client-logo { opacity: 0.92; width: auto; object-fit: contain; }
-        .band-logos .logos-note { margin-top: clamp(0.9rem, 1.4vw, 1.25rem); }
-        /* ≤900: the whole room in width, logos on their own strip below it, in one line */
-        @media (max-width: 900px) {
-            .band-audience { height: auto; }
-            .band-audience > img { display: block; height: auto; aspect-ratio: 21 / 9; object-position: 50% 42%; }
-            .band-logos {
-                position: static;
-                background: none;
-                -webkit-backdrop-filter: none;
-                backdrop-filter: none;
-                padding: clamp(1.15rem, 3.8vw, 1.7rem) var(--pad) clamp(0.95rem, 3.2vw, 1.4rem);
-                --u: clamp(9px, 2.9vw, 17px);
-            }
-            .band-logos .logos-row {
-                display: flex;
-                flex-wrap: nowrap;
-                justify-content: space-between;
-                align-items: center;
-                gap: 8px;
-            }
-            .band-logos .client-logo { min-width: 0; }
-            .band-logos .client-logo[alt="L'Oréal"]  { height: var(--u); }
-            .band-logos .client-logo[alt="Marriott"] { height: calc(var(--u) * 2.4); }
-            .band-logos .client-logo[alt="P&G"]      { height: calc(var(--u) * 1.36); }
-            .band-logos .client-logo[alt="Unilever"] { height: calc(var(--u) * 2.56); }
-            .band-logos .client-logo[alt="Disney"]   { height: calc(var(--u) * 1.72); }
-            .band-logos .client-logo[alt="Dole"]     { height: calc(var(--u) * 1.92); }
-        }
-
-        /* ball sits mid-frame: on desktop slide the plate right so the quote keeps its dark side */
-        @media (min-width: 901px) {
-            .qb-material > img {
-                left: 27%;
-                width: 73%;
-                -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 24%);
-                mask-image: linear-gradient(to right, transparent 0%, #000 24%);
-            }
-            .qb-jacket > img {
-                left: 22%;
-                width: 78%;
-                -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 22%);
-                mask-image: linear-gradient(to right, transparent 0%, #000 22%);
-            }
-        }
-
-        /* ── RULE EXAMPLES: the line as said, the line as remembered ── */
-        .sig-ex {
-            grid-column: 2;
-            margin-top: 0.6rem;
-            font-family: var(--serif);
-            font-size: 1.125rem;
-            line-height: 1.4;
-            color: var(--t-ink);
-        }
-        .sig-ex .ql { display: block; }
-        .sig-ex .ql + .ql { color: rgba(242, 237, 227, 0.62); font-family: var(--sans); font-size: 0.9375rem; margin-top: 0.2rem; }
-        @media (max-width: 900px) { .sig-ex { grid-column: 1; } }
-
-        /* ── TESTIMONIALS: type alone on flat ink ── */
-        .qb-plain { min-height: 0; }
-        .qb-plain::after { display: none; }
-        .qb-plain .qb-inner { padding-block: clamp(4.5rem, 8vw, 7rem); }
-
-        /* ── 04 SIGNATURE TEST, LAYOUT B: the verdict sentence opens, six numbered rules follow ── */
-        .rules-B .sec-head { margin-bottom: clamp(1.75rem, 2.6vw, 2.25rem); }
-
-        .rules-B .sec-title {
-            font-size: clamp(1.375rem, 1.9vw, 1.75rem);
-            line-height: 1.05;
-            letter-spacing: -0.025em;
-        }
-
-        .rules-B .rb-verdict {
-            font-family: var(--sans);
-            font-weight: 900;
-            font-size: clamp(2.25rem, 3.9vw, 3.5rem);
-            line-height: 1.04;
-            letter-spacing: -0.035em;
-            color: var(--t-ink);
-            text-wrap: balance;
-            margin-bottom: clamp(3.5rem, 6.5vw, 6rem);
-        }
-
-        .rules-B .rb-vl { display: block; }
-
-        .rules-B .rb-list {
-            list-style: none;
-            display: grid;
-            grid-template-columns: repeat(2, minmax(0, 1fr));
-            column-gap: clamp(2.5rem, 5vw, 5rem);
-        }
-
-        .rules-B .rb-rule {
-            display: grid;
-            grid-template-columns: 3.25rem minmax(0, 1fr);
-            grid-row: span 3;
-            grid-template-rows: subgrid;
-            row-gap: 0;
-            border-top: 1px solid var(--rule);
-            padding: 1.75rem 0 2.75rem;
-        }
-
-        .rules-B .rb-num {
-            grid-column: 1;
-            grid-row: 1;
-            align-self: baseline;
-            font-family: var(--mono);
-            font-size: var(--label);
-            font-weight: 500;
-            letter-spacing: var(--track);
-            color: var(--mute);
-        }
-
-        .rules-B .rb-name {
-            grid-column: 2;
-            grid-row: 1;
-            align-self: baseline;
-            font-family: var(--sans);
-            font-weight: 700;
-            font-size: clamp(1.25rem, 1.65vw, 1.5rem);
-            line-height: 1.2;
-            letter-spacing: -0.02em;
-            color: var(--t-ink);
-        }
-
-        .rules-B .rb-line {
-            grid-column: 2;
-            grid-row: 2;
-            margin-top: 0.75rem;
-            font-size: var(--fs-body);
-            line-height: 1.6;
-            color: var(--body);
-        }
-
-        .rules-B .ph { display: block; }
-
-        .rules-B .rb-ex {
-            grid-column: 2;
-            grid-row: 3;
-            margin-top: 1.5rem;
-            display: grid;
-            grid-template-columns: 10.25rem minmax(0, 1fr);
-            column-gap: 1rem;
-            row-gap: 0.4rem;
-            align-items: baseline;
-        }
-
-        .rules-B .rb-ex dt {
-            font-family: var(--mono);
-            font-size: 0.6875rem;
-            font-weight: 500;
-            letter-spacing: var(--track);
-            line-height: 1.4;
-            text-transform: uppercase;
-            color: var(--mute);
-        }
-
-        .rules-B .rb-ex dd {
-            font-family: var(--serif);
-            font-weight: 500;
-            font-style: normal;
-            font-size: 1.375rem;
-            line-height: 1.3;
-            color: var(--t-ink);
-        }
-
-        .rules-B .rb-key {
+        .ph { display: block; }
+        .gold { color: var(--gold); }
+        .key {
             text-decoration-line: underline;
             text-decoration-color: var(--gold);
+            text-decoration-thickness: 2px;
+            text-underline-offset: 0.14em;
+        }
+        button:focus-visible { outline: 2px solid var(--focus); outline-offset: 4px; }
+        .tlink {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.6em;
+            min-height: 44px;
+            font-size: 1rem;
+            font-weight: 600;
+            line-height: 1.3;
+            color: inherit;
+            text-decoration: none;
+        }
+        .tlink span {
+            text-decoration: underline;
+            text-decoration-color: var(--dot);
             text-decoration-thickness: 1px;
-            text-underline-offset: 0.2em;
+            text-underline-offset: 0.35em;
+            transition: text-decoration-color 0.25s var(--ease);
         }
-
-        /* two narrow columns: the label sits above its line */
-        @media (min-width: 901px) and (max-width: 1180px) {
-            .rules-B .rb-ex { grid-template-columns: minmax(0, 1fr); row-gap: 0.2rem; }
-            .rules-B .rb-ex dd + dt { margin-top: 0.75rem; }
+        .tlink:hover span { text-decoration-color: currentColor; }
+        .tlink svg { width: 1em; height: 1em; flex: none; }
+        .mid-go { margin-top: clamp(1.75rem, 2.8vw, 2.25rem); }
+        .mid-go .tlink { color: var(--t-ink); }
+        .nav-links { display: flex; gap: 2.25rem; margin: 0 2.25rem 0 auto; }
+        .nav-link {
+            display: inline-flex;
+            align-items: center;
+            min-height: 44px;
+            font-family: var(--mono);
+            font-size: 0.75rem;
+            font-weight: 500;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            white-space: nowrap;
+            color: var(--t-ink);
+            text-decoration: none;
+            transition: color 0.25s var(--ease);
         }
-
-        @media (max-width: 900px) {
-            .rules-B .rb-list { grid-template-columns: minmax(0, 1fr); }
-            .rules-B .rb-rule { grid-row: auto; grid-template-rows: none; }
-        }
-
-        @media (max-width: 600px) {
-            .rules-B .sec-title { font-size: min(1.5rem, calc((100vw - 40px) / 14.5)); }
-
-            .rules-B .rb-verdict {
-                font-size: min(2.5rem, calc((100vw - 40px) / 8.6));
-                line-height: 1.06;
-                margin-bottom: 3rem;
+        .nav-link:hover,
+        .nav-link[aria-current="page"] { color: var(--gold); }
+        .nav-contact { font-size: 0.75rem; }
+        @media (max-width: 720px) {
+            .nav-links {
+                position: absolute;
+                z-index: -1;
+                top: 100%;
+                left: 0;
+                right: 0;
+                gap: 0;
+                margin: 0;
+                background: rgba(5, 4, 9, 0.94);
+                border-bottom: 1px solid rgba(242, 237, 227, 0.08);
+                transition: translate 0.3s var(--ease), opacity 0.2s var(--ease);
             }
-
-            .rules-B .rb-rule {
-                grid-template-columns: 2.25rem minmax(0, 1fr);
-                padding: 1.5rem 0 2rem;
-            }
-
-            .rules-B .rb-name { font-size: 1.3125rem; }
-
-            .rules-B .rb-line { margin-top: 0.6rem; }
-
-            .rules-B .rb-ex {
-                grid-template-columns: minmax(0, 1fr);
-                margin-top: 1.25rem;
-                row-gap: 0.2rem;
-            }
-
-            .rules-B .rb-ex dd + dt { margin-top: 0.75rem; }
+            .nav-link { flex: 1; justify-content: center; }
+            .nav-link + .nav-link { border-left: 1px solid rgba(242, 237, 227, 0.08); }
+            nav.is-away:not(:focus-within) .nav-links { translate: 0 -100%; opacity: 0; pointer-events: none; }
+            .hero { padding-top: calc(72px + 44px + 0.75rem); }
         }
-
-        /* ── TESTIMONIALS CENTRED (no image): one phrase per centred line ── */
-        .qb-plain .qb-fig { margin-inline: auto; max-width: 46rem; text-align: center; }
-        .qb-plain .quote-text { text-indent: 0; }
-        .qb-plain .quote-by { flex-direction: column; justify-content: center; gap: 0.3rem; text-align: center; }
-        .qb-plain .quote-by::before { margin-bottom: 0.9rem; }
-
-        @media (max-width: 600px) {
-            .qb-plain .quote-text { font-size: clamp(1.375rem, 6.1vw, 1.875rem); line-height: 1.22; }
+        .hero-by { display: flex; align-items: center; gap: 1.25rem; }
+        .hero-face {
+            flex: none;
+            width: 76px;
+            height: 92px;
+            object-fit: cover;
+            object-position: 52% 30%;
+            filter: grayscale(1) sepia(0.1) contrast(1.03);
         }
-
-        /* ── TESTIMONIALS: one sentence per centred line, tighter band ── */
-        .qb-plain { margin-top: clamp(3rem, 5vw, 4.25rem); }
-        .qb-plain .qb-inner { padding-block: clamp(2.25rem, 4vw, 3.25rem); }
-        .qb-plain .qb-fig { max-width: min(64rem, 100%); }
-        .qb-plain .quote-text { font-size: clamp(1.75rem, 2.55vw, 2.375rem); line-height: 1.24; }
-        .qb-plain .qb-fig .label { margin-bottom: clamp(1.25rem, 2vw, 1.75rem); }
-        .qb-plain .quote-by { margin-top: clamp(1.5rem, 2.5vw, 2rem); }
-
-        .quote-text .qs { display: inline; }
-        @media (max-width: 600px) { .quote-text .qs { display: block; } }
-
-        /* ── STRAIGHT TALK. OFF THE RECORD.: a candid adviser outside the line, right after the logos ── */
-        .stance-grid {
-            display: grid;
-            grid-template-columns: repeat(4, minmax(0, 1fr));
-            column-gap: clamp(1.75rem, 3vw, 3rem);
-            align-items: start;
-            border-top: 1px solid var(--rule);
+        .hero-offer { display: block; color: var(--gold); }
+        .hero-name {
+            display: block;
+            margin-top: 0.3rem;
+            font-size: 1.3125rem;
+            font-weight: 600;
+            line-height: 1.25;
+            letter-spacing: -0.015em;
+            color: var(--t-ink);
+        }
+        .hero-left { gap: 2rem; }
+        .hero-meta { justify-content: space-between; gap: 0.4rem 1rem; }
+        @media (min-width: 601px) {
+            .hero-geo { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.4rem 1rem; }
+        }
+        @media (min-width: 601px) {
+            .hero-meta .on-phone { display: none; }
+        }
+        @media (max-width: 340px) {
+            .hero-meta .on-phone { white-space: normal; }
+            .btn { text-align: center; }
+        }
+        .hero-promise { max-width: 25em; }
+        .w-leaders .hero-promise { max-width: 27.5em; }
+        .hero-prep { margin-top: 0.875rem; font-size: 1rem; font-weight: 500; line-height: 1.4; color: var(--body); }
+        .hero-prep b { font-weight: 700; color: var(--t-cream); }
+        .w-teams .hero-prep { font-size: 1.0625rem; }
+        .hero-go {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 0.625rem;
+            margin-top: 2rem;
+        }
+        .proof { padding-top: clamp(3.25rem, 5.6vw, 5rem); }
+        .proof-text {
+            font-family: var(--serif);
+            font-weight: 500;
+            font-variant-ligatures: no-common-ligatures;
+            color: var(--t-ink);
+        }
+        .proof-text { font-size: clamp(1.5rem, 2.9vw, 2.625rem); line-height: 1.12; }
+        .proof-a { font-size: clamp(2.125rem, 4.6vw, 4rem); line-height: 1.02; letter-spacing: -0.015em; }
+        .proof-b { margin-top: 0.4em; }
+        .proof-by { margin-top: 1.25rem; color: rgba(242, 237, 227, 0.78); }
+        .proof-clients {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1.5rem 2.5rem;
+            margin-top: clamp(2.5rem, 4.4vw, 3.75rem);
             padding-top: 1.5rem;
+            border-top: 1px solid var(--rule);
         }
-        .stance-title { grid-column: 1 / 3; font-size: clamp(2rem, 3.6vw, 3.25rem); line-height: 0.95; letter-spacing: -0.04em; color: var(--t-ink); }
-        .stance-line { grid-column: 3 / -1; font-size: clamp(1.125rem, 1.5vw, 1.375rem); line-height: 1.5; color: var(--t-ink); padding-top: 0.2em; }
-        .stance-line .ph { display: block; }
+        .proof-logos { display: flex; align-items: center; gap: clamp(1.5rem, 3.6vw, 3.25rem); --u: 15px; }
+        .proof-logos .client-logo { min-width: 0; object-fit: contain; opacity: 0.74; }
+        .proof-logos .client-logo[alt="L'Oréal"] { height: var(--u); }
+        .proof-logos .client-logo[alt="Marriott"] { height: calc(var(--u) * 2.4); }
+        .proof-logos .client-logo[alt="P&G"] { height: calc(var(--u) * 1.36); }
+        .proof-logos .client-logo[alt="Unilever"] { height: calc(var(--u) * 2.56); }
+        .proof-logos .client-logo[alt="Disney"] { height: calc(var(--u) * 1.72); }
+        .proof-logos .client-logo[alt="Dole"] { height: calc(var(--u) * 1.92); }
+        .proof-note { font-size: 0.75rem; text-align: right; text-wrap: balance; }
+        .words { padding-top: clamp(3rem, 5.2vw, 4.5rem); }
+        .words-text { max-width: 27em; font-size: clamp(1.5rem, 2.45vw, 2.125rem); line-height: 1.18; color: var(--t-ink); }
+        .words-text .ph { text-wrap: balance; }
+        .anchor { scroll-margin-top: 1rem; }
+        #contact,
+        .anchor { scroll-margin-top: 0; }
+        .say {
+            font-family: var(--serif);
+            font-weight: 500;
+            font-variant-ligatures: no-common-ligatures;
+            font-variant-numeric: lining-nums;
+            text-wrap: pretty;
+        }
+        .about-text { max-width: 33em; line-height: 1.6; }
+        .about-lead { margin-bottom: 1.125rem; font-size: clamp(1.5rem, 2.3vw, 2rem); font-weight: 900; line-height: 1.08; letter-spacing: -0.035em; color: var(--t-cream); }
+        .about { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); }
+        .about-photo { max-width: none; aspect-ratio: auto; height: 100%; min-height: 440px; object-position: 50% 22%; }
+        .about-left { padding: 0; }
+        .verdict-sub {
+            margin-top: 1.5rem;
+            font-size: clamp(1.1875rem, 1.6vw, 1.375rem);
+            font-weight: 500;
+            line-height: 1.45;
+            color: var(--t-ink);
+        }
+        .contact .contact-text { max-width: 36em; margin-bottom: 2.25rem; font-size: 1.1875rem; line-height: 1.55; }
+        .contact-mail {
+            font-size: clamp(1.375rem, 2.6vw, 2rem);
+            font-weight: 600;
+            line-height: 1.2;
+            letter-spacing: -0.025em;
+            color: var(--t-cream);
+            -webkit-user-select: all;
+            user-select: all;
+        }
+        .contact-go { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0.875rem; margin-top: 1.5rem; }
+        .contact-note { margin-top: 1.375rem; font-size: 0.9375rem; line-height: 1.4; color: var(--mute); }
+        .copy {
+            min-height: 60px;
+            padding: 0 1.75rem;
+            background: transparent;
+            border: 1px solid rgba(26, 20, 12, 0.32);
+            border-radius: 0;
+            font-family: var(--sans);
+            font-size: 1.0625rem;
+            font-weight: 600;
+            color: var(--t-cream);
+            cursor: pointer;
+            transition: border-color 0.25s var(--ease);
+        }
+        .copy:hover { border-color: var(--t-cream); }
+        .contact { position: relative; }
+        .copy-said { position: absolute; left: 0; right: 0; bottom: 1.5rem; color: var(--t-cream); }
+        .footer { gap: 1rem 2rem; }
+        .w-leaders .sec,
+        .w-teams .sec { padding-top: clamp(4.25rem, 7.2vw, 6.75rem); }
+        .w-leaders .sec-head,
+        .w-teams .sec-head { margin-bottom: clamp(2rem, 3.2vw, 2.75rem); }
+        .w-leaders .sec-title,
+        .w-teams .sec-title { font-size: clamp(1.875rem, 2.95vw, 2.625rem); font-weight: 700; line-height: 1.1; letter-spacing: -0.03em; text-wrap: balance; }
+        .w-leaders .verdict-sub,
+        .w-teams .verdict-sub { max-width: 35em; margin-top: 1.125rem; font-size: clamp(1.125rem, 1.4vw, 1.25rem); font-weight: 400; line-height: 1.55; color: var(--body); text-wrap: balance; }
+        .w-leaders .verdict-sub { max-width: 38em; }
+        .verdict-sub b { font-weight: 600; color: var(--t-ink); }
+        .w-leaders .door.w-teams,
+        .w-teams .door.w-leaders { margin-top: clamp(4.25rem, 7.2vw, 6.75rem); }
+        .w-leaders .hero-right,
+        .w-teams .hero-right { --hw: calc((min(100vw, 1280px) - 2 * var(--gutter)) * (1 - var(--split)) - 2 * var(--pad)); }
+        .hero-both { margin-top: 1.625rem; font-size: clamp(1.1875rem, 1.5vw, 1.375rem); font-weight: 700; line-height: 1.28; letter-spacing: -0.018em; color: var(--t-cream); }
+        .hero-days { margin-top: 0.75rem; font-size: var(--fs-body); line-height: 1.5; color: var(--body); }
+        .w-teams .hero-days { margin-top: 0.625rem; font-weight: 600; color: var(--t-cream); }
+        .hero-days b { font-weight: 700; color: var(--t-cream); }
+        .hero-think { font-size: min(2.625rem, calc(var(--hw) / 10)); line-height: 1.04; letter-spacing: -0.012em; color: var(--t-cream); }
+        .chip { display: inline-block; padding: 0.3em 0.55em 0.26em; background: #FFD84A; font-size: 1rem; font-weight: 700; letter-spacing: 0.06em; line-height: 1.15; text-transform: uppercase; color: var(--t-cream); }
+        .test-after .ph,
+        .step-text .ph,
+        .way-text .ph,
+        .about-text .ph { text-wrap: balance; }
+        .tests { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        .test { padding: clamp(2.25rem, 3.6vw, 3rem) var(--pad); }
+        .test-q { grid-column: 1 / -1; padding-block: clamp(2.75rem, 5vw, 4.5rem) clamp(2.25rem, 3.6vw, 3rem); }
+        .test-dark { background: var(--ink-2); border: 1px solid var(--edge-ink); border-top: 0; }
+        .test-dark + .test-dark { border-left: 0; }
+        .test-big { font-size: min(5.25rem, calc((min(100vw, 1280px) - 2 * var(--gutter) - 2 * var(--pad)) / 10.9)); line-height: 0.98; letter-spacing: -0.015em; color: var(--t-cream); }
+        .test-two { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); column-gap: clamp(1.75rem, 4vw, 3.5rem); align-items: start; margin-top: clamp(2rem, 3.6vw, 3rem); padding-top: 1.5rem; border-top: 1px solid var(--rule); }
+        .test-more { font-size: clamp(1.625rem, 2.6vw, 2.25rem); line-height: 1.08; color: var(--t-cream); }
+        .test-after { max-width: 32em; font-size: var(--fs-body); line-height: 1.6; color: var(--body); }
+        .test-after b { font-weight: 700; color: var(--t-cream); }
+        .test-dark .test-after { margin-top: 1rem; }
+        .test-dark .test-after b { color: var(--t-ink); }
+        .cream .key { text-decoration-color: var(--gold-cream); }
+        .w-leaders .about-lead,
+        .w-teams .about-lead { font-size: clamp(1.5rem, 2.2vw, 1.875rem); font-weight: 700; line-height: 1.15; letter-spacing: -0.028em; }
+        .w-leaders .about-who { margin-bottom: 0.875rem; }
+        .w-leaders .about-base .about-text { font-weight: 600; color: var(--t-cream); }
+        .w-leaders .about-text b { font-weight: 700; color: var(--t-cream); }
+        @media (max-width: 1279px) {
+            .w-leaders .about-base .about-facts { display: grid; gap: 0.25rem; }
+            .w-leaders .about-facts .sep { display: none; }
+        }
+        .about-who { margin-bottom: 0.5rem; font-size: 1.1875rem; font-weight: 700; line-height: 1.2; letter-spacing: -0.02em; color: var(--t-cream); }
+        .about-base .about-facts { display: flex; flex-wrap: wrap; gap: 0.3rem 0.7em; margin: 1.125rem 0 0; }
+        .w-leaders .contact,
+        .w-teams .contact { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); column-gap: clamp(1.75rem, 3.4vw, 3rem); align-items: center; padding: clamp(2.5rem, 4.4vw, 3.75rem) var(--pad); text-align: left; }
+        .w-leaders .contact-title,
+        .w-teams .contact-title { margin-bottom: 0; font-size: min(3.75rem, calc(((min(100vw, 1280px) - 2 * var(--gutter) - 2 * var(--pad) - 3rem) * 7 / 12) / 10.9)); }
+        .w-leaders .contact-title { font-size: min(5rem, calc(((min(100vw, 1280px) - 2 * var(--gutter) - 2 * var(--pad) - 3rem) * 7 / 12) / 6.6)); }
+        .w-leaders .contact .contact-text,
+        .w-teams .contact .contact-text { max-width: 30em; margin: 0 0 1.375rem; font-size: var(--fs-body); line-height: 1.6; text-wrap: balance; }
+        .w-leaders .contact-mail,
+        .w-teams .contact-mail { font-size: clamp(1.25rem, 1.8vw, 1.5rem); }
+        .w-leaders .contact-go,
+        .w-teams .contact-go { justify-content: flex-start; margin-top: 1rem; }
+        .w-leaders .contact .btn,
+        .w-leaders .copy,
+        .w-teams .contact .btn,
+        .w-teams .copy { min-height: 52px; padding: 0 1.5rem; font-size: 1rem; }
+        .w-leaders .contact-note,
+        .w-teams .contact-note { margin-top: 0.875rem; }
+        .w-leaders .copy-said,
+        .w-teams .copy-said { position: static; min-height: 1.45em; margin-top: 0.5rem; }
+        .contact-sign { margin: -0.25rem 0 1.5rem; font-size: clamp(1.75rem, 2.5vw, 2.25rem); line-height: 1.05; letter-spacing: -0.01em; color: var(--t-cream); }
+        .test-big.is-two { font-size: min(4.5rem, calc((min(100vw, 1280px) - 2 * var(--gutter) - 2 * var(--pad)) / 14.6)); line-height: 1; }
+        @media (min-width: 601px) {
+            .w-teams .test-big.is-two { font-size: min(4.5rem, calc((min(100vw, 1280px) - 2 * var(--gutter) - 2 * var(--pad)) / 15.2)); }
+        }
+        .w-leaders .test-big .key { text-decoration-thickness: 3px; text-underline-offset: 0.12em; }
+        @media (min-width: 601px) {
+            .keep { white-space: nowrap; }
+        }
+        .test-lead { font-size: min(2.75rem, calc(((min(100vw, 1280px) - 2 * var(--gutter)) / 2 - 2 * var(--pad)) / 11)); line-height: 1.05; letter-spacing: -0.01em; color: var(--t-ink); }
+        .test-lead + .test-after { margin-top: 1.375rem; }
+        .is-pair .test-after { font-size: clamp(1.125rem, 1.5vw, 1.3125rem); line-height: 1.45; }
+        .when { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: clamp(1.75rem, 4vw, 3.5rem); }
+        .when-item { padding: 1.5rem 0 clamp(2rem, 3.2vw, 2.75rem); border-top: 1px solid var(--rule); }
+        .when-name,
+        .step-name,
+        .way-name { font-size: clamp(1.375rem, 1.95vw, 1.75rem); font-weight: 700; line-height: 1.12; letter-spacing: -0.028em; color: var(--t-ink); }
+        .way-for { margin-top: 0.6rem; color: var(--gold); }
+        .when-text,
+        .way-text { max-width: 31em; margin-top: 1rem; font-size: var(--fs-body); line-height: 1.6; color: var(--body); }
+        .when-text b,
+        .way-text b { font-weight: 700; color: var(--t-ink); }
+        .way-for b { font-weight: 700; color: var(--t-ink); }
+        .when-lead { max-width: 26em; margin-top: 0.875rem; font-size: clamp(1.125rem, 1.5vw, 1.3125rem); font-weight: 500; line-height: 1.35; letter-spacing: -0.012em; color: var(--t-ink); text-wrap: balance; }
+        .when-lead + .when-text { margin-top: 0.5rem; }
+        .steps { list-style: none; }
+        .step { display: grid; grid-template-columns: minmax(0, 3.6fr) minmax(0, 8.4fr); column-gap: clamp(1.5rem, 3vw, 3rem); align-items: start; padding: 1.5rem 0 1.875rem; border-top: 1px solid var(--rule); }
+        .step-text { max-width: 37em; font-size: var(--fs-body); line-height: 1.6; color: var(--body); }
+        .between { padding-top: 1.5rem; border-top: 1px solid var(--rule); font-size: clamp(1.125rem, 1.5vw, 1.3125rem); font-weight: 500; line-height: 1.5; color: var(--t-ink); }
+        .between .ph { max-width: 44em; text-wrap: balance; }
+        .step-text b { font-weight: 700; color: var(--t-ink); }
+        .rehearse { margin-top: clamp(2.75rem, 4.8vw, 4rem); padding: clamp(2.25rem, 3.8vw, 3.25rem) var(--pad) clamp(2.25rem, 3.6vw, 3rem); }
+        .rehearse-title { font-size: clamp(1.625rem, 2.95vw, 2.625rem); font-weight: 700; line-height: 1.08; letter-spacing: -0.032em; color: var(--t-cream); }
+        .ways { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: clamp(1.5rem, 3vw, 3rem); }
+        .way { display: grid; grid-row: span 3; grid-template-rows: subgrid; row-gap: 0; align-content: start; padding-top: 1.5rem; border-top: 1px solid var(--rule); }
+        @media screen and (prefers-reduced-motion: no-preference) {
+            .reveal { transition: opacity 0.9s var(--ease) var(--d, 0s), translate 0.9s var(--ease) var(--d, 0s); }
+            .reveal.wait { opacity: 0; translate: 0 12px; transition: none; }
+        }
         @media (max-width: 900px) {
-            .stance-grid { grid-template-columns: minmax(0, 1fr); row-gap: 1.25rem; }
-            .stance-title, .stance-line { grid-column: auto; }
+            .proof-clients { display: block; }
+            .proof-logos { justify-content: space-between; gap: 10px; --u: clamp(9px, 2.9vw, 17px); }
+            .proof-note { margin-top: 1.5rem; text-align: center; }
+            .when,
+            .step,
+            .ways { grid-template-columns: minmax(0, 1fr); }
+            .step { row-gap: 0.75rem; }
+            .way { display: block; padding-bottom: 1.75rem; }
+            .way:last-child { padding-bottom: 0; }
+            .test-lead { font-size: min(2.5rem, calc((100vw - 2 * var(--gutter) - 2 * var(--pad)) / 11)); }
+            .about { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); }
+            .about-right { border-top: 0; border-left: 1px solid var(--rule); }
+            .w-leaders .hero-right,
+            .w-teams .hero-right { --hw: calc(100vw - 2 * var(--gutter) - 2 * var(--pad)); }
+            .tests,
+            .test-two,
+            .w-leaders .contact,
+            .w-teams .contact { grid-template-columns: minmax(0, 1fr); }
+            .test { padding: 2.25rem var(--pad) 2.5rem; }
+            .test-q { padding-block: 2.5rem 2.25rem; }
+            .test-two { row-gap: 1.125rem; }
+            .test-dark + .test-dark { border-left: 1px solid var(--edge-ink); }
+            .w-leaders .contact,
+            .w-teams .contact { row-gap: 1.5rem; }
+            .w-teams .contact-title { font-size: min(2.75rem, calc((100vw - 2 * var(--gutter) - 2 * var(--pad)) / 10.9)); }
+            .w-leaders .contact-title { font-size: min(4rem, calc((100vw - 2 * var(--gutter) - 2 * var(--pad)) / 6.6)); }
         }
-        .ch { display: inline-block; }
-</style>
-</head>
-<body>
+        @media (max-width: 700px) {
+            .about { grid-template-columns: minmax(0, 1fr); }
+            .about-right { border-left: 0; border-top: 1px solid var(--rule); }
+            .about-photo { height: auto; min-height: 0; aspect-ratio: 5 / 4; }
+        }
+        @media (max-width: 600px) {
+            :root { --label: 0.75rem; --fs-body: 1.0625rem; --fs-card: 1.0625rem; }
+            .hero-left { gap: 1.5rem; }
+            .hero-face { width: 60px; height: 72px; }
+            .hero-by { gap: 1rem; }
+            .hero-name { font-size: 1.125rem; }
+            .w-leaders .hero-offer { font-size: 0.8125rem; font-weight: 700; letter-spacing: 0.08em; white-space: nowrap; }
+            .hero-go { margin-top: 1.5rem; }
+            .hero-go .btn { width: 100%; }
+            .test-big { font-size: calc((100vw - 2 * var(--gutter) - 2 * var(--pad)) / 8.5); }
+            .test-big.is-two { font-size: calc((100vw - 2 * var(--gutter) - 2 * var(--pad)) / 9); line-height: 1.02; }
+            .w-leaders .test-more { font-size: min(1.625rem, calc((100vw - 2 * var(--gutter) - 2 * var(--pad)) / 10.8)); }
+            .rehearse-title { font-size: min(1.625rem, calc((100vw - 2 * var(--gutter) - 2 * var(--pad)) / 11.9)); }
+            .brk { display: block; }
+            .hero-meta { display: grid; justify-content: start; gap: 0.4rem; }
+            .proof-logos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); justify-items: center; align-items: center; gap: 1.375rem 0; --u: 16px; }
+            .proof-logos .client-logo:nth-child(3n + 1) { justify-self: start; }
+            .proof-logos .client-logo:nth-child(3n) { justify-self: end; }
+            .about-base .about-facts { display: grid; gap: 0.25rem; }
+            .about-facts .sep { display: none; }
+            .footer .nw { display: block; }
+            .footer .sep { display: none; }
+            .contact-text { text-wrap: balance; }
+            .contact-text .ph:not(:last-child) { display: inline; }
+            .contact-go { flex-direction: column; align-items: stretch; }
+            .copy { min-height: 52px; }
+        }
+        @media (max-width: 374px) {
+            .w-leaders .hero-offer { font-size: 0.75rem; }
+        }
+        @media (max-width: 340px) {
+            .w-leaders .hero-offer { white-space: normal; }
+        }
+        @property --ink { syntax: '<color>'; inherits: true; initial-value: #050409; }
+        @property --ink-2 { syntax: '<color>'; inherits: true; initial-value: #0B0A10; }
+        @property --cream { syntax: '<color>'; inherits: true; initial-value: #F2EDE3; }
+        @property --sun { syntax: '<color>'; inherits: true; initial-value: #F2EDE3; }
+        @property --gold { syntax: '<color>'; inherits: true; initial-value: #C9A876; }
+        @property --t-ink { syntax: '<color>'; inherits: true; initial-value: #F2EDE3; }
+        @property --veil { syntax: '<color>'; inherits: true; initial-value: rgba(5, 4, 9, 0.94); }
+        .w-leaders {
+            --ink:          #050409;
+            --ink-2:        #0B0A10;
+            --cream:        #F2EDE3;
+            --sun:          #F2EDE3;
+            --gold:         #C9A876;
+            --gold-cream:   #8C7551;
+            --t-ink:        #F2EDE3;
+            --t-ink-body:   rgba(242, 237, 227, 0.86);
+            --t-ink-mute:   rgba(242, 237, 227, 0.66);
+            --t-cream:      #1A140C;
+            --t-cream-body: rgba(26, 20, 12, 0.88);
+            --t-cream-mute: rgba(26, 20, 12, 0.68);
+            --rule-ink:     rgba(242, 237, 227, 0.14);
+            --rule-cream:   rgba(26, 20, 12, 0.16);
+            --edge-ink:     rgba(242, 237, 227, 0.09);
+            --edge-btn:     rgba(26, 20, 12, 0.32);
+            --veil:         rgba(5, 4, 9, 0.94);
+            --hair:         rgba(242, 237, 227, 0.08);
+            --quiet:        rgba(242, 237, 227, 0.74);
+            --line-gold:    rgba(201, 168, 118, 0.6);
+        }
+        .w-teams {
+            --ink:          #0B0F24;
+            --ink-2:        #131836;
+            --cream:        #FAF6EE;
+            --sun:          #F5C542;
+            --gold:         #F5C542;
+            --gold-cream:   #3D43A8;
+            --t-ink:        #FFFFFF;
+            --t-ink-body:   rgba(255, 255, 255, 0.86);
+            --t-ink-mute:   #B4B9E0;
+            --t-cream:      #0B0F24;
+            --t-cream-body: rgba(11, 15, 36, 0.86);
+            --t-cream-mute: #5A5F85;
+            --rule-ink:     rgba(180, 185, 224, 0.24);
+            --rule-cream:   rgba(11, 15, 36, 0.16);
+            --edge-ink:     rgba(180, 185, 224, 0.14);
+            --edge-btn:     rgba(11, 15, 36, 0.36);
+            --veil:         rgba(11, 15, 36, 0.94);
+            --hair:         rgba(180, 185, 224, 0.16);
+            --quiet:        #B4B9E0;
+            --line-gold:    rgba(245, 197, 66, 0.7);
+        }
+        .w-leaders,
+        .w-teams {
+            --body:  var(--t-ink-body);
+            --mute:  var(--t-ink-mute);
+            --rule:  var(--rule-ink);
+            --dot:   var(--gold);
+            --focus: var(--gold);
+            background-color: var(--ink);
+            color: var(--t-ink);
+        }
+        .nav-link { position: relative; }
+        .here { position: absolute; right: 0.14em; bottom: 0.3rem; left: 0; height: 2px; background: var(--gold); }
+        nav { background: var(--veil); border-bottom-color: var(--hair); }
+        .hero-geo { color: var(--quiet); }
+        .copy { border-color: var(--edge-btn); }
+        @media (max-width: 720px) {
+            .nav-links { background: var(--veil); border-bottom-color: var(--hair); }
+            .nav-link + .nav-link { border-left-color: var(--hair); }
+            .here { right: 0; bottom: -1px; }
+        }
+        .w-teams .hero-offer,
+        .door.w-teams .door-tag {
+            display: flex;
+            width: fit-content;
+            padding: 0.42em 0.7em 0.4em;
+            background: var(--gold);
+            color: var(--ink);
+            font-weight: 600;
+        }
+        .w-teams .hero-offer { flex-wrap: wrap; column-gap: 0.72em; margin-bottom: 0.6rem; }
+        @media (max-width: 520px) {
+            .w-teams .hero-offer { width: min-content; }
+        }
+        .w-leaders .tag { display: block; }
+        .w-teams .tag { display: block; color: var(--gold); font-weight: 600; }
+        .w-teams .cream .key {
+            text-decoration: none;
+            margin: 0 -0.1em;
+            padding: 0 0.1em;
+            background: linear-gradient(#FFD84A, #FFD84A) 0 68% / 100% 0.8em no-repeat;
+        }
+        .w-teams .hero-face,
+        .w-teams .about-photo { filter: grayscale(1) contrast(1.04); }
+        .w-teams .nav-contact { border-color: rgba(180, 185, 224, 0.42); }
+        .w-teams .nav-contact:hover,
+        .w-teams .nav-contact:focus-visible { background: var(--gold); border-color: var(--gold); color: var(--ink); }
+        @media (min-width: 901px) {
+            .w-leaders .hero-card,
+            .w-teams .hero-card { min-height: 724px; }
+        }
+        @media (min-width: 1101px) {
+            .w-leaders .hero-card,
+            .w-teams .hero-card { min-height: clamp(724px, calc(100vh - 77px - 8.5rem), 760px); }
+        }
+        .door { margin-top: var(--space); padding-top: clamp(3rem, 5vw, 4.5rem); }
+        .foot { padding-top: clamp(3rem, 5vw, 4.5rem); }
+        .foot .footer { margin-top: 0; }
+        .door-card { position: relative; display: grid; grid-template-columns: 7fr 5fr; min-height: clamp(320px, 31vw, 430px); }
+        .door-tag { color: var(--gold); }
+        .door-title { font-size: clamp(2.5rem, 5.35vw, 4.75rem); line-height: 0.92; letter-spacing: -0.042em; color: var(--t-ink); }
+        .door-text { font-size: clamp(1.25rem, 1.55vw, 1.375rem); font-weight: 600; line-height: 1.38; letter-spacing: -0.012em; color: var(--t-cream); }
+        .door-go { align-self: flex-start; }
+        .door-go::after { content: ''; position: absolute; inset: 0; }
+        .door-go:focus-visible { outline: none; }
+        .door-card:focus-within:has(:focus-visible) { outline: 2px solid var(--gold); outline-offset: 4px; }
+        .door-go svg { transition: translate 0.3s var(--ease); }
+        .door-card:hover .door-go svg { translate: 6px 0; }
+        .door-card.is-two { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); column-gap: clamp(1.75rem, 3.4vw, 3rem); align-items: center; min-height: 0; padding: clamp(2rem, 3.2vw, 2.75rem) var(--pad); background: var(--ink-2); border: 1px solid var(--edge-ink); }
+        .is-two .door-title { margin-top: 1.125rem; font-size: clamp(1.5rem, 2.3vw, 2rem); font-weight: 700; line-height: 1.12; letter-spacing: -0.028em; text-wrap: balance; }
+        .is-two .door-text { max-width: 30em; margin-top: 0.75rem; font-size: var(--fs-body); font-weight: 400; line-height: 1.55; letter-spacing: 0; color: var(--t-ink-body); }
+        .door-list { list-style: none; }
+        .door-list li { display: flex; align-items: center; gap: 0.875rem; padding: 0.75rem 0; border-top: 1px solid var(--rule); font-size: clamp(1.125rem, 1.5vw, 1.3125rem); font-weight: 700; line-height: 1.2; letter-spacing: -0.02em; color: var(--t-ink); }
+        .door-list li:first-child { padding-top: 0; border-top: 0; }
+        .door-list .chip { flex: none; }
+        .is-two .door-go { margin-top: 0.5rem; color: var(--t-ink); }
+        @media (max-width: 900px) {
+            .door-card.is-two { grid-template-columns: minmax(0, 1fr); row-gap: 1.75rem; padding: 2.25rem var(--pad); }
+            .is-two .door-title { font-size: min(1.5rem, calc((100vw - 2 * var(--gutter) - 2 * var(--pad)) / 12.4)); }
+            .door-card { grid-template-columns: minmax(0, 1fr); min-height: 0; }
+            .door-title { font-size: min(4rem, calc((100vw - 2 * var(--gutter) - 2 * var(--pad)) / 7.7)); }
+        }
+        @media (prefers-reduced-motion: no-preference) {
+            .w-leaders,
+            .w-teams { transition: --ink 0.9s var(--ease), --veil 0.9s var(--ease); }
+        }
+        .w-leaders.near { --ink: #0B0F24; --veil: rgba(11, 15, 36, 0.94); }
+        .w-teams.near { --ink: #050409; --veil: rgba(5, 4, 9, 0.94); }
+        .passing .w-leaders,
+        .passing .w-teams { transition: none; }
+        .passing:not(.by-door) .w-teams:not(.door) { animation: from-leaders 1s var(--ease) 0.06s backwards; }
+        .passing:not(.by-door) .w-leaders:not(.door) { animation: from-teams 1s var(--ease) 0.06s backwards; }
+        .passing .hero-left > *,
+        .passing .hero-right > *,
+        .passing .proof { animation: words-in 0.62s var(--ease) 0.24s backwards; }
+        @keyframes from-leaders { from { --ink: #050409; --ink-2: #0B0A10; --cream: #F2EDE3; --sun: #F2EDE3; --gold: #C9A876; --t-ink: #F2EDE3; --veil: rgba(5, 4, 9, 0.94); } }
+        @keyframes from-teams { from { --ink: #0B0F24; --ink-2: #131836; --cream: #F5C542; --sun: #F5C542; --gold: #F5C542; --t-ink: #FFFFFF; --veil: rgba(11, 15, 36, 0.94); } }
+        @keyframes words-in { from { opacity: 0; translate: 0 10px; } }
+        @keyframes words-out { to { opacity: 0; } }
+        ::view-transition-old(root) { z-index: 1; animation: words-out 0.3s ease both; mix-blend-mode: normal; }
+        ::view-transition-new(root) { animation: none; mix-blend-mode: normal; }
+        .here { view-transition-name: here; }
+        ::view-transition-group(here) { z-index: 3; animation-duration: 0.55s; animation-timing-function: cubic-bezier(0.3, 0.7, 0.1, 1); }
+        .is-open,
+        .by-door .hero-card { view-transition-name: door; }
+        ::view-transition-group(door) { z-index: 2; overflow: clip; animation-duration: 0.8s; animation-timing-function: cubic-bezier(0.3, 0.7, 0.1, 1); }
+        ::view-transition-old(door) { z-index: 1; animation: words-out 0.34s ease both; mix-blend-mode: normal; }
+        ::view-transition-new(door) { animation: none; mix-blend-mode: normal; }
+        @media (min-width: 901px) {
+            .w-leaders .hero-right > div:first-child,
+            .w-teams .hero-right > div:first-child { flex: 1; display: flex; flex-direction: column; }
+            .w-leaders .hero-right .hero-go,
+            .w-teams .hero-right .hero-go { margin-top: auto; padding-top: 2rem; }
+        }
+        @media (min-width: 901px) {
+            .w-leaders .hero-days { font-size: clamp(1rem, 1.42vw, 1.125rem); line-height: 1.46; }
+            .w-leaders .hero-right .hero-go { padding-top: 1.125rem; }
+            .w-leaders .hero-prep { margin-top: 0.75rem; }
+        }
+        @media (min-width: 601px) {
+            .w-teams .hero-meta { display: none; }
+        }
+        @media (min-width: 901px) {
+            .w-teams .hero-both { margin-top: 1.375rem; font-size: clamp(1.1875rem, 1.39vw, 1.25rem); }
+            .w-teams .hero-days { font-size: clamp(1rem, 1.42vw, 1.125rem); line-height: 1.44; }
+            .w-teams .hero-days { margin-top: 0.5rem; }
+            .w-teams .hero-right .hero-go { padding-top: 1.25rem; }
+            .w-teams .hero-prep { margin-top: 0.75rem; }
+        }
+        @media (min-width: 901px) and (max-width: 960px) {
+            .w-leaders .hero-both { margin-top: 1.25rem; }
+        }
+        @media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }
 
-    <!-- NAV -->
+    </style>
+    <script>
+        /* arriving from the other page: the light changes, then the words come in */
+        addEventListener('pagereveal', function (e) {
+            if (!e.viewTransition) return;
+            var root = document.documentElement, door = '';
+            try { door = sessionStorage.getItem('cb-door'); sessionStorage.removeItem('cb-door'); } catch (err) {}
+            root.classList.add('passing');
+            if (door) root.classList.add('by-door');
+            setTimeout(function () { root.classList.remove('passing', 'by-door'); }, 1500);
+        });
+    </script>
+</head>
+<body class="w-leaders">
+
     <nav aria-label="Primary">
-        <a href="#" class="nav-logo">Carte Blanche</a>
+        <a href="/" class="nav-logo">Carte Blanche</a>
+        <div class="nav-links">
+            <a href="/" class="nav-link" aria-current="page">Private Advisory<span class="here" aria-hidden="true"></span></a>
+            <a href="/teams/" class="nav-link">Team Hackathons</a>
+        </div>
         <a href="#contact" class="nav-contact">Contact</a>
     </nav>
 
     <main>
 
-        <!-- HERO -->
         <section class="hero wrap">
-            <div class="hero-card reveal">
+            <div class="hero-card">
                 <div class="hero-left">
-                    <p class="label">Private Pitch Advisory</p>
-                    <div>
-                        <h1 class="hero-title display"><span class="nw">Sharpness<span class="dot">.</span></span><br><span class="nw">Density<span class="dot">.</span></span><br><span class="gold">Precision.</span></h1>
-                        <p class="hero-promise">For&nbsp;Country GMs, Regional Leaders &amp; Brand Presidents in&nbsp;Luxury and&nbsp;Consumer.</p>
+                    <div class="hero-by">
+                        <img src="/sofian-2026-face.jpg" alt="" class="hero-face" width="1254" height="1254">
+                        <p><span class="hero-offer label">Private Pitch Advisory</span> <span class="hero-name">Sofian Meguellati</span></p>
                     </div>
-                    <p class="hero-geo label">Working across Asia &amp;&nbsp;Europe</p>
+                    <div>
+                        <h1 class="hero-title is-four display"><span class="ph">Straight</span> <span class="ph">talk<span class="dot">.</span></span> <span class="gold"><span class="ph">Off the</span> <span class="ph">record.</span></span></h1>
+                        <p class="hero-promise">For&nbsp;country&nbsp;GMs, <span class="nw">regional leaders,</span> <span class="nw">and&nbsp;brand presidents</span> in&nbsp;luxury, beauty, <span class="nw">and&nbsp;consumer goods.</span></p>
+                    </div>
+                    <p class="hero-geo label"><span class="nw">Working across Asia &amp;&nbsp;Europe</span> <span class="nw">Est. 2016</span></p>
                 </div>
                 <div class="hero-right cream">
-                    <div class="hero-hook">
-                        <p><span class="hl">Excom, Group Mancom, Senior&nbsp;Leadership. </span><span class="hl">Impatient, hard to&nbsp;impress, </span><span class="hl"><span class="nw">looking for&nbsp;a&nbsp;reason</span> to&nbsp;say&nbsp;no.</span></p>
-                        <p>One angle that doesn&rsquo;t&nbsp;hold. Ambiguity becomes the&nbsp;pretext to&nbsp;defer or&nbsp;decline.</p>
-                        <p><span class="ch">Build your signature pitch.</span> <span class="ch">One&nbsp;idea, one&nbsp;order,</span> <span class="ch">every line tested against your&nbsp;audience.</span></p>
-                        <p class="hook-last">A&nbsp;frame you carry into your next address. Repeatable. Yours.</p>
+                    <div>
+                        <p class="hero-think say"><span class="ph">When you’re in&nbsp;charge,</span> <span class="ph">even thinking out loud</span> <span class="ph">can sound like <span class="nw">a&nbsp;decision.</span></span></p>
+                        <p class="hero-both"><span class="ph">With&nbsp;me, you can <span class="nw">change your mind</span></span> <span class="ph">halfway through <span class="nw">a&nbsp;sentence.</span></span></p>
+                        <p class="hero-days"><span class="ph">Tell me what you want <span class="nw">from your next presentation.</span></span> <span class="ph">I’ll tell you which argument <span class="nw">I’d open with</span> <span class="nw">and&nbsp;which slides I’d&nbsp;cut.</span></span> <b class="ph">If&nbsp;you’re asking for <span class="nw">too little,</span> <span class="nw">I’ll say&nbsp;so.</span></b> <span class="ph">When a&nbsp;sentence doesn’t work, <span class="nw">I&nbsp;write the&nbsp;one&nbsp;I’d&nbsp;use.</span></span> <span class="ph">You decide what stays.</span></p>
+                        <p class="hero-go"><a href="#contact" class="btn">Discuss your next presentation</a></p>
+                        <p class="hero-prep">A&nbsp;date and&nbsp;a&nbsp;few lines <span class="nw">are enough to&nbsp;start.</span></p>
                     </div>
-                    <div class="hero-act">
-                        <a href="mailto:sofian@hack40.com?subject=Date%20and%20audience" class="btn">Send your presentation&nbsp;date</a>
-                        <p class="hero-meta label"><span>Est. 2016</span><span>8&nbsp;to&nbsp;10&nbsp;clients a&nbsp;year</span></p>
+                    <p class="hero-meta label"><span class="on-phone">Working across Asia &amp;&nbsp;Europe</span><span>English or&nbsp;French</span><span class="on-phone">Est. 2016</span><span>8&nbsp;to&nbsp;10&nbsp;clients a&nbsp;year</span></p>
+                </div>
+            </div>
+        </section>
+
+        <section class="wrap proof" aria-label="Clients">
+            <figure class="proof-quote">
+                <blockquote class="proof-text say"><p><span class="ph proof-a">«&nbsp;Our headcount plan <span class="nw">was <span class="gold">approved.</span></span></span> <span class="ph proof-b">One&nbsp;month later, everybody was still talking about <span class="nw">our pitch.&nbsp;»</span></span></p></blockquote>
+                <figcaption class="proof-by label">Marketing Director, <span class="nw">global consumer group, Asia</span></figcaption>
+            </figure>
+            <div class="proof-clients">
+                <div class="proof-logos">
+                    <img src="/logos/loreal.png" alt="L'Oréal" class="client-logo" width="1280" height="232">
+                    <img src="/logos/marriott.png" alt="Marriott" class="client-logo" width="2736" height="2149">
+                    <img src="/logos/pg.png" alt="P&amp;G" class="client-logo" width="1251" height="544">
+                    <img src="/logos/unilever.png" alt="Unilever" class="client-logo" width="2160" height="2388">
+                    <img src="/logos/disney.png" alt="Disney" class="client-logo" width="3968" height="1686">
+                    <img src="/logos/dole.png" alt="Dole" class="client-logo" width="2918" height="1957">
+                </div>
+                <p class="proof-note label">Engagement details held in&nbsp;strict confidence</p>
+            </div>
+        </section>
+
+        <section class="sec wrap">
+            <header class="sec-head">
+                <p class="tag label">The&nbsp;Signature Test</p>
+                <h2 class="sec-title"><span class="ph">Everyone can agree <span class="nw">with you<span class="dot">.</span></span></span> <span class="ph gold">And&nbsp;still commit <span class="nw">to&nbsp;nothing.</span></span></h2>
+                <p class="verdict-sub">Three questions <span class="nw">worth answering</span> <span class="nw">before you present.</span></p>
+            </header>
+            <div class="tests">
+                <article class="test test-q cream reveal">
+                    <h3 class="test-big is-two say"><span class="ph">If&nbsp;everyone says&nbsp;yes,</span> <span class="ph">what exactly have they <span class="nw"><span class="key">agreed</span> to&nbsp;do?</span></span></h3>
+                    <div class="test-two is-pair">
+                        <p class="test-after"><span class="ph">You know what <span class="nw">you need</span> <span class="nw">from&nbsp;them.</span></span> <b class="ph">I’d open with what they stand <span class="nw">to&nbsp;gain.</span></b></p>
+                        <p class="test-after"><b>Then we&nbsp;put the&nbsp;decision <span class="nw">you need</span> into one&nbsp;sentence <span class="nw">you can use</span> <span class="nw">in&nbsp;the&nbsp;meeting.</span></b></p>
                     </div>
-                </div>
+                </article>
+                <article class="test test-dark reveal">
+                    <h3 class="test-lead say"><span class="ph">What has changed</span> <span class="ph gold">since they <span class="nw">said&nbsp;no?</span></span></h3>
+                    <p class="test-after"><span class="ph">I’d open with the <span class="nw">new evidence.</span></span> It&nbsp;gives them a&nbsp;reason to&nbsp;change <span class="nw">their decision</span> <span class="keep">without having to&nbsp;defend</span> <span class="nw">the&nbsp;previous&nbsp;one.</span> <b class="ph"><span class="nw">If&nbsp;nothing has changed,</span> <span class="nw">I’ll tell&nbsp;you.</span></b></p>
+                </article>
+                <article class="test test-dark reveal">
+                    <h3 class="test-lead say"><span class="ph">Who should never hear this</span> <span class="ph">for&nbsp;the&nbsp;first time</span> <span class="ph gold">in&nbsp;the&nbsp;meeting?</span></h3>
+                    <p class="test-after"><span class="ph">A&nbsp;recommendation <span class="nw">can be&nbsp;right</span> for <span class="nw">the&nbsp;business</span></span> <span class="ph">and&nbsp;still put a&nbsp;colleague in&nbsp;a&nbsp;difficult <span class="nw">position.</span></span> <b class="ph">We&nbsp;decide what to&nbsp;discuss <span class="nw">privately beforehand</span> <span class="nw">and&nbsp;what belongs</span> <span class="nw">in&nbsp;the&nbsp;meeting.</span></b></p>
+                </article>
             </div>
+            <p class="mid-go reveal"><a href="#contact" class="tlink"><span>Discuss your next presentation</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M1.5 8h12M9 3.5 13.5 8 9 12.5"/></svg></a></p>
         </section>
 
-        <!-- THE AUDIENCE: the room, and the groups it comes from -->
-        <section class="band band-audience reveal" aria-label="Client engagements">
-            <img src="finish/editorial-audience.jpg" alt="" width="2000" height="1125">
-            <div class="band-logos">
-                <div class="logos-row">
-                <img src="logos/loreal.png" alt="L'Oréal" class="client-logo" width="1280" height="232">
-                <img src="logos/marriott.png" alt="Marriott" class="client-logo" width="2736" height="2149">
-                <img src="logos/pg.png" alt="P&amp;G" class="client-logo" width="1251" height="544">
-                <img src="logos/unilever.png" alt="Unilever" class="client-logo" width="2160" height="2388">
-                <img src="logos/disney.png" alt="Disney" class="client-logo" width="3968" height="1686">
-                <img src="logos/dole.png" alt="Dole" class="client-logo" width="2918" height="1957">
-            </div>
-                <p class="logos-note label">Engagement details held in&nbsp;strict confidence</p>
-            </div>
-        </section>
-
-        <!-- STRAIGHT TALK. OFF THE RECORD.: a candid adviser outside the line, in a private frame -->
-        <section class="sec wrap stance reveal" aria-label="Straight talk. Off the record.">
-            <div class="stance-grid">
-                <h2 class="stance-title display"><span class="nw">Straight&nbsp;talk<span class="dot">.</span></span><br><span class="nw">Off the&nbsp;record<span class="dot">.</span></span></h2>
-                <p class="stance-line"><span class="ph">Your&nbsp;team reports to&nbsp;you.</span> <span class="ph">Group leadership judges&nbsp;you.</span> <span class="ph">Here, you hear <span class="nw">what doesn&rsquo;t hold</span></span> <span class="ph">while there is still time to&nbsp;fix&nbsp;it.</span></p>
-            </div>
-        </section>
-
-        <!-- 01 THE PRACTICE -->
         <section class="sec wrap">
-            <header class="sec-head reveal">
-                <p class="tag label"><span class="idx" aria-hidden="true">01</span>The&nbsp;Practice</p>
-                <h2 class="sec-title display">Where&nbsp;mandates<br>are at&nbsp;<span class="nw">stake<span class="dot">.</span></span></h2>
-            </header>
-            <div class="grid-2">
-                <article class="card cream reveal">
-                    <p class="card-label label"><span>Service</span><span>Scope</span></p>
-                    <h3 class="card-title display">The <span class="nw">Situations<span class="dot">.</span></span></h3>
-                    <ul class="sit-list">
-                        <li>First address in&nbsp;a&nbsp;new role</li>
-                        <li>Group&nbsp;CEO visits, built around the&nbsp;one&nbsp;decision you need</li>
-                        <li>Annual review with&nbsp;Group&nbsp;leadership</li>
-                        <li>Strategy meeting <span class="nw">before budgets are&nbsp;set</span></li>
-                        <li>Conventions and&nbsp;town halls, from&nbsp;the&nbsp;opening film to&nbsp;the&nbsp;live&nbsp;address</li>
-                        <li>Launch of&nbsp;a&nbsp;regional HQ, BU, or&nbsp;innovation center</li>
-                        <li>Press and&nbsp;brand spokesperson moments</li>
-                    </ul>
-                </article>
-                <article class="card ink reveal">
-                    <p class="card-label label"><span>Engagement</span><span>Terms</span></p>
-                    <h3 class="card-title display">3&nbsp;<span class="nw">forms<span class="dot">.</span></span><br>Same <span class="nw">discipline<span class="dot">.</span></span></h3>
-                    <div class="terms-list">
-                        <div>
-                            <h4 class="term-name">Single-pitch intensive</h4>
-                            <p class="term-line">Slide-by-slide messages ready for&nbsp;your&nbsp;team or&nbsp;agency, then&nbsp;a&nbsp;full rehearsal. <span class="ch">4&nbsp;to&nbsp;8&nbsp;sessions</span> <span class="ch">over 2&nbsp;weeks to&nbsp;3&nbsp;months,</span> <span class="ch">planned back from&nbsp;your&nbsp;date.</span></p>
-                        </div>
-                        <div>
-                            <h4 class="term-name">Yearly retainer</h4>
-                            <p class="term-line">Group&nbsp;CEO visits, annual reviews, and&nbsp;conventions across your&nbsp;year, each&nbsp;built on&nbsp;the&nbsp;last. Sessions booked as&nbsp;dates are&nbsp;confirmed.</p>
-                        </div>
-                        <div>
-                            <h4 class="term-name">Last-minute intensive</h4>
-                            <p class="term-line">Starting 48&nbsp;to&nbsp;72&nbsp;hours before you present: a&nbsp;read of&nbsp;your&nbsp;draft, the&nbsp;hard questions, then&nbsp;a&nbsp;timed run.</p>
-                        </div>
-                    </div>
-                    <p class="terms-note">On&nbsp;request: your&nbsp;team&rsquo;s presenters, together, then&nbsp;<span class="nw">one-on-one.</span></p>
-                </article>
-            </div>
-        </section>
-
-        <!-- TESTIMONIAL 1 -->
-        <section class="quote-band qb-plain" aria-label="Testimonial">
-            <div class="qb-inner wrap">
-                <figure class="qb-fig reveal">
-                    <p class="label">Testimonial</p>
-                    <blockquote class="quote-text"><p><span class="ql"><span class="qs">&laquo;&nbsp;Substance, form, confidence.</span> </span><span class="ql"><span class="qs">Sofian brought clarity to&nbsp;the&nbsp;frame </span><span class="qs">and&nbsp;discipline to&nbsp;the&nbsp;words.</span> </span><span class="ql"><span class="qs">The markets responded </span><span class="qs">on&nbsp;a&nbsp;different level entirely.&nbsp;&raquo;</span></span></p></blockquote>
-                    <figcaption class="quote-by label">Brand President, <span class="nw">luxury beauty, Asia</span></figcaption>
-                </figure>
-            </div>
-        </section>
-
-        <!-- 02 THE SIGNATURE TEST -->
-        <section class="sec wrap rules-B">
-            <header class="sec-head reveal">
-                <p class="tag label"><span class="idx" aria-hidden="true">02</span>The&nbsp;Signature Test</p>
-                <h2 class="sec-title display"><span class="nw">Every&nbsp;line<span class="dot">.</span></span><br><span class="nw">Cross-examined<span class="dot">.</span></span></h2>
-            </header>
-            <p class="rb-verdict reveal"><span class="rb-vl">The&nbsp;line a&nbsp;skeptic <span class="nw">uses against&nbsp;you</span></span> <span class="rb-vl">is&nbsp;often <span class="nw">one&nbsp;you <span class="nw">wrote<span class="dot">.</span></span></span></span></p>
-            <ol class="rb-list reveal">
-                <li class="rb-rule">
-                    <span class="rb-num" aria-hidden="true">01</span>
-                    <h3 class="rb-name">You stand behind <span class="nw">each&nbsp;claim<span class="dot">.</span></span></h3>
-                    <p class="rb-line"><span class="ph"><span class="ch">Cut every&nbsp;«&nbsp;only&nbsp;» and&nbsp;«&nbsp;first&nbsp;»</span> <span class="ch">to&nbsp;what&nbsp;you&nbsp;can prove.</span></span> <span class="ph"><span class="ch">Recompute every&nbsp;figure</span> <span class="ch">before Finance does.</span></span></p>
-                    <dl class="rb-ex">
-                        <dt>Said</dt>
-                        <dd>&laquo;&nbsp;Nobody in&nbsp;the&nbsp;Group does this&nbsp;yet.&nbsp;&raquo;</dd>
-                        <dt>A peer answers</dt>
-                        <dd>&laquo;&nbsp;<span class="rb-key">Nobody</span>? My team launched it&nbsp;last spring.&nbsp;&raquo;</dd>
-                    </dl>
-                </li>
-                <li class="rb-rule">
-                    <span class="rb-num" aria-hidden="true">02</span>
-                    <h3 class="rb-name">Your peers <span class="nw">keep&nbsp;face<span class="dot">.</span></span></h3>
-                    <p class="rb-line"><span class="ph"><span class="ch">Say what&nbsp;changed</span> <span class="ch">to&nbsp;make it&nbsp;possible now,</span></span> <span class="ph">never how long it&nbsp;sat there.</span></p>
-                    <dl class="rb-ex">
-                        <dt>Said</dt>
-                        <dd>&laquo;&nbsp;The demand was always there.&nbsp;&raquo;</dd>
-                        <dt>The budget holder hears</dt>
-                        <dd>&laquo;&nbsp;So I&nbsp;<span class="rb-key">missed</span> it.&nbsp;&raquo;</dd>
-                    </dl>
-                </li>
-                <li class="rb-rule">
-                    <span class="rb-num" aria-hidden="true">03</span>
-                    <h3 class="rb-name">The table stays <span class="nw">on&nbsp;your&nbsp;side<span class="dot">.</span></span></h3>
-                    <p class="rb-line"><span class="ph"><span class="ch">Describe the&nbsp;model,</span> <span class="ch">never the&nbsp;brand or&nbsp;the&nbsp;tier.</span></span> <span class="ph">Show what&nbsp;yours adds to&nbsp;theirs.</span></p>
-                    <dl class="rb-ex">
-                        <dt>Said</dt>
-                        <dd>&laquo;&nbsp;Unlike mass brands, our&nbsp;clients ask for&nbsp;us by&nbsp;name.&nbsp;&raquo;</dd>
-                        <dt>Heard 2 seats away</dt>
-                        <dd>&laquo;&nbsp;So <span class="rb-key">mine</span> don&rsquo;t?&nbsp;&raquo;</dd>
-                    </dl>
-                </li>
-                <li class="rb-rule">
-                    <span class="rb-num" aria-hidden="true">04</span>
-                    <h3 class="rb-name">You <span class="nw">keep&nbsp;control<span class="dot">.</span></span></h3>
-                    <p class="rb-line"><span class="ph"><span class="ch">Answer the&nbsp;obvious objection</span> <span class="ch">before anyone raises it.</span></span> <span class="ph"><span class="ch">Build each&nbsp;part</span> <span class="ch">to&nbsp;hold up to&nbsp;a&nbsp;question at&nbsp;slide 3.</span></span></p>
-                    <dl class="rb-ex">
-                        <dt>Said</dt>
-                        <dd>&laquo;&nbsp;We&rsquo;ll come to&nbsp;the&nbsp;budget at&nbsp;the&nbsp;end.&nbsp;&raquo;</dd>
-                        <dt>The first interruption</dt>
-                        <dd>&laquo;&nbsp;Before we&nbsp;go on: what&nbsp;does it&nbsp;<span class="rb-key">cost</span>?&nbsp;&raquo;</dd>
-                    </dl>
-                </li>
-                <li class="rb-rule">
-                    <span class="rb-num" aria-hidden="true">05</span>
-                    <h3 class="rb-name">They repeat <span class="nw">your&nbsp;line<span class="dot">.</span></span></h3>
-                    <p class="rb-line"><span class="ph"><span class="ch">Never name the&nbsp;label you&nbsp;deny</span> <span class="ch">or&nbsp;the&nbsp;doubt you&nbsp;anticipate.</span></span> <span class="ph">State the&nbsp;fact that&nbsp;rules it&nbsp;out.</span></p>
-                    <dl class="rb-ex">
-                        <dt>Said</dt>
-                        <dd>&laquo;&nbsp;This is&nbsp;not&nbsp;a&nbsp;cost-cutting plan.&nbsp;&raquo;</dd>
-                        <dt>What they remember</dt>
-                        <dd>&laquo;&nbsp;<span class="rb-key">Cost-cutting</span>.&nbsp;&raquo;</dd>
-                    </dl>
-                </li>
-                <li class="rb-rule">
-                    <span class="rb-num" aria-hidden="true">06</span>
-                    <h3 class="rb-name">You leave with <span class="nw">1&nbsp;decision<span class="dot">.</span></span></h3>
-                    <p class="rb-line"><span class="ph"><span class="ch">1&nbsp;ask,</span> <span class="ch">small enough to&nbsp;approve today.</span></span> <span class="ph"><span class="ch">Credit each&nbsp;partner team</span> <span class="ch">before you&nbsp;make it.</span></span></p>
-                    <dl class="rb-ex">
-                        <dt>Said</dt>
-                        <dd>&laquo;&nbsp;We need a&nbsp;second flagship, more media spend, and&nbsp;a&nbsp;CRM&nbsp;team.&nbsp;&raquo;</dd>
-                        <dt>The Group CEO answers</dt>
-                        <dd>&laquo;&nbsp;Which is the&nbsp;<span class="rb-key">priority</span>? Bring it to&nbsp;the&nbsp;next&nbsp;review.&nbsp;&raquo;</dd>
-                    </dl>
-                </li>
-            </ol>
-        </section>
-
-        <!-- TESTIMONIAL 3: the outcome, after the Signature Test -->
-        <section class="quote-band qb-plain" aria-label="Testimonial">
-            <div class="qb-inner wrap">
-                <figure class="qb-fig reveal">
-                    <p class="label">Testimonial</p>
-                    <blockquote class="quote-text"><p><span class="ql"><span class="qs">&laquo;&nbsp;Our headcount plan was&nbsp;approved.</span> </span><span class="ql"><span class="qs">One month later, </span><span class="qs">everybody was still talking about our&nbsp;pitch.&nbsp;&raquo;</span></span></p></blockquote>
-                    <figcaption class="quote-by label">Marketing Director, <span class="nw">global consumer group, Asia</span></figcaption>
-                </figure>
-            </div>
-        </section>
-
-        <!-- 03 THE PROTOCOL -->
-        <section class="sec wrap">
-            <header class="sec-head reveal">
-                <p class="tag label"><span class="idx" aria-hidden="true">03</span>The&nbsp;Protocol</p>
-                <h2 class="sec-title display">5&nbsp;<span class="nw">phases<span class="dot">.</span></span><br>End to&nbsp;<span class="nw">end<span class="dot">.</span></span></h2>
-            </header>
-            <div class="protocol">
-                <article class="phase reveal">
-                    <p class="phase-num label">Phase N&deg;01</p>
-                    <h3 class="phase-name display">Strategic <span class="nw">Reframing<span class="dot">.</span></span></h3>
-                    <p class="phase-line">We map who is&nbsp;in&nbsp;the&nbsp;room and&nbsp;what&nbsp;each person needs to&nbsp;say&nbsp;yes.</p>
-                    <div class="phase-out"><p><span class="label">Output</span> the&nbsp;angle, and&nbsp;the&nbsp;one&nbsp;decision to&nbsp;obtain.</p></div>
-                </article>
-                <article class="phase reveal">
-                    <p class="phase-num label">Phase N&deg;02</p>
-                    <h3 class="phase-name display">Narrative <span class="nw">Architecture<span class="dot">.</span></span></h3>
-                    <p class="phase-line">We try 2&nbsp;or&nbsp;3&nbsp;storylines and&nbsp;keep the&nbsp;one your audience will follow.</p>
-                    <div class="phase-out"><p><span class="label">Output</span> the&nbsp;opening, the&nbsp;key idea, the&nbsp;close, then&nbsp;the&nbsp;message of&nbsp;each&nbsp;slide.</p></div>
-                </article>
-                <article class="phase reveal">
-                    <p class="phase-num label">Phase N&deg;03</p>
-                    <h3 class="phase-name display">Argument <span class="nw">Sequencing<span class="dot">.</span></span></h3>
-                    <p class="phase-line">We put each&nbsp;proof just before the&nbsp;question it&nbsp;answers.</p>
-                    <div class="phase-out"><p><span class="label">Output</span> the&nbsp;order of&nbsp;your&nbsp;proofs, figures&nbsp;checked.</p></div>
-                </article>
-                <article class="phase reveal">
-                    <p class="phase-num label">Phase N&deg;04</p>
-                    <h3 class="phase-name display">Pressure <span class="nw">Test<span class="dot">.</span></span></h3>
-                    <p class="phase-line">I&nbsp;ask the&nbsp;hardest questions you could&nbsp;face.</p>
-                    <div class="phase-out"><p><span class="label">Output</span> your answers, ready.</p></div>
-                </article>
-                <article class="phase reveal">
-                    <p class="phase-num label">Phase N&deg;05</p>
-                    <h3 class="phase-name display">Full <span class="nw">Simulation<span class="dot">.</span></span></h3>
-                    <p class="phase-line">A&nbsp;timed rehearsal, in&nbsp;real&nbsp;conditions.</p>
-                    <div class="phase-out"><p><span class="label">Output</span> notes on&nbsp;voice, <span class="nw">pace, and&nbsp;pauses.</span> For&nbsp;a&nbsp;live&nbsp;address, notes on&nbsp;your own&nbsp;recording.</p></div>
-                </article>
-                <article class="phase cream reveal">
-                    <p class="phase-num label">The&nbsp;result</p>
-                    <h3 class="phase-name display">You walk in&nbsp;sharp.</h3>
-                    <p class="phase-line"><span class="ch">A&nbsp;plan you can&nbsp;defend,</span> <span class="ch">figure by&nbsp;figure.</span><br><span class="ch">A&nbsp;discussion you&nbsp;drive.</span></p>
-                </article>
-            </div>
-        </section>
-
-        <!-- TESTIMONIAL 2 -->
-        <section class="quote-band qb-plain" aria-label="Testimonial">
-            <div class="qb-inner wrap">
-                <figure class="qb-fig reveal">
-                    <p class="label">Testimonial</p>
-                    <blockquote class="quote-text"><p><span class="ql"><span class="qs">&laquo;&nbsp;I arrived prepared </span><span class="qs">for&nbsp;every eventuality.</span> </span><span class="ql"><span class="qs">The flow was pragmatic, </span><span class="qs">the&nbsp;demonstration logical,</span> </span><span class="ql"><span class="qs">and&nbsp;it&nbsp;always let me </span><span class="qs">take back the&nbsp;lead,</span> </span><span class="ql"><span class="qs">even when the&nbsp;discussion </span><span class="qs">heated up.&nbsp;&raquo;</span></span></p></blockquote>
-                    <figcaption class="quote-by label">General Manager, <span class="nw">global consumer group, Asia</span></figcaption>
-                </figure>
-            </div>
-        </section>
-
-        <!-- 04 THE PRINCIPLES -->
-        <section class="sec wrap">
-            <header class="sec-head reveal">
-                <p class="tag label"><span class="idx" aria-hidden="true">04</span>The&nbsp;Principles</p>
-                <h2 class="sec-title display">How&nbsp;I&nbsp;<span class="nw">Work<span class="dot">.</span></span></h2>
-            </header>
-            <div class="principles">
-                <div class="principle reveal">
-                    <h3 class="principle-name display">Direct by&nbsp;<span class="nw">design<span class="dot">.</span></span></h3>
-                    <p class="principle-line"><span class="ch">I&nbsp;name the&nbsp;weak&nbsp;links,</span> <span class="ch">so&nbsp;we fix them before the&nbsp;day.</span></p>
-                </div>
-                <div class="principle reveal">
-                    <h3 class="principle-name display">Situation-first, not&nbsp;<span class="nw">method-first<span class="dot">.</span></span></h3>
-                    <p class="principle-line">Your&nbsp;situation sets the&nbsp;work. The&nbsp;method follows.</p>
-                </div>
-                <div class="principle reveal">
-                    <h3 class="principle-name display">Obsession with&nbsp;the&nbsp;first 90&nbsp;<span class="nw">seconds<span class="dot">.</span></span></h3>
-                    <p class="principle-line">The&nbsp;opening shapes how&nbsp;the&nbsp;rest is&nbsp;heard.</p>
-                </div>
-                <div class="principle reveal">
-                    <h3 class="principle-name display">Invisible by&nbsp;<span class="nw">intent<span class="dot">.</span></span></h3>
-                    <p class="principle-line">Your&nbsp;audience hears you, in&nbsp;your&nbsp;words.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- 05 THE PARTNER -->
-        <section class="sec wrap">
-            <header class="sec-head is-partner reveal">
-                <p class="tag label"><span class="idx" aria-hidden="true">05</span>The&nbsp;Partner</p>
-                <h2 class="sec-title display">Sofian<br><span class="nw">Meguellati<span class="dot">.</span></span></h2>
-            </header>
             <div class="about cream reveal">
                 <div class="about-left">
-                    <img src="sofian-2026.png" alt="Sofian Meguellati" class="about-photo" width="1254" height="1254">
+                    <img src="/sofian-2026.jpg" alt="Sofian Meguellati" class="about-photo" width="1254" height="1254">
                 </div>
                 <div class="about-right">
                     <div>
-                        <p class="about-stat display">10&nbsp;Years<span class="dot">.</span><br>100+ Presentations<span class="dot">.</span></p>
-                        <p class="about-text">I&rsquo;ve advised executives at&nbsp;global luxury beauty, hospitality, consumer goods, food, and&nbsp;entertainment groups. On&nbsp;the&nbsp;pitches that&nbsp;decide mandates, budgets, and&nbsp;roles.</p>
-                        <p class="about-text">My&nbsp;expertise is&nbsp;order. I&nbsp;turn dense, expert thinking into one&nbsp;argument that holds: the&nbsp;angle, the&nbsp;sequence, and&nbsp;every word a&nbsp;room of&nbsp;peers will read as&nbsp;a&nbsp;position.</p>
+                        <p class="about-who">Sofian Meguellati</p>
+                        <h2 class="about-lead"><span class="ph">I&nbsp;have no&nbsp;position to&nbsp;defend</span> <span class="ph">in <span class="nw">your organization.</span></span></h2>
+                        <p class="about-text"><span class="ph">I&nbsp;can tell you <span class="nw">where I’m unconvinced</span> <span class="nw">and&nbsp;what I&nbsp;think deserves</span> <span class="nw">more of&nbsp;your attention.</span></span> <b class="ph">What you tell me stays <span class="nw">with&nbsp;me.</span></b></p>
+                        <p class="about-text">Over the&nbsp;past 10&nbsp;years, I’ve worked on <span class="keep">more than 100&nbsp;presentations</span> <span class="keep"><span class="nw">with senior</span> executives</span> and&nbsp;founders, <span class="nw">across Asia and&nbsp;Europe.</span></p>
+                        <p class="about-text"><span class="ph">Founders have to&nbsp;make <span class="nw">people see</span> <span class="nw">the&nbsp;potential of&nbsp;something</span> <span class="nw">that barely exists.</span></span> <span class="ph">Corporate leaders have to&nbsp;make <span class="nw">people see</span> <span class="nw">new potential in&nbsp;something</span> <span class="nw">they think they</span> <span class="nw">already&nbsp;know.</span></span></p>
                     </div>
                     <div class="about-base">
-                        <p class="label">In&nbsp;Asia since&nbsp;2018</p>
-                        <p class="about-text">Sessions in&nbsp;person or&nbsp;by&nbsp;video, in&nbsp;English or&nbsp;French.</p>
+                        <p class="label about-facts"><span class="nw">In&nbsp;Asia since 2018</span> <span class="sep" aria-hidden="true">&middot;</span> <span class="nw">In&nbsp;person or&nbsp;by&nbsp;video</span> <span class="sep" aria-hidden="true">&middot;</span> <span class="nw">English or&nbsp;French</span></p>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- CONTACT -->
-        <section id="contact" class="sec wrap">
-            <div class="contact cream reveal">
-                <h2 class="contact-title display">When the&nbsp;moment <br>shapes <span class="nw">the&nbsp;<span class="nw">mandate<span class="dot">.</span></span></span></h2>
-                <p class="contact-text"><span class="ch">Write even if&nbsp;nothing is&nbsp;settled&nbsp;yet.</span> <span class="ch">Send the&nbsp;date, the&nbsp;audience, and&nbsp;where&nbsp;the&nbsp;draft&nbsp;stands.</span></p>
-                <a href="mailto:sofian@hack40.com" class="btn">sofian@hack40.com</a>
+        <figure class="wrap words reveal">
+            <blockquote class="words-text say"><p><span class="ph">«&nbsp;Substance, form, confidence.</span> <span class="ph"><span class="nw">Sofian brought clarity</span> <span class="nw">to&nbsp;the&nbsp;frame</span> <span class="nw">and&nbsp;discipline to&nbsp;the&nbsp;words.</span></span> <span class="ph">The&nbsp;markets responded <span class="nw">on&nbsp;a&nbsp;different</span> <span class="nw">level entirely.&nbsp;»</span></span></p></blockquote>
+            <figcaption class="proof-by label">Brand President, <span class="nw">luxury beauty, Asia</span></figcaption>
+        </figure>
+
+        <section class="sec wrap">
+            <header class="sec-head">
+                <h2 class="sec-title">When to&nbsp;bring <span class="nw">me in<span class="dot">.</span></span></h2>
+            </header>
+            <div class="when">
+                <article class="when-item reveal">
+                    <h3 class="when-name">The&nbsp;Group&nbsp;CEO <span class="nw">is&nbsp;coming.</span></h3>
+                    <p class="when-lead">They already know <span class="nw">your numbers.</span></p>
+                    <p class="when-text">We&nbsp;work out what the&nbsp;Group still underestimates <span class="nw">about your business,</span> <span class="nw">and&nbsp;why it&nbsp;deserves</span> <span class="nw">attention&nbsp;now.</span></p>
+                </article>
+                <article class="when-item reveal">
+                    <h3 class="when-name">You need <span class="nw">a&nbsp;decision.</span></h3>
+                    <p class="when-lead">We&nbsp;work out <span class="nw">what you want them to&nbsp;approve</span> <span class="nw">and&nbsp;what you’re willing</span> <span class="nw">to&nbsp;compromise&nbsp;on.</span></p>
+                    <p class="when-text"><span class="ph">If&nbsp;they offer less, <span class="nw">you already know</span> <span class="nw">what you’re prepared to&nbsp;accept.</span></span></p>
+                </article>
+                <article class="when-item reveal">
+                    <h3 class="when-name">You’re taking&nbsp;over.</h3>
+                    <p class="when-lead">Your first address <span class="nw">will be&nbsp;remembered</span> <span class="nw">for&nbsp;what people believe</span> <span class="nw">you promised.</span></p>
+                    <p class="when-text">We&nbsp;decide which commitments <span class="nw">you’re ready to&nbsp;make,</span> <span class="nw">and&nbsp;which questions</span> <span class="nw">you still need to&nbsp;answer.</span></p>
+                </article>
+                <article class="when-item reveal">
+                    <h3 class="when-name">You need the&nbsp;organization <span class="nw">behind&nbsp;you.</span></h3>
+                    <p class="when-lead">We&nbsp;start with what people <span class="nw">should do differently</span> <span class="nw">the&nbsp;next morning.</span></p>
+                    <p class="when-text">Then we&nbsp;build the&nbsp;presentation <span class="nw">around that change,</span> <span class="nw">from the&nbsp;opening film</span> <span class="nw">to&nbsp;the&nbsp;live address.</span></p>
+                </article>
+            </div>
+        </section>
+
+        <section class="sec wrap">
+            <header class="sec-head">
+                <p class="tag label">How we&nbsp;work</p>
+                <h2 class="sec-title"><span class="ph">Tell me about <span class="nw">the&nbsp;meeting<span class="dot">.</span></span></span> <span class="ph gold">The&nbsp;deck <span class="nw">can&nbsp;wait.</span></span></h2>
+            </header>
+            <ol class="steps reveal">
+                <li class="step">
+                    <h3 class="step-name">Put it <span class="nw">in&nbsp;order.</span></h3>
+                    <p class="step-text"><span class="ph">You may already have the&nbsp;entire presentation in&nbsp;your head, with no&nbsp;idea where <span class="nw">to&nbsp;start.</span></span> <span class="ph"><span class="nw">Talk me through&nbsp;it.</span> <b class="brk"><span class="nw">I’ll tell you where</span> <span class="nw">I’d begin.</span></b></span></p>
+                </li>
+                <li class="step">
+                    <h3 class="step-name">Build <span class="nw">the&nbsp;case.</span></h3>
+                    <p class="step-text"><span class="ph">I&nbsp;propose the&nbsp;opening <span class="nw">and&nbsp;the&nbsp;structure,</span> <span class="nw">sometimes with an&nbsp;argument</span> <span class="nw">you hadn’t considered.</span></span> <span class="ph">We&nbsp;decide what each slide <span class="nw">needs to&nbsp;say,</span> <span class="nw">so&nbsp;your team</span> or&nbsp;agency can build <span class="nw">the&nbsp;deck.</span></span></p>
+                </li>
+                <li class="step">
+                    <h3 class="step-name">Find <span class="nw">the&nbsp;words.</span></h3>
+                    <p class="step-text"><span class="ph"><span class="nw">Sometimes the&nbsp;argument is&nbsp;there,</span> <span class="nw">but the&nbsp;words weaken&nbsp;it.</span></span> <span class="ph">Sometimes <span class="nw">two good arguments</span> <span class="nw">are missing</span> <span class="nw">the&nbsp;sentence</span> <span class="nw">that connects&nbsp;them.</span></span> <span class="ph"><b>I&nbsp;write <span class="nw">that sentence.</span></b> <span class="brk">We&nbsp;refine it&nbsp;until <span class="nw">it&nbsp;sounds like&nbsp;you.</span></span></span></p>
+                </li>
+                <li class="step">
+                    <h3 class="step-name">Rehearse <span class="nw">the&nbsp;meeting.</span></h3>
+                    <p class="step-text">You present against the&nbsp;clock. <span class="nw">We&nbsp;adjust, and&nbsp;you try again.</span></p>
+                </li>
+            </ol>
+            <p class="between reveal"><span class="ph"><span class="gold">Between sessions,</span> <span class="keep">I&nbsp;keep track <span class="nw">of&nbsp;the&nbsp;decisions we’ve made</span></span> <span class="nw">and&nbsp;the&nbsp;words worth keeping.</span></span> <span class="ph"><span class="nw">I&nbsp;may rewrite</span> the&nbsp;opening or&nbsp;prepare <span class="nw">a&nbsp;new draft</span> for&nbsp;us to <span class="nw">work&nbsp;from.</span></span></p>
+            <div class="rehearse cream reveal">
+                <h3 class="rehearse-title"><span class="ph">We&nbsp;rehearse the&nbsp;presentation <span class="nw">you planned<span class="dot">.</span></span></span> <span class="ph">Then the&nbsp;conversation you might <span class="nw">actually&nbsp;have.</span></span></h3>
+                <div class="test-two">
+                    <p class="test-more say"><span class="ph">Which question would you</span> <span class="ph">least like <span class="nw">to&nbsp;be&nbsp;asked?</span></span></p>
+                    <p class="test-after"><b class="brk">That’s the&nbsp;one&nbsp;we <span class="nw">rehearse first.</span></b> <span class="nw">We&nbsp;work on&nbsp;your answer,</span> <span class="nw">and&nbsp;how to&nbsp;return</span> to&nbsp;the&nbsp;point <span class="nw">you came to&nbsp;make.</span></p>
+                </div>
+            </div>
+        </section>
+
+        <figure class="wrap words reveal">
+            <blockquote class="words-text say"><p><span class="ph">«&nbsp;I&nbsp;arrived prepared <span class="nw">for&nbsp;every eventuality.</span></span> <span class="ph">The&nbsp;flow was pragmatic, <span class="nw">the&nbsp;demonstration logical,</span></span> <span class="ph">and&nbsp;it&nbsp;always <span class="nw">let me</span> <span class="nw">take back the&nbsp;lead,</span></span> <span class="ph"><span class="nw">even when the&nbsp;discussion</span> <span class="nw">heated&nbsp;up.&nbsp;»</span></span></p></blockquote>
+            <figcaption class="proof-by label">General Manager, <span class="nw">global consumer group, Asia</span></figcaption>
+        </figure>
+
+        <section class="sec wrap">
+            <header class="sec-head">
+                <h2 class="sec-title">Three ways to&nbsp;work <span class="nw">together<span class="dot">.</span></span></h2>
+            </header>
+            <ul class="ways reveal">
+                <li class="way">
+                    <h3 class="way-name">Presentation <span class="nw">Advisory</span></h3>
+                    <p class="way-for label">4&nbsp;to&nbsp;8&nbsp;private sessions</p>
+                    <p class="way-text"><span class="ph">Over 2&nbsp;weeks to&nbsp;3&nbsp;months, <span class="nw">planned back</span> <span class="nw">from your&nbsp;date.</span></span> <span class="ph">You leave with <span class="nw">slide-by-slide messages,</span> <span class="nw">ready for&nbsp;your team or&nbsp;agency.</span></span></p>
+                </li>
+                <li class="way">
+                    <h3 class="way-name">Last-minute <span class="nw">Advisory</span></h3>
+                    <p class="way-for label"><b>48&nbsp;to&nbsp;72&nbsp;hours</b> before <span class="nw">you present</span></p>
+                    <p class="way-text"><span class="ph">I&nbsp;read your draft and&nbsp;mark <span class="nw">the&nbsp;changes</span> <span class="nw">that matter&nbsp;most.</span></span> <span class="ph"><span class="nw">Then a&nbsp;timed&nbsp;run,</span> <span class="nw">with the&nbsp;hard questions.</span></span></p>
+                </li>
+                <li class="way">
+                    <h3 class="way-name">Ongoing Private <span class="nw">Advisory</span></h3>
+                    <p class="way-for label">Throughout the&nbsp;year</p>
+                    <p class="way-text"><span class="ph">I&nbsp;remember what you committed to <span class="nw">last time,</span> <span class="nw">and&nbsp;what was challenged.</span></span> <span class="ph">We&nbsp;build each presentation <span class="nw">on&nbsp;what came before.</span></span> <b class="ph">You don’t have to <span class="nw">brief me</span> <span class="nw">from scratch.</span></b></p>
+                </li>
+            </ul>
+        </section>
+
+        <section id="contact" class="sec wrap anchor">
+            <div class="contact cream">
+                <h2 class="contact-title display"><span class="ph">What’s the</span> <span class="ph">meeting<span class="dot">?</span></span></h2>
+                <div class="contact-body">
+                    <p class="contact-text"><span class="ph">Who will be&nbsp;there, <span class="nw">and&nbsp;what do you want</span> <span class="nw">to&nbsp;be&nbsp;different afterwards?</span></span> <span class="ph"><span class="nw">A&nbsp;date and&nbsp;a&nbsp;few lines</span> <span class="nw">are enough.</span></span></p>
+                    <p class="contact-sign say">The&nbsp;deck can wait<span class="dot">.</span></p>
+                    <p class="contact-mail">sofian@hack40.com</p>
+                    <div class="contact-go">
+                        <a href="mailto:sofian@hack40.com?subject=Date%20and%20audience" class="btn">Write to&nbsp;me</a>
+                        <button type="button" class="copy" data-copy="sofian@hack40.com" hidden>Copy email</button>
+                    </div>
+                    <p class="contact-note">Private and&nbsp;confidential.</p>
+                    <p class="copy-said label" role="status"></p>
+                </div>
+            </div>
+        </section>
+
+        <section class="door w-teams" aria-label="Team Hackathons">
+            <div class="wrap">
+                <div class="door-card is-two">
+                    <div class="door-main">
+                        <p class="door-tag label">Team Hackathons</p>
+                        <h2 class="door-title"><span class="ph">Preparing your team</span> <span class="ph">for&nbsp;a <span class="nw">major presentation?</span></span></h2>
+                        <p class="door-text">From consumer insight <span class="nw">to&nbsp;product pitch.</span></p>
+                    </div>
+                    <div class="door-side">
+                        <ul class="door-list">
+                            <li><span class="chip">1&nbsp;day</span> <span class="door-fmt">Pitch Hackathon</span></li>
+                            <li><span class="chip">2&nbsp;days</span> <span class="door-fmt">Product Concept Hackathon</span></li>
+                        </ul>
+                        <a href="/teams/" class="tlink door-go"><span>Explore the&nbsp;Hackathons</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M1.5 8h12M9 3.5 13.5 8 9 12.5"/></svg></a>
+                    </div>
+                </div>
             </div>
         </section>
 
     </main>
 
-    <div class="wrap">
+    <div class="foot w-teams"><div class="wrap">
         <footer class="footer">
-            <p class="label">Carte Blanche<span class="dot">.</span>&nbsp;&middot; <span class="nw">Working across Asia &amp;&nbsp;Europe</span></p>
-            <p class="label">&copy; 2026&nbsp;Carte Blanche SAS&nbsp;&middot; <span class="nw">Registered in&nbsp;France</span></p>
+            <p class="label"><span class="nw">Carte Blanche</span> <span class="sep">&middot;</span> <span class="nw">Sharpness. Density. Precision.</span></p>
+            <p class="label"><span class="nw">&copy; 2026 Carte Blanche SAS</span> <span class="sep">&middot;</span> <span class="nw">Registered in France</span></p>
         </footer>
-    </div>
+    </div></div>
 
     <script>
-        const reveals = document.querySelectorAll('.reveal');
-        if (!('IntersectionObserver' in window)) {
-            reveals.forEach(el => el.classList.add('visible'));
-        } else {
-            const observer = new IntersectionObserver((entries) => {
-                entries
-                    .filter(e => e.isIntersecting)
-                    .sort((a, b) => (a.boundingClientRect.top - b.boundingClientRect.top) || (a.boundingClientRect.left - b.boundingClientRect.left))
-                    .forEach((entry, i) => {
-                        entry.target.style.setProperty('--d', Math.min(i, 5) * 0.09 + 's');
-                        entry.target.classList.add('visible');
-                        observer.unobserve(entry.target);
-                    });
-            }, { threshold: 0, rootMargin: '0px 0px -8% 0px' });
-            reveals.forEach(el => observer.observe(el));
-        }
+        /* ── FROM ONE PAGE TO THE OTHER ── */
+        (function () {
+            var root = document.documentElement;
+
+            /* the end of each page takes the colours of the other one, while its door is on screen */
+            if ('IntersectionObserver' in window) {
+                document.querySelectorAll('.door').forEach(function (door) {
+                    var world = door.parentElement.closest('.w-leaders, .w-teams');
+                    new IntersectionObserver(function (seen) {
+                        world.classList.toggle('near', seen[seen.length - 1].isIntersecting);
+                    }, { rootMargin: '0px 0px -22% 0px' }).observe(door);
+                });
+            }
+
+            /* a click on a door: this block will open into the first screen of the other page */
+            document.addEventListener('click', function (e) {
+                var link = e.target.closest('.door-go');
+                if (link) link.closest('.door-card').classList.add('is-open');
+                try { sessionStorage.setItem('cb-door', link ? '1' : ''); } catch (err) {}
+            }, true);
+            window.addEventListener('pageshow', function () {
+                document.querySelectorAll('.is-open').forEach(function (card) { card.classList.remove('is-open'); });
+            });
+        })();
+
+        (function () {
+            /* phones: the audience links leave with the first scroll, and come back at the top */
+            var navs = document.querySelectorAll('nav');
+            function away() { navs.forEach(function (n) { n.classList.toggle('is-away', window.scrollY > 40); }); }
+            window.addEventListener('scroll', away, { passive: true });
+            away();
+
+            /* copy the address; if the browser refuses, leave it selected */
+            document.querySelectorAll('.copy').forEach(function (button) {
+                var card = button.closest('.contact');
+                var said = card.querySelector('.copy-said');
+                var timer;
+                button.hidden = false;
+                button.addEventListener('click', function () {
+                    function done(text) {
+                        said.textContent = text;
+                        clearTimeout(timer);
+                        timer = setTimeout(function () { said.textContent = ''; }, 4000);
+                    }
+                    function byHand() {
+                        var range = document.createRange(), ok = false;
+                        range.selectNodeContents(card.querySelector('.contact-mail'));
+                        var picked = window.getSelection();
+                        picked.removeAllRanges();
+                        picked.addRange(range);
+                        try { ok = document.execCommand('copy'); } catch (e) {}
+                        done(ok ? 'Email copied' : 'Email selected');
+                    }
+                    if (navigator.clipboard && navigator.clipboard.writeText) {
+                        navigator.clipboard.writeText(button.dataset.copy).then(function () { done('Email copied'); }, byHand);
+                    } else { byHand(); }
+                });
+            });
+
+            /* soft reveal: only once the observer has answered, and only for blocks still below the screen */
+            if (!('IntersectionObserver' in window) || !matchMedia('(prefers-reduced-motion: no-preference)').matches) return;
+            var watcher = new IntersectionObserver(function (entries) {
+                var shown = 0;
+                entries.forEach(function (e) {
+                    if (e.isIntersecting) {
+                        e.target.style.setProperty('--d', Math.min(shown++, 4) * 0.09 + 's');
+                        e.target.classList.remove('wait');
+                        watcher.unobserve(e.target);
+                    } else if (e.boundingClientRect.top > window.innerHeight * 0.9) {
+                        e.target.classList.add('wait');
+                    }
+                });
+            }, { rootMargin: '0px 0px -8% 0px' });
+            document.querySelectorAll('.reveal').forEach(function (el) { watcher.observe(el); });
+        })();
     </script>
 
 </body>
