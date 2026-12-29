@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Product Concept &amp; Pitch Hackathons for Marketing Teams | Carte Blanche</title>
     <meta name="description" content="Product Concept and Pitch Hackathons for marketing teams in luxury, beauty, and consumer goods. 1 or 2 days of work on the product concepts your team is about to present.">
-    <link rel="canonical" href="https://carteblanche.paris/teams/">
+    <link rel="canonical" href="https://carteblanche.paris/hackathons/">
     <link rel="icon" type="image/svg+xml" href="/favicon.svg">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Product Concept &amp; Pitch Hackathons for Marketing Teams | Carte Blanche">
@@ -13,7 +13,7 @@
     <meta property="og:image" content="https://carteblanche.paris/og-image.jpg?v=7">
     <meta property="og:image:width" content="2400">
     <meta property="og:image:height" content="1260">
-    <meta property="og:url" content="https://carteblanche.paris/teams/">
+    <meta property="og:url" content="https://carteblanche.paris/hackathons/">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Product Concept &amp; Pitch Hackathons for Marketing Teams | Carte Blanche">
     <meta name="twitter:description" content="Product Concept and Pitch Hackathons for marketing teams in luxury, beauty, and consumer goods. 1 or 2 days of work on the product concepts your team is about to present.">
@@ -21,7 +21,7 @@
     <meta name="theme-color" content="#0B0F24">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&family=Inter:wght@400;500;600;700;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
     <style>
         *,
         *::before,
@@ -46,7 +46,6 @@
             --gold:         #C9A876;
             --gold-cream:   #8C7551;
             --sans:  'Inter', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif;
-            --mono:  'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, monospace;
             --serif: 'Cormorant Garamond', Georgia, serif;
             --gutter:   3rem;
             --pad:      3rem;
@@ -106,15 +105,6 @@
             margin: 0 auto;
             padding: 0 var(--gutter);
         }
-        .label {
-            font-family: var(--mono);
-            font-size: var(--label);
-            font-weight: 500;
-            letter-spacing: var(--track);
-            line-height: 1.45;
-            text-transform: uppercase;
-            color: var(--mute);
-        }
         .display {
             font-family: var(--sans);
             font-weight: 900;
@@ -157,7 +147,7 @@
             min-height: 44px;
             padding: 0 1.25rem 0 calc(1.25rem + 0.14em);
             border: 1px solid rgba(242, 237, 227, 0.32);
-            font-family: var(--mono);
+            font-family: var(--sans);
             font-size: var(--label);
             font-weight: 500;
             letter-spacing: 0.14em;
@@ -268,22 +258,6 @@
         .client-logo[alt="Disney"] { height: 33px; }
         .client-logo[alt="Dole"] { height: 36px; }
         .sec { padding-top: var(--space); }
-        .sec-head {
-            border-top: 1px solid var(--rule);
-            padding-top: 1.5rem;
-            margin-bottom: clamp(2.5rem, 4.5vw, 3.75rem);
-        }
-        .tag {
-            display: flex;
-            align-items: baseline;
-            margin-bottom: 1.5rem;
-        }
-        .sec-title {
-            font-size: clamp(2.5rem, 5vw, 4.5rem);
-            line-height: 0.92;
-            letter-spacing: -0.04em;
-            color: var(--t-ink);
-        }
         .about {
             display: grid;
             grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
@@ -323,7 +297,6 @@
             padding-top: 1.5rem;
             border-top: 1px solid var(--rule);
         }
-        .about-base .label { margin-bottom: 0.6rem; }
         #contact { scroll-margin-top: 6rem; }
         .contact {
             padding: clamp(4.5rem, 8vw, 7rem) var(--pad);
@@ -357,7 +330,6 @@
             padding: 1.75rem 0 calc(2.25rem + env(safe-area-inset-bottom));
             border-top: 1px solid var(--rule);
         }
-        .footer .label { text-wrap: balance; }
         @media (prefers-reduced-motion: reduce) {
             html { scroll-behavior: auto; }
             *,
@@ -444,11 +416,7 @@
             .hero-meta { gap: 0.4rem 1.75rem; }
             .about-left,
             .about-right { padding: 2.25rem var(--pad); }
-            .sec-head { padding-top: 1.25rem; }
-            .tag { margin-bottom: 1.25rem; }
-            .sec-title { font-size: min(2.5rem, calc((100vw - 40px) / 9.3)); }
             .contact-title { font-size: min(2.25rem, calc((100vw - 2 * var(--gutter) - 2 * var(--pad)) / 10)); }
-            .footer .label { letter-spacing: 0.1em; }
             .contact { padding: 3.75rem var(--pad); }
             .contact .btn {
                 display: flex;
@@ -464,6 +432,7 @@
         h1,
         h2,
         h3,
+        h4,
         .hero-promise { text-wrap: balance; }
         p,
         li,
@@ -479,12 +448,6 @@
         }
         .ph { display: block; }
         .gold { color: var(--gold); }
-        .key {
-            text-decoration-line: underline;
-            text-decoration-color: var(--gold);
-            text-decoration-thickness: 2px;
-            text-underline-offset: 0.14em;
-        }
         button:focus-visible { outline: 2px solid var(--focus); outline-offset: 4px; }
         .tlink {
             display: inline-flex;
@@ -514,11 +477,8 @@
             display: inline-flex;
             align-items: center;
             min-height: 44px;
-            font-family: var(--mono);
-            font-size: 0.75rem;
-            font-weight: 500;
-            letter-spacing: 0.14em;
-            text-transform: uppercase;
+            font-size: 0.875rem;
+            font-weight: 600;
             white-space: nowrap;
             color: var(--t-ink);
             text-decoration: none;
@@ -526,7 +486,6 @@
         }
         .nav-link:hover,
         .nav-link[aria-current="page"] { color: var(--gold); }
-        .nav-contact { font-size: 0.75rem; }
         @media (max-width: 720px) {
             .nav-links {
                 position: absolute;
@@ -542,7 +501,8 @@
             }
             .nav-link { flex: 1; justify-content: center; }
             .nav-link + .nav-link { border-left: 1px solid rgba(242, 237, 227, 0.08); }
-            nav.is-away:not(:focus-within) .nav-links { translate: 0 -100%; opacity: 0; pointer-events: none; }
+            nav.is-away .nav-links:not(:focus-within) { translate: 0 -100%; opacity: 0; pointer-events: none; }
+            .nav-links:focus-within { z-index: 0; }
             .hero { padding-top: calc(72px + 44px + 0.75rem); }
         }
         .hero-by { display: flex; align-items: center; gap: 1.25rem; }
@@ -554,7 +514,6 @@
             object-position: 52% 30%;
             filter: grayscale(1) sepia(0.1) contrast(1.03);
         }
-        .hero-offer { display: block; color: var(--gold); }
         .hero-name {
             display: block;
             margin-top: 0.3rem;
@@ -576,7 +535,7 @@
         .w-leaders .hero-promise { max-width: 27.5em; }
         .w-teams .hero-team { font-size: clamp(1.1875rem, 1.5vw, 1.375rem); font-weight: 600; line-height: 1.3; letter-spacing: -0.015em; }
         .w-teams .hero-left .hero-for { color: var(--t-ink-body); }
-        .hero-prep { margin-top: 0.875rem; font-size: 1rem; font-weight: 500; line-height: 1.4; color: var(--body); }
+        .hero-prep { margin-top: 0.875rem; font-size: 1rem; font-weight: 400; line-height: 1.4; color: var(--body); }
         .hero-prep b { font-weight: 700; color: var(--t-cream); }
         .w-teams .hero-prep { font-size: 1.0625rem; }
         .hero-go {
@@ -607,22 +566,6 @@
         .about { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); }
         .about-photo { max-width: none; aspect-ratio: auto; height: 100%; min-height: 440px; object-position: 50% 22%; }
         .about-left { padding: 0; }
-        .verdict {
-            font-family: var(--sans);
-            font-weight: 900;
-            font-size: clamp(2rem, 3.65vw, 3.25rem);
-            line-height: 1.05;
-            letter-spacing: -0.038em;
-            color: var(--t-ink);
-            text-wrap: balance;
-        }
-        .verdict-sub {
-            margin-top: 1.5rem;
-            font-size: clamp(1.1875rem, 1.6vw, 1.375rem);
-            font-weight: 500;
-            line-height: 1.45;
-            color: var(--t-ink);
-        }
         .contact .contact-text { max-width: 36em; margin-bottom: 2.25rem; font-size: 1.1875rem; line-height: 1.55; }
         .contact-mail {
             font-size: clamp(1.375rem, 2.6vw, 2rem);
@@ -654,14 +597,6 @@
         .footer { gap: 1rem 2rem; }
         .w-leaders .sec,
         .w-teams .sec { padding-top: clamp(4.25rem, 7.2vw, 6.75rem); }
-        .w-leaders .sec-head,
-        .w-teams .sec-head { margin-bottom: clamp(2rem, 3.2vw, 2.75rem); }
-        .w-leaders .sec-title,
-        .w-teams .sec-title { font-size: clamp(1.875rem, 2.95vw, 2.625rem); font-weight: 700; line-height: 1.1; letter-spacing: -0.03em; text-wrap: balance; }
-        .w-leaders .verdict-sub,
-        .w-teams .verdict-sub { max-width: 35em; margin-top: 1.125rem; font-size: clamp(1.125rem, 1.4vw, 1.25rem); font-weight: 400; line-height: 1.55; color: var(--body); text-wrap: balance; }
-        .w-leaders .verdict-sub { max-width: 38em; }
-        .verdict-sub b { font-weight: 600; color: var(--t-ink); }
         .sec-note { margin-top: 0.875rem; font-size: 1rem; line-height: 1.45; color: var(--mute); }
         .w-leaders .door.w-teams,
         .w-teams .door.w-leaders { margin-top: clamp(4.25rem, 7.2vw, 6.75rem); }
@@ -679,30 +614,25 @@
         .hero-qs .q { display: block; }
         .hero-qs .q + .q { margin-top: 0.42em; }
         .hero-both { margin-top: 1.625rem; font-size: clamp(1.1875rem, 1.5vw, 1.375rem); font-weight: 700; line-height: 1.28; letter-spacing: -0.018em; color: var(--t-cream); }
-        .hero-how,
-        .hero-days { margin-top: 0.75rem; font-size: var(--fs-body); line-height: 1.5; color: var(--body); }
-        .w-teams .hero-days { margin-top: 0.625rem; font-weight: 600; color: var(--t-cream); }
-        .hero-days b { font-weight: 700; color: var(--t-cream); }
+        .hero-how { margin-top: 0.75rem; font-size: var(--fs-body); line-height: 1.5; color: var(--body); }
         .figs-band { padding-top: clamp(2rem, 3.4vw, 3rem); }
         .figs { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: clamp(0.75rem, 2.4vw, 2.25rem); padding: 0 var(--pad); }
-        .figs b { display: block; font-size: clamp(1.625rem, 3.3vw, 2.875rem); font-weight: 700; line-height: 1; letter-spacing: -0.035em; color: var(--t-ink); }
-        .figs span { display: block; max-width: 13em; margin-top: 0.5rem; font-size: clamp(0.875rem, 1.15vw, 1rem); line-height: 1.35; color: var(--mute); }
+        .figs b { display: block; font-size: clamp(1.5rem, 3.3vw, 2.875rem); font-weight: 700; line-height: 1; letter-spacing: -0.035em; color: var(--t-ink); }
+        .figs span { display: block; max-width: 13em; margin-top: 0.5rem; font-size: clamp(0.9375rem, 1.15vw, 1rem); line-height: 1.35; color: var(--mute); }
         .figs-clients { display: flex; align-items: center; gap: 1.25rem clamp(2rem, 4.4vw, 3.75rem); margin: clamp(1.75rem, 3vw, 2.5rem) var(--pad) 0; padding-top: 1.5rem; border-top: 1px solid var(--rule); }
         .figs-label { flex: none; }
         .figs-logos { flex: 1; display: flex; align-items: center; justify-content: space-between; gap: clamp(1rem, 2.6vw, 2.5rem); --u: 15px; }
         .figs-logos .client-logo { min-width: 0; object-fit: contain; opacity: 0.8; }
-        #hackathons { padding-top: clamp(2.75rem, 4.6vw, 4.25rem); }
         .offers { padding: clamp(2.25rem, 3.8vw, 3.25rem) var(--pad) clamp(1.75rem, 2.8vw, 2.5rem); }
         .offers-two { display: grid; grid-template-columns: minmax(0, 4.8fr) minmax(0, 7.2fr); grid-template-rows: auto auto 1fr auto; }
         .offer { display: grid; grid-row: span 4; grid-template-rows: subgrid; row-gap: 0; }
         .offer-flow { min-width: 0; }
         .offer:first-child { padding-right: clamp(1.5rem, 3.2vw, 2.75rem); }
         .offer + .offer { padding-left: clamp(1.5rem, 3.2vw, 2.75rem); border-left: 1px solid var(--rule); }
-        .offer-case { margin-top: 1.25rem; font-size: clamp(1.25rem, 1.8vw, 1.5rem); font-weight: 700; line-height: 1.25; letter-spacing: -0.02em; color: var(--t-cream); }
-        .offer-case .key { -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+        .offer-case { margin-top: 1.25rem; font-size: clamp(1.25rem, 1.8vw, 1.5rem); font-weight: 600; line-height: 1.25; letter-spacing: -0.02em; color: var(--t-cream); }
         .offer-days { display: block; margin-bottom: 0.7rem; }
-        .chip { display: inline-block; padding: 0.3em 0.55em 0.26em; background: #FFD84A; font-size: 1rem; font-weight: 700; letter-spacing: 0.06em; line-height: 1.15; text-transform: uppercase; color: var(--t-cream); }
-        .offer-name { display: block; font-size: clamp(1.625rem, 2.5vw, 2.125rem); font-weight: 700; line-height: 1.08; letter-spacing: -0.03em; color: var(--t-cream); }
+        .chip { display: inline-block; padding: 0.28em 0.6em 0.3em; background: #FFD84A; font-size: 1rem; font-weight: 700; line-height: 1.15; white-space: nowrap; color: var(--t-cream); }
+        .offer-name { display: block; font-size: clamp(1.5rem, 2.5vw, 2.25rem); font-weight: 700; line-height: 1.08; letter-spacing: -0.03em; color: var(--t-cream); }
         .offer-body { margin-top: 1.125rem; }
         .offer-text,
         .offer-steps dd { max-width: 31em; font-size: var(--fs-body); line-height: 1.6; color: var(--body); text-wrap: balance; }
@@ -711,65 +641,47 @@
         .offer-steps > div + div { margin-top: 0.875rem; }
         .offer-steps dt { margin-bottom: 0.2rem; font-size: 1rem; font-weight: 700; line-height: 1.35; color: var(--t-cream); }
         .offer-out { margin-top: 1.75rem; }
-        .offer-when { font-weight: 600; color: var(--gold-cream); }
+        .offer-when { margin: 0; }
         .offer-list { list-style: none; margin-top: 0.625rem; }
-        .offer-list li { padding: 0.7rem 0; border-top: 1px solid var(--rule); font-size: clamp(1.0625rem, 1.35vw, 1.1875rem); font-weight: 600; line-height: 1.3; letter-spacing: -0.012em; color: var(--t-cream); text-wrap: balance; }
+        .offer-list li { padding: 0.7rem 0; border-top: 1px solid var(--rule); font-size: var(--fs-body); font-weight: 600; line-height: 1.3; letter-spacing: -0.012em; color: var(--t-cream); text-wrap: balance; }
         .offer-more { margin-top: 0.5rem; }
         .why { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-rows: auto auto; column-gap: clamp(1.5rem, 3vw, 3rem); }
         .why > li { display: grid; grid-row: span 2; grid-template-rows: subgrid; row-gap: 0; }
-        .why .is-team .why-name { color: var(--gold); }
-        .why-name { font-size: clamp(1.25rem, 1.7vw, 1.5rem); font-weight: 700; line-height: 1.2; letter-spacing: -0.022em; color: var(--t-ink); text-wrap: balance; }
+        .why-name { font-size: var(--f-h3); font-weight: 700; line-height: 1.2; letter-spacing: -0.022em; color: var(--t-ink); text-wrap: balance; }
         .why-line { max-width: 30em; margin-top: 0.625rem; font-size: var(--fs-body); line-height: 1.6; color: var(--body); text-wrap: balance; }
         .shift { --arr: clamp(1.5rem, 2.3vw, 2rem); --gx: clamp(1.25rem, 2.6vw, 2.5rem); display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); column-gap: var(--gx); align-items: start; }
         .shift-when { margin-bottom: 1rem; }
         .is-after .shift-when { color: var(--gold); }
-        .shift-title { font-size: min(3rem, calc((min(100vw, 1280px) - 2 * var(--gutter) - var(--arr) - 2 * var(--gx)) / 2 / 11.75)); font-weight: 700; line-height: 1.06; letter-spacing: -0.035em; color: var(--t-ink); }
+        .shift-title { font-size: min(var(--f-ask), calc((min(100vw, 1280px) - 2 * var(--gutter) - var(--arr) - 2 * var(--gx)) / 2 / 11.75)); font-weight: 700; line-height: 1.06; letter-spacing: -0.035em; color: var(--t-ink); }
         .shift-title .ph + .ph { margin-top: 0.08em; }
         .shift-text { max-width: 30em; margin-top: 1.375rem; font-size: var(--fs-body); line-height: 1.6; color: var(--body); }
-        .shift-say { margin-top: 1.375rem; font-size: min(2rem, calc((min(100vw, 1280px) - 2 * var(--gutter) - var(--arr) - 2 * var(--gx)) / 2 / 16.4)); line-height: 1.12; color: var(--t-ink); }
-        .shift-say .ph + .ph { margin-top: 0.32em; }
-        .shift-say + .shift-text { margin-top: 1.125rem; }
         .shift-join { max-width: 30em; margin-top: 1.125rem; padding-top: 1rem; border-top: 1px solid var(--rule); font-size: var(--fs-body); font-weight: 600; line-height: 1.5; color: var(--t-ink); text-wrap: balance; }
         .test-after .ph,
         .shift-text .ph,
         .about-text .ph { text-wrap: balance; }
-        .shift-to { display: block; width: var(--arr); height: var(--arr); margin-top: calc(var(--label) * 1.45 + 1rem + 0.4rem); color: var(--gold); }
+        .shift-to { display: block; width: var(--arr); height: var(--arr); margin-top: calc(var(--f-kick) * 1.35 + 1rem + 0.3rem); color: var(--gold); }
         .shift-to svg { display: block; width: 100%; height: 100%; }
         .tests { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
         .test { padding: clamp(2.25rem, 3.6vw, 3rem) var(--pad); }
-        .test-q { grid-column: 1 / -1; padding-block: clamp(2.75rem, 5vw, 4.5rem) clamp(2.25rem, 3.6vw, 3rem); }
+        .test-q { grid-column: 1 / -1; padding-block: clamp(2.25rem, 3.8vw, 3.25rem) clamp(2.25rem, 3.6vw, 3rem); }
         .test-dark { background: var(--ink-2); border: 1px solid var(--edge-ink); border-top: 0; }
         .test-dark + .test-dark { border-left: 0; }
         .test-wide { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); column-gap: clamp(1.75rem, 4vw, 3.5rem); align-items: start; }
-        .test-wide .test-r { padding-top: calc(var(--label) * 1.45 + 1.375rem); }
-        .test-wide .test-ask { margin-top: 0; }
-        .test-alone { margin-top: clamp(3rem, 5.2vw, 4.5rem); border-top: 1px solid var(--edge-ink); }
-        .test-tag { margin-bottom: 1.375rem; font-weight: 600; }
-        .cream .test-tag { color: var(--gold-cream); }
-        .w-leaders .cream .test-tag { color: #77623F; }
-        .test-dark .test-tag { color: var(--gold); }
-        .test-big { font-size: min(5.25rem, calc((min(100vw, 1280px) - 2 * var(--gutter) - 2 * var(--pad)) / 10.9)); line-height: 0.98; letter-spacing: -0.015em; color: var(--t-cream); }
+        .test-wide .test-r { padding-top: calc(var(--f-kick) * 1.35 + 0.875rem); }
         .test-two { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); column-gap: clamp(1.75rem, 4vw, 3.5rem); align-items: start; margin-top: clamp(2rem, 3.6vw, 3rem); padding-top: 1.5rem; border-top: 1px solid var(--rule); }
-        .test-more { font-size: clamp(1.625rem, 2.6vw, 2.25rem); line-height: 1.08; color: var(--t-cream); }
         .test-after { max-width: 32em; font-size: var(--fs-body); line-height: 1.6; color: var(--body); }
         .test-after b { font-weight: 700; color: var(--t-cream); }
-        .test-cap { font-size: clamp(1.75rem, 2.9vw, 2.5rem); line-height: 1; letter-spacing: -0.03em; color: var(--t-ink); }
-        .test-cap .ph + .ph { margin-top: 0.16em; }
-        .test-ask { margin-top: 1.375rem; font-size: clamp(1.75rem, 2.75vw, 2.375rem); line-height: 1.08; color: var(--t-ink); }
         .test-dark .test-after { margin-top: 1rem; }
         .test-dark .test-after b { color: var(--t-ink); }
-        .w-teams .verdict { font-size: clamp(1.625rem, 3.15vw, 2.75rem); font-weight: 700; line-height: 1.12; letter-spacing: -0.03em; }
-        .tf-end { margin-top: clamp(3rem, 5.6vw, 4.75rem); }
-        .cream .key { text-decoration-color: var(--gold-cream); }
-        .voice { padding-top: clamp(4.75rem, 9vw, 8rem); padding-bottom: clamp(0.5rem, 1.6vw, 1.25rem); }
-        .voice-text { font-size: clamp(2.5rem, 5.6vw, 5rem); line-height: 1.02; letter-spacing: -0.015em; color: var(--t-ink); }
+        .voice { padding-top: clamp(3rem, 6vw, 5rem); padding-bottom: clamp(0.5rem, 1.6vw, 1.25rem); }
+        .voice-text { font-size: clamp(2rem, 5.6vw, 5rem); line-height: 1.02; letter-spacing: -0.015em; color: var(--t-ink); }
         .voice-by { margin-top: clamp(1.5rem, 2.4vw, 2.25rem); color: var(--mute); }
         @media (min-width: 701px) {
             .voice-a { display: inline; }
         }
         .voice-two { margin-top: clamp(3rem, 5.2vw, 4.5rem); }
-        .voice-two-text { font-size: clamp(1.5rem, 2.9vw, 2.625rem); line-height: 1.12; color: var(--t-ink); }
-        .voice-two-text .voice-b { font-size: clamp(2.125rem, 4.5vw, 3.75rem); line-height: 1.02; letter-spacing: -0.015em; }
+        .voice-two-text { font-size: clamp(1.5rem, 6.92vw, max(1.6875rem, min(2.9vw, 2.625rem))); line-height: 1.12; color: var(--t-ink); }
+        .voice-two-text .voice-b { font-size: clamp(2rem, 4.6vw, 4rem); line-height: 1.02; letter-spacing: -0.015em; }
         .voice-two-text .voice-1 + .voice-b { margin-top: 0.3em; }
         .voice-two .voice-by { margin-top: clamp(1.25rem, 2vw, 1.75rem); }
         @media (min-width: 701px) {
@@ -781,18 +693,15 @@
         .act.act-final { min-height: clamp(318px, 26.5vw, 362px); }
         .act.ink { margin-top: calc(2 * var(--stair)); background: var(--ink-2); border: 1px solid var(--edge-ink); border-right: 0; }
         .act.sun { margin-top: var(--stair); }
-        .act-title { font-size: clamp(1.375rem, 1.95vw, 1.75rem); font-weight: 700; line-height: 1.12; letter-spacing: -0.028em; }
+        .act-title { font-size: var(--f-h3); font-weight: 700; line-height: 1.12; letter-spacing: -0.028em; }
         .act-text { font-size: var(--fs-body); line-height: 1.55; color: var(--body); }
         .act-next { position: absolute; top: 2.125rem; right: clamp(1.5rem, 2.6vw, 2.25rem); display: block; width: 1.25rem; height: 1.25rem; }
         .act-next svg { display: block; width: 100%; height: 100%; }
-        .act-list { list-style: none; margin-top: 0.875rem; }
-        .act-list li { padding: 0.7rem 0; border-top: 1px solid var(--rule); font-size: clamp(1.0625rem, 1.35vw, 1.1875rem); font-weight: 600; line-height: 1.3; letter-spacing: -0.012em; color: var(--t-cream); text-wrap: balance; }
-        .act-list li:last-child { padding-bottom: 0; }
         .aud { margin-top: clamp(3rem, 5.2vw, 4.5rem); padding-top: 1.5rem; border-top: 1px solid var(--rule); }
-        .aud-title { font-size: clamp(1.5rem, 2.2vw, 1.875rem); font-weight: 700; line-height: 1.15; letter-spacing: -0.028em; color: var(--t-ink); }
+        .aud-title { font-size: var(--f-line); font-weight: 600; line-height: 1.2; letter-spacing: -0.022em; color: var(--t-ink); }
         .aud-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: clamp(1.75rem, 4vw, 3.5rem); margin-top: clamp(1.5rem, 2.6vw, 2.25rem); }
-        .aud-list dt { margin-bottom: 0.625rem; color: var(--gold); }
-        .aud-open { max-width: 25em; font-size: clamp(1.1875rem, 1.55vw, 1.375rem); font-weight: 600; line-height: 1.32; letter-spacing: -0.016em; color: var(--t-ink); text-wrap: balance; }
+        .aud-list dt { margin-bottom: 0.5rem; }
+        .aud-open { max-width: 25em; font-size: var(--f-lead); font-weight: 600; line-height: 1.32; letter-spacing: -0.016em; color: var(--t-ink); text-wrap: balance; }
         .more summary { display: flex; width: fit-content; list-style: none; cursor: pointer; }
         .more summary::-webkit-details-marker { display: none; }
         .more summary:focus-visible { outline: 2px solid var(--focus); outline-offset: 4px; }
@@ -801,26 +710,26 @@
         .hours { margin-top: clamp(2rem, 3.2vw, 2.75rem); border-top: 1px solid var(--rule); }
         .said { margin-top: 0.5rem; }
         .day-strip { display: flex; flex-wrap: wrap; gap: 0.4rem 1.75rem; padding: 0.25rem 0 0.5rem; font-size: 1rem; line-height: 1.4; color: var(--body); }
-        .day-strip .label { margin-right: 0.45em; color: var(--gold); }
-        .day-strip .day-strip-lead { flex: 0 0 100%; margin: 0.25rem 0 0; color: var(--mute); }
+        .day-strip .at { margin-right: 0.45em; font-weight: 700; font-variant-numeric: tabular-nums; color: var(--t-ink); }
+        .day-strip .day-strip-lead { flex: 0 0 100%; margin: 0.25rem 0 0; }
         .ext-row { display: grid; grid-template-columns: minmax(0, 3.6fr) minmax(0, 8.4fr); column-gap: clamp(1.5rem, 3vw, 3rem); align-items: start; padding: 1.75rem 0 2rem; border-top: 1px solid var(--rule); }
         .ext { padding-top: 1.75rem; border-top: 1px solid var(--rule); }
         .ext-row:first-child { padding-top: 0; border-top: 0; }
         .ext-row:last-child { padding-bottom: 0; }
-        .ext-name { font-size: clamp(1.375rem, 1.95vw, 1.75rem); font-weight: 700; line-height: 1.12; letter-spacing: -0.028em; color: var(--t-ink); }
-        .ext-when { margin-top: 0.6rem; color: var(--gold); }
+        .ext-name { font-size: var(--f-h3); font-weight: 700; line-height: 1.12; letter-spacing: -0.028em; color: var(--t-ink); }
+        .ext-when { margin-top: 0.5rem; }
         .ext-text { max-width: 36em; font-size: var(--fs-body); line-height: 1.6; color: var(--body); }
-        .ext-sig { margin-bottom: 0.75rem; font-size: clamp(1.375rem, 1.95vw, 1.75rem); font-weight: 700; line-height: 1.15; letter-spacing: -0.028em; color: var(--t-ink); }
+        .ext-sig { margin-bottom: 0.875rem; font-size: var(--f-line); font-weight: 600; line-height: 1.2; letter-spacing: -0.022em; color: var(--t-ink); }
         .solo-list { list-style: none; max-width: 46rem; margin-top: 0.5rem; }
         .solo-list li { padding: 0.875rem 0 0.95rem; border-top: 1px solid var(--rule); }
         .solo-list li:last-child { padding-bottom: 0; }
         .solo-list dl { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); column-gap: clamp(1.25rem, 2.4vw, 2.25rem); align-items: end; }
-        .solo-list dt { margin-bottom: 0.45rem; color: var(--mute); }
+        .solo-list dt { margin-bottom: 0.3rem; }
         .solo-list li + li dt { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-        .solo-said dd { font-size: clamp(1.25rem, 1.55vw, 1.4375rem); line-height: 1.2; color: var(--mute); }
-        .solo-ask dd { font-size: clamp(1.4375rem, 1.85vw, 1.6875rem); line-height: 1.12; letter-spacing: -0.005em; color: var(--t-ink); }
+        .solo-said dd { font-size: var(--fs-body); line-height: 1.4; color: var(--mute); }
+        .solo-ask dd { font-size: var(--f-lead); font-weight: 600; line-height: 1.3; letter-spacing: -0.012em; color: var(--t-ink); }
         .w-leaders .about-lead,
-        .w-teams .about-lead { font-size: clamp(1.5rem, 2.2vw, 1.875rem); font-weight: 700; line-height: 1.15; letter-spacing: -0.028em; }
+        .w-teams .about-lead { font-size: var(--f-line); font-weight: 700; line-height: 1.15; letter-spacing: -0.028em; }
         .w-leaders .about-who { margin-bottom: 0.875rem; }
         .w-leaders .about-base .about-text { font-weight: 600; color: var(--t-cream); }
         .w-leaders .about-text b { font-weight: 700; color: var(--t-cream); }
@@ -828,7 +737,7 @@
             .w-leaders .about-base .about-facts { display: grid; gap: 0.25rem; }
             .w-leaders .about-facts .sep { display: none; }
         }
-        .about-who { margin-bottom: 0.5rem; font-size: 1.1875rem; font-weight: 700; line-height: 1.2; letter-spacing: -0.02em; color: var(--t-cream); }
+        .about-who { margin-bottom: 0.5rem; font-size: var(--f-lead); font-weight: 700; line-height: 1.2; letter-spacing: -0.02em; color: var(--t-cream); }
         .about-base .about-facts { display: flex; flex-wrap: wrap; gap: 0.3rem 0.7em; margin: 1.125rem 0 0; }
         .w-leaders .contact,
         .w-teams .contact { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); column-gap: clamp(1.75rem, 3.4vw, 3rem); align-items: center; padding: clamp(2.5rem, 4.4vw, 3.75rem) var(--pad); text-align: left; }
@@ -838,7 +747,7 @@
         .w-leaders .contact .contact-text,
         .w-teams .contact .contact-text { max-width: 30em; margin: 0 0 1.375rem; font-size: var(--fs-body); line-height: 1.6; text-wrap: balance; }
         .w-leaders .contact-mail,
-        .w-teams .contact-mail { font-size: clamp(1.25rem, 1.8vw, 1.5rem); }
+        .w-teams .contact-mail { font-size: clamp(1.1875rem, 1.8vw, 1.5625rem); }
         .w-leaders .contact-go,
         .w-teams .contact-go { justify-content: flex-start; margin-top: 1rem; }
         .w-leaders .contact .btn,
@@ -848,17 +757,9 @@
         .w-leaders .contact-note,
         .w-teams .contact-note { margin-top: 0.875rem; }
         .w-leaders .copy-said,
-        .w-teams .copy-said { position: static; min-height: 1.45em; margin-top: 0.5rem; }
-        .test-big.is-two { font-size: min(4.5rem, calc((min(100vw, 1280px) - 2 * var(--gutter) - 2 * var(--pad)) / 14.6)); line-height: 1; }
-        @media (min-width: 601px) {
-            .w-teams .test-big.is-two { font-size: min(4.5rem, calc((min(100vw, 1280px) - 2 * var(--gutter) - 2 * var(--pad)) / 15.2)); }
-        }
-        .w-leaders .test-big .key { text-decoration-thickness: 3px; text-underline-offset: 0.12em; }
+        .w-teams .copy-said { position: static; min-height: 1.45em; margin: 0.5rem 0 calc(-1.45em - 0.5rem); }
         @media (min-width: 601px) {
             .keep { white-space: nowrap; }
-        }
-        @media (min-width: 901px) {
-            .test-ask { font-size: min(clamp(1.75rem, 2.75vw, 2.375rem), calc(((min(100vw, 1280px) - 2 * var(--gutter)) / 2 - 2 * var(--pad)) / 12.9)); }
         }
         @media screen and (prefers-reduced-motion: no-preference) {
             .reveal { transition: opacity 0.9s var(--ease) var(--d, 0s), translate 0.9s var(--ease) var(--d, 0s); }
@@ -886,14 +787,12 @@
             .why { grid-template-rows: none; row-gap: 1.75rem; }
             .why > li { display: block; }
             .test-wide { display: block; }
-            .test-wide .test-r { padding-top: 0; }
-            .test-wide .test-ask { margin-top: 1.375rem; }
+            .test-wide .test-r { padding-top: 0; margin-top: 1.125rem; }
             .shift { row-gap: 1.25rem; }
-            .shift-title { font-size: min(2.5rem, calc((100vw - 2 * var(--gutter)) / 11.75)); }
-            .shift-say { font-size: min(2rem, calc((100vw - 2 * var(--gutter)) / 12.4)); }
+            .shift-title { font-size: min(var(--f-ask), calc((100vw - 2 * var(--gutter)) / 13.4)); }
             .shift-to { width: 1.5rem; height: 1.5rem; margin-top: 0.25rem; rotate: 90deg; }
             .test { padding: 2.25rem var(--pad) 2.5rem; }
-            .test-q { padding-block: 2.5rem 2.25rem; }
+            .test-q { padding-block: 2.25rem 2.25rem; }
             .test-two { row-gap: 1.125rem; }
             .test-dark + .test-dark { border-left: 1px solid var(--edge-ink); }
             .act,
@@ -921,21 +820,14 @@
             .hero-left { gap: 1.5rem; }
             .hero-face { width: 60px; height: 72px; }
             .hero-by { gap: 1rem; }
-            .hero-name { font-size: 1.125rem; }
-            .w-leaders .hero-offer { font-size: 0.8125rem; font-weight: 700; letter-spacing: 0.08em; white-space: nowrap; }
+            .hero-name { font-size: 1.0625rem; }
             .hero-go { margin-top: 1.5rem; }
             .hero-go .btn { width: 100%; }
             .day-strip { display: grid; row-gap: 0.5rem; }
-            .test-big { font-size: calc((100vw - 2 * var(--gutter) - 2 * var(--pad)) / 8.5); }
-            .test-big.is-two { font-size: calc((100vw - 2 * var(--gutter) - 2 * var(--pad)) / 9); line-height: 1.02; }
-            .w-leaders .test-more { font-size: min(1.625rem, calc((100vw - 2 * var(--gutter) - 2 * var(--pad)) / 10.8)); }
             .brk { display: block; }
             .figs { padding: 0; }
-            .test-cap { font-size: min(1.75rem, calc((100vw - 2 * var(--gutter) - 2 * var(--pad)) / 10.6)); }
-            .test-ask { font-size: min(1.75rem, calc((100vw - 2 * var(--gutter) - 2 * var(--pad)) / 9.6)); }
             .offer-case { font-size: min(1.375rem, calc((100vw - 2 * var(--gutter) - 2 * var(--pad)) / 12.9)); }
             .hero-meta { display: grid; justify-content: start; gap: 0.4rem; }
-            .w-teams .verdict { font-size: min(1.625rem, calc((100vw - 2 * var(--gutter)) / 13.9)); }
             .figs-clients { margin-inline: 0; }
             .figs-logos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); justify-items: center; align-items: center; gap: 1.375rem 0; --u: 16px; }
             .figs-logos .client-logo:nth-child(3n + 1) { justify-self: start; }
@@ -949,15 +841,8 @@
             .footer .nw { display: block; }
             .footer .sep { display: none; }
             .contact-text { text-wrap: balance; }
-            .contact-text .ph:not(:last-child) { display: inline; }
             .contact-go { flex-direction: column; align-items: stretch; }
             .copy { min-height: 52px; }
-        }
-        @media (max-width: 374px) {
-            .w-leaders .hero-offer { font-size: 0.75rem; }
-        }
-        @media (max-width: 340px) {
-            .w-leaders .hero-offer { white-space: normal; }
         }
         @property --ink { syntax: '<color>'; inherits: true; initial-value: #050409; }
         @property --ink-2 { syntax: '<color>'; inherits: true; initial-value: #0B0A10; }
@@ -1021,7 +906,7 @@
             color: var(--t-ink);
         }
         .nav-link { position: relative; }
-        .here { position: absolute; right: 0.14em; bottom: 0.3rem; left: 0; height: 2px; background: var(--gold); }
+        .here { position: absolute; right: 0; bottom: 0.3rem; left: 0; height: 2px; background: var(--gold); }
         nav { background: var(--veil); border-bottom-color: var(--hair); }
         .hero-geo { color: var(--quiet); }
         .copy { border-color: var(--edge-btn); }
@@ -1037,28 +922,6 @@
             --rule:  rgba(11, 15, 36, 0.26);
             --dot: #3D43A8;
         }
-        .w-teams .hero-offer,
-        .door.w-teams .door-tag {
-            display: flex;
-            width: fit-content;
-            padding: 0.42em 0.7em 0.4em;
-            background: var(--gold);
-            color: var(--ink);
-            font-weight: 600;
-        }
-        .w-teams .hero-offer { flex-wrap: wrap; column-gap: 0.72em; margin-bottom: 0.6rem; }
-        @media (max-width: 520px) {
-            .w-teams .hero-offer { width: min-content; }
-        }
-        .w-leaders .tag { display: block; }
-        .w-teams .tag { display: block; color: var(--gold); font-weight: 600; }
-        .w-teams .cream .key {
-            text-decoration: none;
-            margin: 0 -0.1em;
-            padding: 0 0.1em;
-            background: linear-gradient(#FFD84A, #FFD84A) 0 68% / 100% 0.8em no-repeat;
-        }
-        .w-teams .sun .key { background-image: linear-gradient(#FFFFFF, #FFFFFF); }
         .w-teams .hero-face,
         .w-teams .about-photo { filter: grayscale(1) contrast(1.04); }
         .w-teams .nav-contact { border-color: rgba(180, 185, 224, 0.42); }
@@ -1076,7 +939,6 @@
         .foot { padding-top: clamp(3rem, 5vw, 4.5rem); }
         .foot .footer { margin-top: 0; }
         .door-card { position: relative; display: grid; grid-template-columns: 7fr 5fr; min-height: clamp(320px, 31vw, 430px); }
-        .door-tag { color: var(--gold); }
         .door-title { font-size: clamp(2.5rem, 5.35vw, 4.75rem); line-height: 0.92; letter-spacing: -0.042em; color: var(--t-ink); }
         .door-go { align-self: flex-start; }
         .door-go::after { content: ''; position: absolute; inset: 0; }
@@ -1087,12 +949,7 @@
         .door-card.is-slim { grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; column-gap: clamp(1.5rem, 3vw, 2.75rem); min-height: 0; padding: 1.75rem var(--pad); background: var(--ink-2); border: 1px solid var(--edge-ink); }
         .is-slim .door-title { font-size: clamp(1.375rem, 2.1vw, 1.875rem); font-weight: 700; line-height: 1.15; letter-spacing: -0.025em; text-wrap: balance; }
         .is-slim .door-go { align-self: center; color: var(--t-ink); }
-        .door-card.is-two { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); column-gap: clamp(1.75rem, 3.4vw, 3rem); align-items: center; min-height: 0; padding: clamp(2rem, 3.2vw, 2.75rem) var(--pad); background: var(--ink-2); border: 1px solid var(--edge-ink); }
-        .is-two .door-title { margin-top: 1.125rem; font-size: clamp(1.5rem, 2.3vw, 2rem); font-weight: 700; line-height: 1.12; letter-spacing: -0.028em; text-wrap: balance; }
-        .is-two .door-go { margin-top: 0.5rem; color: var(--t-ink); }
         @media (max-width: 900px) {
-            .door-card.is-two { grid-template-columns: minmax(0, 1fr); row-gap: 1.75rem; padding: 2.25rem var(--pad); }
-            .is-two .door-title { font-size: min(1.5rem, calc((100vw - 2 * var(--gutter) - 2 * var(--pad)) / 12.4)); }
             .door-card.is-slim { grid-template-columns: minmax(0, 1fr); row-gap: 0.75rem; padding: 2rem var(--pad); }
             .is-slim .door-go { align-self: flex-start; }
             .door-card { grid-template-columns: minmax(0, 1fr); min-height: 0; }
@@ -1130,7 +987,6 @@
             .w-teams .hero-right .hero-go { margin-top: auto; padding-top: 2rem; }
         }
         @media (min-width: 901px) {
-            .w-leaders .hero-days { font-size: clamp(1rem, 1.42vw, 1.125rem); line-height: 1.46; }
             .w-leaders .hero-right .hero-go { padding-top: 1.125rem; }
             .w-leaders .hero-prep { margin-top: 0.75rem; }
         }
@@ -1140,15 +996,288 @@
         @media (min-width: 901px) {
             .w-teams .hero-qs { font-size: min(2.75rem, calc(var(--hw) / 10)); }
             .w-teams .hero-both { margin-top: 1.375rem; font-size: clamp(1.1875rem, 1.39vw, 1.25rem); }
-            .w-teams .hero-how,
-            .w-teams .hero-days { font-size: clamp(1rem, 1.42vw, 1.125rem); line-height: 1.44; }
+            .w-teams .hero-how { font-size: clamp(1rem, 1.42vw, 1.125rem); line-height: 1.44; }
             .w-teams .hero-how { margin-top: 0.625rem; }
-            .w-teams .hero-days { margin-top: 0.5rem; }
             .w-teams .hero-right .hero-go { padding-top: 1.25rem; }
             .w-teams .hero-prep { margin-top: 0.75rem; }
         }
         @media (min-width: 901px) and (max-width: 960px) {
             .w-leaders .hero-both { margin-top: 1.25rem; }
+        }
+        :root {
+            --f-chap: clamp(1.875rem, 3.5vw, 2.875rem);
+            --f-line: clamp(1.375rem, 2.3vw, 1.875rem);
+            --f-h3:   clamp(1.375rem, 1.75vw, 1.5625rem);
+            --f-ask:  clamp(1.5rem, 2.8vw, 2.25rem);
+            --f-lead: clamp(1.1875rem, 1.5vw, 1.3125rem);
+            --f-kick: 0.9375rem;
+            --f-meta: 0.875rem;
+        }
+        @media (min-width: 601px) {
+            :root { --f-kick: 1rem; }
+        }
+        .w-leaders { --chap-rule: rgba(242, 237, 227, 0.42); }
+        .w-teams { --chap-rule: rgba(255, 255, 255, 0.42); }
+        .kick { font-size: var(--f-kick); font-weight: 600; line-height: 1.35; color: var(--mute); }
+        .meta { font-size: var(--f-meta); font-weight: 400; line-height: 1.45; color: var(--mute); }
+        .hero-geo,
+        .hero-meta { line-height: 1.3; min-height: calc(1.125rem + 1.3em + 1px); }
+        @media (min-width: 901px) and (max-width: 1180px) {
+            .hero-geo,
+            .hero-meta { min-height: calc(1.125rem + 2.6em + 1px); }
+        }
+        @media (max-width: 900px) {
+            .hero-geo,
+            .hero-meta { min-height: 0; }
+        }
+        .vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+        .voice-by { font-weight: 600; color: var(--body); }
+        .copy-said { font-weight: 600; color: var(--t-cream); }
+        .footer .meta { text-wrap: balance; }
+        .door-kind { color: var(--gold); }
+        .nav-contact { padding: 0 1.125rem; font-size: 0.875rem; font-weight: 600; letter-spacing: 0; text-transform: none; }
+        @media (max-width: 400px) {
+            .nav-contact { padding: 0 0.875rem; }
+        }
+        .toc { display: none; }
+        @media screen and (prefers-reduced-motion: no-preference) and (max-width: 720px) {
+            .reveal { transition-duration: 0.45s; }
+        }
+        @media (max-width: 720px) {
+            nav,
+            .nav-links { background: var(--ink); }
+            .toc:not([hidden]) {
+                display: block;
+                position: absolute;
+                z-index: -1;
+                top: 100%;
+                left: 0;
+                right: 0;
+                background: var(--ink);
+                border-bottom: 1px solid var(--hair);
+                transition: translate 0.3s var(--ease), opacity 0.2s var(--ease), visibility 0s;
+            }
+            nav:not(.has-chap) .toc { translate: 0 -100%; opacity: 0; visibility: hidden; transition: translate 0.3s var(--ease), opacity 0.2s var(--ease), visibility 0s 0.3s; }
+            .toc-now {
+                display: flex;
+                align-items: center;
+                gap: 0.625rem;
+                width: 100%;
+                min-height: 44px;
+                padding: 0 1.25rem;
+                background: none;
+                border: 0;
+                border-radius: 0;
+                font-family: var(--sans);
+                font-size: 0.9375rem;
+                font-weight: 600;
+                line-height: 1.2;
+                text-align: left;
+                color: var(--t-ink);
+                cursor: pointer;
+            }
+            .toc-now:focus-visible { outline-offset: -3px; }
+            .toc-n { font-weight: 700; font-variant-numeric: tabular-nums; color: var(--gold); }
+            .toc-name { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+            .toc-now svg { flex: none; width: 0.875rem; height: 0.875rem; margin-left: auto; color: var(--mute); transition: rotate 0.3s var(--ease); }
+            .toc-now[aria-expanded="true"] svg { rotate: 180deg; }
+            .toc-list { list-style: none; max-height: calc(100vh - 8rem); max-height: calc(100dvh - 8rem); overflow-y: auto; overscroll-behavior: contain; padding: 0.125rem 0 0.5rem; border-top: 1px solid var(--hair); box-shadow: 0 1.5rem 2rem -0.5rem rgba(0, 0, 0, 0.55); }
+            .toc-list a { display: flex; align-items: baseline; gap: 0.75rem; min-height: 44px; padding: 0.7rem 1.25rem 0.65rem; font-size: 1rem; font-weight: 600; line-height: 1.25; color: var(--t-ink); text-decoration: none; }
+            .toc-list a:focus-visible { outline-offset: -3px; }
+            .toc-list a[aria-current="true"] { color: var(--gold); }
+            #contact,
+            .chap { scroll-margin-top: 3.5rem; }
+            #one-day,
+            #two-days,
+            #one-to-one { scroll-margin-top: 7.5rem; }
+        }
+        @media (min-width: 721px) {
+            #one-day,
+            #two-days,
+            #one-to-one { scroll-margin-top: 5.75rem; }
+        }
+        .w-leaders .chap,
+        .w-teams .chap { padding-top: clamp(5rem, 9.5vw, 8.5rem); }
+        .w-leaders .part,
+        .w-teams .part { padding-top: clamp(2.75rem, 4.8vw, 4rem); }
+        .chap-head { margin-bottom: clamp(1.75rem, 3vw, 2.5rem); padding-top: 1.125rem; border-top: 1px solid var(--chap-rule); }
+        .chap-n { font-size: var(--f-kick); font-weight: 700; line-height: 1.2; letter-spacing: 0.02em; font-variant-numeric: tabular-nums; color: var(--gold); }
+        .chap-title { margin-top: 0.5rem; font-size: var(--f-chap); font-weight: 700; line-height: 1.08; letter-spacing: -0.034em; color: var(--t-ink); text-wrap: balance; }
+        .chap-line { max-width: 28em; margin-top: clamp(1rem, 1.6vw, 1.375rem); font-size: var(--f-line); font-weight: 600; line-height: 1.2; letter-spacing: -0.022em; color: var(--t-ink); text-wrap: balance; }
+        .chap-sub { max-width: 36em; margin-top: 0.875rem; font-size: var(--fs-body); line-height: 1.55; color: var(--body); text-wrap: balance; }
+        .chap-sub + .chap-sub { margin-top: 0.5rem; }
+        .chap-sub b { font-weight: 700; color: var(--t-ink); }
+        .part-line { max-width: none; margin: 0 0 clamp(1.5rem, 2.6vw, 2.25rem); padding-top: 1.375rem; border-top: 1px solid var(--rule); }
+        .chap-head + .ext { padding-top: 0; border-top: 0; }
+        .hero-kind { display: block; font-size: var(--f-kick); font-weight: 600; line-height: 1.3; color: var(--gold); }
+        .hero-promise { font-weight: 600; }
+        .hero-fmts { list-style: none; margin-top: 1rem; border-top: 1px solid var(--rule); }
+        .hero-fmts li { padding: 0.125rem 0 0.7rem; border-bottom: 1px solid var(--rule); }
+        .hero-fmt { display: flex; align-items: center; gap: 0.625rem; min-height: 44px; font-size: 1.1875rem; font-weight: 700; line-height: 1.2; letter-spacing: -0.015em; color: var(--t-cream); text-decoration: none; }
+        .hero-fmt-name { text-decoration: underline; text-decoration-color: var(--dot); text-decoration-thickness: 1px; text-underline-offset: 0.3em; transition: text-decoration-color 0.25s var(--ease); }
+        .hero-fmt:hover .hero-fmt-name { text-decoration-color: currentColor; }
+        .hero-fmt svg { flex: none; width: 0.9em; height: 0.9em; }
+        .hero-fmt-if { display: block; font-size: 1rem; line-height: 1.4; color: var(--body); }
+        .w-teams .sun .chip { background: #0B0F24; color: #FFFFFF; }
+        .w-teams .hero-prep { margin-top: 0.875rem; }
+        @media (min-width: 901px) {
+            .hero-fmts { margin-top: 0.875rem; }
+            .hero-fmts li { padding: 0.5rem 0 0.55rem; }
+            .hero-fmt { min-height: 44px; margin-block: -0.6rem; font-size: clamp(1.0625rem, 1.35vw, 1.1875rem); }
+            .hero-fmt-if { margin-top: 0.2rem; font-size: clamp(0.9375rem, 1.25vw, 1rem); }
+        }
+        .ask-xl { font-size: var(--f-ask); font-weight: 700; line-height: 1.08; letter-spacing: -0.034em; text-wrap: balance; }
+        .ask-m { font-size: var(--f-h3); font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; text-wrap: balance; }
+        .test-kind { margin-bottom: 0.875rem; }
+        .test-wide .ask-m + .test-after { margin-top: 1rem; }
+        .offer-pick { margin-top: 0.625rem; font-size: clamp(1.0625rem, 1.5vw, 1.3125rem); font-weight: 700; line-height: 1.3; letter-spacing: -0.012em; color: var(--t-cream); }
+        .shift-lead { max-width: 24em; margin-top: 1.375rem; font-size: clamp(1.1875rem, 1.75vw, 1.5625rem); font-weight: 700; line-height: 1.24; letter-spacing: -0.02em; color: var(--t-ink); }
+        .shift-lead .ph + .ph { margin-top: 0.3em; }
+        .shift-lead + .shift-text { margin-top: 1.125rem; }
+        .longer { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); column-gap: clamp(1.75rem, 4vw, 3.5rem); align-items: start; padding-top: 1.375rem; border-top: 1px solid var(--rule); }
+        .longer-lead { font-size: var(--f-h3); font-weight: 700; line-height: 1.2; letter-spacing: -0.025em; color: var(--t-ink); text-wrap: balance; }
+        .longer-text { max-width: 35em; font-size: var(--fs-body); line-height: 1.6; color: var(--body); }
+        .longer-text .ph + .ph { margin-top: 0.75rem; }
+        .longer-text b { font-weight: 700; color: var(--t-ink); }
+        .longer-go { margin-top: 0.75rem; }
+        @media (max-width: 900px) {
+            .longer { grid-template-columns: minmax(0, 1fr); }
+            .longer { row-gap: 1rem; }
+        }
+        @media (max-width: 374px) {
+            .day-strip .nw { white-space: normal; }
+        }
+        @media (max-width: 359px) {
+            .hero-fmt { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 0.625rem; row-gap: 0.4rem; align-items: start; }
+            .hero-fmt .chip { grid-column: 1 / -1; justify-self: start; }
+            .hero-fmt-if { margin-top: 0.3rem; }
+        }
+        @media (max-width: 600px) {
+            .hero-fmt { align-items: flex-start; padding-top: 0.625rem; padding-bottom: 0.375rem; }
+            .hero-fmt .chip { margin-top: -0.1em; }
+            .hero-fmt svg { margin-top: 0.2em; margin-left: auto; }
+            .toc-list a { font-size: 1rem; }
+        }
+        :root {
+            --f-n:    0.8125rem;
+            --f-name: 1.0625rem;
+            --f-chap: clamp(1.75rem, 7.7vw, 2rem);
+            --f-xl:   clamp(2.25rem, 10.2vw, 2.625rem);
+        }
+        @media (min-width: 601px) {
+            :root {
+                --f-name: 1.125rem;
+                --f-chap: clamp(2rem, 3.5vw, 2.875rem);
+                --f-xl:   clamp(2.75rem, 5vw, 4rem);
+            }
+        }
+        .chap-id { display: flex; align-items: baseline; gap: 0.625rem; }
+        .chap-n { flex: none; font-size: var(--f-n); letter-spacing: 0.04em; }
+        .chap-n::after { content: '/'; margin-left: 0.625rem; font-weight: 400; color: var(--mute); }
+        .chap-title { margin-top: 0; font-size: var(--f-name); font-weight: 600; line-height: 1.3; letter-spacing: -0.008em; text-wrap: wrap; }
+        .chap-line { margin-top: clamp(1.25rem, 2.2vw, 1.875rem); font-size: var(--f-chap); font-weight: 700; line-height: 1.08; letter-spacing: -0.034em; }
+        .chap-line.is-xl { font-size: var(--f-xl); line-height: 1.02; letter-spacing: -0.04em; }
+        .chap-sub { margin-top: clamp(0.875rem, 1.4vw, 1.125rem); }
+        .chap-line.is-xl + .chap-sub { margin-top: clamp(1.125rem, 1.8vw, 1.5rem); }
+        .chap-head > .sec-note { margin-top: 0.75rem; }
+        .part-line { font-size: var(--f-line); font-weight: 700; line-height: 1.15; letter-spacing: -0.028em; color: var(--t-ink); text-wrap: balance; }
+        .split { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); column-gap: clamp(1.75rem, 4vw, 3.5rem); align-items: start; margin-top: clamp(2.5rem, 4.4vw, 3.5rem); padding-top: 1.375rem; border-top: 1px solid var(--rule); }
+        .hero-kind { font-size: 1rem; font-weight: 700; letter-spacing: 0.005em; }
+        @media (min-width: 601px) {
+            .hero-kind { font-size: 1.125rem; }
+        }
+        .w-teams .hero-team { font-size: var(--f-lead); }
+        @media (min-width: 901px) {
+            .w-leaders .hero-both { margin-top: 1.375rem; font-size: clamp(1.1875rem, 1.39vw, 1.25rem); }
+            .w-teams .hero-prep { margin-top: 0.75rem; }
+        }
+        @media (min-width: 901px) and (max-width: 960px) {
+            .w-leaders .hero-left { padding-top: 2.25rem; padding-bottom: 2.25rem; }
+            .w-leaders .hero-right { padding-top: 2.25rem; padding-bottom: 2.25rem; gap: 1.5rem; }
+        }
+        @media (min-width: 901px) {
+            .figs-logos { --u: 17.25px; }
+        }
+        .w-leaders .about-lead,
+        .w-teams .about-lead { margin-bottom: 1.25rem; font-size: clamp(1.5rem, 2.3vw, 1.875rem); line-height: 1.1; letter-spacing: -0.032em; }
+        .onward-title { font-size: var(--f-line); font-weight: 700; line-height: 1.15; letter-spacing: -0.028em; color: var(--t-ink); }
+        .onward-text { max-width: 35em; font-size: var(--fs-body); line-height: 1.6; color: var(--body); }
+        .onward-text .ph { text-wrap: balance; }
+        .onward-text .ph + .ph { margin-top: 0.625rem; }
+        .onward-more { margin-top: 0.375rem; }
+        .shift-lead { max-width: none; font-size: clamp(1.375rem, 2.1vw, 1.75rem); line-height: 1.2; letter-spacing: -0.024em; }
+        .sides-title { font-size: var(--f-h3); font-weight: 700; line-height: 1.2; letter-spacing: -0.025em; color: var(--t-ink); text-wrap: balance; }
+        .sides-text { max-width: 35em; font-size: var(--fs-body); line-height: 1.6; color: var(--body); }
+        .tf-close { margin-top: clamp(2.5rem, 4.4vw, 3.5rem); padding-top: 1.375rem; border-top: 1px solid var(--rule); font-size: var(--f-line); font-weight: 600; line-height: 1.2; letter-spacing: -0.022em; color: var(--t-ink); }
+        .act-say { margin-top: 0.875rem; padding-top: 0.875rem; border-top: 1px solid var(--rule); font-size: var(--f-lead); font-weight: 600; line-height: 1.3; letter-spacing: -0.012em; color: var(--t-cream); }
+        .act-say .ph { text-wrap: balance; }
+        .act-say .ph + .ph { margin-top: 0.5rem; }
+        .longer { display: block; padding: clamp(2.25rem, 3.8vw, 3.25rem) var(--pad) clamp(2rem, 3.4vw, 2.75rem); background: var(--ink-2); border: 1px solid var(--edge-ink); }
+        .longer-ask { color: var(--t-ink); }
+        .longer-two { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); column-gap: clamp(1.75rem, 4vw, 3.5rem); align-items: start; margin-top: clamp(1.75rem, 3vw, 2.5rem); padding-top: clamp(1.5rem, 2.4vw, 2rem); border-top: 1px solid var(--rule); }
+        .longer-lead { max-width: 24em; font-size: var(--f-lead); font-weight: 600; line-height: 1.38; letter-spacing: -0.012em; color: var(--t-ink); text-wrap: balance; }
+        .longer-text { margin-top: 0; }
+        .longer-text .ph + .ph { margin-top: 0.625rem; }
+        .longer-go { margin-top: 0.875rem; }
+        @media (max-width: 900px) {
+            .split { grid-template-columns: minmax(0, 1fr); row-gap: 1.25rem; }
+            .sides { row-gap: 0.875rem; }
+            .longer-two { grid-template-columns: minmax(0, 1fr); row-gap: 1rem; }
+        }
+        @media (max-width: 600px) {
+            .longer { padding: 2.25rem var(--pad); }
+        }
+        .toc-go,
+        .toc-out { display: none; }
+        @media (max-width: 720px) {
+            nav { padding-block: 0.625rem; transition: translate 0.3s var(--ease); }
+            .nav-contact { position: relative; min-height: 36px; }
+            .nav-contact::after { content: ''; position: absolute; inset: -5px 0; }
+            .hero { padding-top: calc(57px + 45px + 0.75rem); }
+            nav.is-down { translate: 0 -100%; }
+            nav:not(.is-down) .toc { translate: 0 -100%; opacity: 0; visibility: hidden; transition: translate 0.3s var(--ease), opacity 0.2s var(--ease), visibility 0s 0.3s; }
+            .toc:not([hidden]) { display: flex; flex-wrap: wrap; align-items: center; }
+            .toc-now { flex: 1 1 0; width: auto; min-width: 0; min-height: 48px; padding-right: 0.5rem; }
+            .toc-now svg { margin-left: 0; }
+            .toc-now .toc-n:empty { display: none; }
+            .toc-go { flex: none; display: inline-flex; align-items: center; min-height: 48px; padding: 0 1.25rem 0 1rem; font-size: 0.9375rem; font-weight: 600; color: var(--gold); text-decoration: none; }
+            .toc-go:focus-visible { outline-offset: -3px; }
+            .toc-go[hidden] { display: none; }
+            .toc-list { flex: 0 0 100%; max-height: calc(100vh - 4.5rem); max-height: calc(100dvh - 4.5rem); }
+            .toc-list ol,
+            .toc-list ul { list-style: none; }
+            .toc-list .toc-n { flex: none; min-width: 1.4em; }
+            .toc-list ul a { padding-left: calc(1.25rem + 1.4em + 0.75rem); align-items: center; }
+            .toc-list .chip { font-size: 0.875rem; }
+            .toc-out { display: block; margin-top: 0.125rem; border-top: 1px solid var(--hair); }
+            .toc-out a { align-items: center; justify-content: space-between; color: var(--mute); }
+            .toc-out svg { flex: none; width: 1em; height: 1em; }
+            #one-day,
+            #two-days,
+            #one-to-one { scroll-margin-top: 4.25rem; }
+        }
+        @media (max-width: 345px) {
+            .w-teams .hero-both .nw,
+            .longer-lead .nw,
+            .longer-text .nw,
+            .onward-text .nw { white-space: normal; }
+        }
+        @media (max-width: 345px) {
+            .w-teams .hero-both .ph { text-wrap: balance; }
+        }
+        @media (min-width: 901px) and (max-width: 960px) {
+            .act-text .nw { white-space: normal; }
+        }
+        @media (max-width: 600px) {
+            .voice-text { font-size: clamp(1.5rem, 6.92vw, 1.6875rem); line-height: 1.12; }
+            .voice-two-text .voice-b { font-size: inherit; line-height: inherit; letter-spacing: inherit; }
+        }
+        @media (max-width: 900px) {
+            .longer-ask { font-size: min(var(--f-chap), calc((100vw - 2 * var(--gutter) - 2 * var(--pad) - 2px) / 8.6)); }
+        }
+        .w-teams .hero-title { font-size: min(6rem, calc(((min(100vw, 1280px) - 2 * var(--gutter)) * var(--split) - 2 * var(--pad)) / 8.02)); }
+        @media (max-width: 900px) {
+            .w-teams .hero-title { font-size: min(4.5rem, calc((100vw - 2 * var(--gutter) - 2 * var(--pad) - 2px) / 8.02)); }
         }
         @media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }
 
@@ -1171,9 +1300,31 @@
         <a href="/" class="nav-logo">Carte Blanche</a>
         <div class="nav-links">
             <a href="/" class="nav-link">Private Advisory</a>
-            <a href="/teams/" class="nav-link" aria-current="page">Team Hackathons<span class="here" aria-hidden="true"></span></a>
+            <a href="/hackathons/" class="nav-link" aria-current="page">Team Hackathons<span class="here" aria-hidden="true"></span></a>
         </div>
         <a href="#contact" class="nav-contact">Contact</a>
+        <div class="toc" hidden>
+            <button type="button" class="toc-now" aria-expanded="false" aria-controls="toc-teams"><span class="vh">On this page: </span><span class="toc-n">01</span> <span class="toc-name">The two Hackathons</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 5.75 8 10.75l5-5"/></svg></button>
+            <a href="#contact" class="toc-go">Contact</a>
+            <div class="toc-list" id="toc-teams" hidden>
+                <ol>
+                <li><a href="#hackathons"><span class="toc-n" aria-hidden="true">01</span> <span>The&nbsp;two Hackathons</span></a>
+                    <ul>
+                        <li><a href="#one-day"><span class="chip">1 day</span> <span>Pitch Hackathon</span></a></li>
+                        <li><a href="#two-days"><span class="chip">2 days</span> <span>Product Concept Hackathon</span></a></li>
+                    </ul>
+                </li>
+                <li><a href="#what-changes"><span class="toc-n" aria-hidden="true">02</span> <span>What changes for&nbsp;you and&nbsp;your team</span></a></li>
+                <li><a href="#product-concept"><span class="toc-n" aria-hidden="true">03</span> <span>Inside the Product Concept Hackathon</span></a></li>
+                <li><a href="#inside"><span class="toc-n" aria-hidden="true">04</span> <span>Inside the Pitch Hackathon</span></a></li>
+                <li><a href="#extensions"><span class="toc-n" aria-hidden="true">05</span> <span>Before and&nbsp;after the&nbsp;Hackathon</span></a></li>
+                <li><a href="#longer"><span class="toc-n" aria-hidden="true">06</span> <span>Working with innovation directors</span></a></li>
+                <li><a href="#about"><span class="toc-n" aria-hidden="true">07</span> <span>About Sofian</span></a></li>
+                <li><a href="#contact"><span class="toc-n" aria-hidden="true"></span> <span>Contact</span></a></li>
+                </ol>
+                <p class="toc-out"><a href="/"><span>Private Advisory</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M1.5 8h12M9 3.5 13.5 8 9 12.5"/></svg></a></p>
+            </div>
+        </div>
     </nav>
 
     <main>
@@ -1183,25 +1334,28 @@
                 <div class="hero-left">
                     <div class="hero-by">
                         <img src="/sofian-2026-face.jpg" alt="" class="hero-face" width="1254" height="1254">
-                        <p><span class="hero-offer label"><span class="nw">Product Concept</span> <span class="nw">&amp;&nbsp;Pitch Hackathons</span></span> <span class="hero-name">Led by&nbsp;Sofian Meguellati</span></p>
+                        <p><span class="hero-kind"><span class="nw">Product Concept</span> <span class="nw">&amp;&nbsp;Pitch Hackathons</span></span> <span class="hero-name"><span class="nw">Led by</span> <span class="nw">Sofian Meguellati</span></span></p>
                     </div>
                     <div>
-                        <h1 class="hero-title display"><span class="ph">Months</span> <span class="ph">of&nbsp;work<span class="dot">.</span></span> <span class="ph gold">3&nbsp;minutes.</span></h1>
+                        <h1 class="hero-title is-four display"><span class="ph">Months</span> <span class="ph">of&nbsp;work<span class="dot">.</span></span> <span class="gold"><span class="ph">3&nbsp;min to</span> <span class="ph">make it&nbsp;count.</span></span></h1>
                         <p class="hero-promise hero-team">For&nbsp;marketing teams in&nbsp;luxury, beauty, and <span class="nw">consumer goods.</span></p>
                         <p class="hero-for">Ahead of&nbsp;brand presentations, <span class="nw">innovation committees,</span> <span class="nw">and&nbsp;strategy meetings.</span></p>
                     </div>
-                    <p class="hero-geo label"><span class="nw">Working across Asia &amp;&nbsp;Europe</span> <span class="nw">English or&nbsp;French</span></p>
+                    <p class="hero-geo meta"><span class="nw">Working across Asia &amp;&nbsp;Europe</span> <span class="nw">English or&nbsp;French</span></p>
                 </div>
                 <div class="hero-right cream sun">
                     <div>
                         <p class="hero-qs say"><span class="q"><span class="ph">Why would someone</span> <span class="ph">buy your product?</span></span> <span class="q"><span class="ph">Why should</span> <span class="ph">your company back&nbsp;it?</span></span></p>
-                        <p class="hero-both"><span class="ph">I&nbsp;work with <span class="nw">your marketing team</span></span> <span class="ph">on&nbsp;the <span class="nw">product concepts</span> <span class="nw">they’re about to&nbsp;present.</span></span></p>
-                        <p class="hero-how"><span class="ph">We&nbsp;decide what makes <span class="nw">each one</span> <span class="nw">worth choosing.</span></span> <span class="ph">Then we&nbsp;write <span class="nw">the&nbsp;pitch together</span> <span class="nw">and&nbsp;rehearse&nbsp;it.</span></span></p>
-                        <p class="hero-days"><span class="ph">One&nbsp;day for&nbsp;the&nbsp;pitch.</span> <span class="ph">Two days if&nbsp;we&nbsp;start with <span class="nw">the&nbsp;product concept itself.</span></span></p>
+                        <p class="hero-both"><span class="ph">With your <span class="nw">marketing team,</span></span> <span class="ph"><span class="nw">I&nbsp;work out what makes</span> <span class="nw">each product worth choosing</span></span> <span class="ph">and&nbsp;build the&nbsp;case <span class="nw">for&nbsp;backing&nbsp;it.</span></span></p>
+                        <ul class="hero-fmts">
+                            <li><a href="#one-day" class="hero-fmt"><span class="chip">1&nbsp;day</span> <span class="hero-fmt-name">Pitch Hackathon</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M8 1.5v12M3.5 9 8 13.5 12.5 9"/></svg></a> <span class="hero-fmt-if">If&nbsp;the&nbsp;product concepts <span class="nw">are&nbsp;set.</span></span></li>
+                            <li><a href="#two-days" class="hero-fmt"><span class="chip">2&nbsp;days</span> <span class="hero-fmt-name"><span class="nw">Product Concept</span> Hackathon</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M8 1.5v12M3.5 9 8 13.5 12.5 9"/></svg></a> <span class="hero-fmt-if">If&nbsp;we&nbsp;develop <span class="nw">the&nbsp;product concepts first.</span></span></li>
+                        </ul>
+                        <p class="hero-how">We&nbsp;write and&nbsp;rehearse <span class="nw">each pitch together.</span></p>
+                        <p class="hero-prep"><b class="ph">No&nbsp;new slides to&nbsp;prepare.</b> <span class="ph">I&nbsp;read your decks and&nbsp;research <span class="nw">in&nbsp;advance.</span></span></p>
                         <p class="hero-go"><a href="#contact" class="btn">Discuss a&nbsp;Hackathon</a></p>
-                        <p class="hero-prep"><b class="ph">No&nbsp;new slides to&nbsp;prepare.</b> <span class="ph">I&nbsp;work from your existing decks <span class="nw">and&nbsp;research.</span></span></p>
                     </div>
-                    <p class="hero-meta label"><span>Working across Asia &amp;&nbsp;Europe</span><span>English or&nbsp;French</span></p>
+                    <p class="hero-meta meta"><span>Working across Asia &amp;&nbsp;Europe</span><span>English or&nbsp;French</span></p>
                 </div>
             </div>
         </section>
@@ -1209,7 +1363,7 @@
         <section class="wrap figs-band" aria-label="Experience and clients">
             <ul class="figs"><li><b>10+</b> <span>Years with international teams</span></li><li><b>25+</b> <span>Hackathons &amp;&nbsp;programs</span></li><li><b>1,500+</b> <span>Participants</span></li></ul>
             <div class="figs-clients">
-                <p class="figs-label label">Selected clients</p>
+                <p class="figs-label meta">Selected clients</p>
                 <div class="figs-logos">
                     <img src="/logos/loreal.png" alt="L'Oréal" class="client-logo" width="1280" height="232">
                     <img src="/logos/marriott.png" alt="Marriott" class="client-logo" width="2736" height="2149">
@@ -1221,18 +1375,21 @@
             </div>
         </section>
 
-        <section class="sec wrap anchor" id="hackathons">
+        <section class="sec chap wrap anchor" id="hackathons" data-n="01" data-short="The two Hackathons">
+            <header class="chap-head">
+                <div class="chap-id"><p class="chap-n" aria-hidden="true">01</p><h2 class="chap-title">The&nbsp;two Hackathons</h2></div>
+            </header>
             <div class="offers cream reveal">
                 <div class="offers-two">
-                    <article class="offer">
-                        <h2 class="offer-head"><span class="offer-days"><span class="chip">1&nbsp;day</span></span> <span class="offer-name">Pitch Hackathon</span></h2>
-                        <p class="offer-case"><span class="ph">The <span class="nw">product concepts</span> <span class="nw">are&nbsp;set.</span></span> <span class="ph">The&nbsp;pitch <span class="brk"><span class="key nw">doesn’t do them justice.</span></span></span></p>
+                    <article class="offer" id="one-day">
+                        <h3 class="offer-head"><span class="offer-days"><span class="chip">1&nbsp;day</span></span> <span class="offer-name">Pitch Hackathon</span></h3>
+                        <p class="offer-case"><span class="ph">The <span class="nw">product concepts</span> <span class="nw">are&nbsp;set.</span></span> <span class="ph">The&nbsp;pitch <span class="brk"><span class="nw">doesn’t do them justice.</span></span></span></p>
                         <div class="offer-flow">
                         <div class="offer-body">
-                            <p class="offer-text"><span class="ph">Your team has the&nbsp;research, <span class="nw">the&nbsp;product knowledge</span> <span class="nw">and&nbsp;the&nbsp;test results.</span></span> <span class="ph">Together, we&nbsp;decide <span class="nw">what deserves</span> <span class="nw">the&nbsp;first sentence</span> <span class="nw">and&nbsp;what can wait</span> <span class="nw">for&nbsp;questions.</span></span></p>
+                            <p class="offer-text"><span class="ph">Your team has the&nbsp;research, <span class="nw">the&nbsp;product knowledge</span> <span class="nw">and&nbsp;the&nbsp;test results.</span></span> <span class="ph">Together, we&nbsp;decide <span class="nw">which argument</span> <span class="nw">each pitch</span> <span class="nw">is&nbsp;built around.</span></span></p>
                         </div>
                         <div class="offer-out">
-                            <h3 class="offer-when label">What you leave with</h3>
+                            <h4 class="offer-when kick">What you leave with</h4>
                             <ul class="offer-list">
                                 <li>One&nbsp;written pitch per <span class="nw">product concept,</span> <span class="nw">rehearsed against</span> <span class="nw">the&nbsp;clock.</span></li>
                                 <li>The&nbsp;strongest evidence behind <span class="nw">each promise,</span> <span class="nw">in&nbsp;the&nbsp;right place.</span></li>
@@ -1242,19 +1399,19 @@
                         </div>
                         <p class="offer-more"><a href="#inside" class="tlink"><span>Inside the <span class="nw">Pitch Hackathon</span></span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M8 1.5v12M3.5 9 8 13.5 12.5 9"/></svg></a></p>
                     </article>
-                    <article class="offer">
-                        <h2 class="offer-head"><span class="offer-days"><span class="chip">2&nbsp;days</span></span> <span class="offer-name">Product Concept Hackathon</span></h2>
-                        <p class="offer-case"><span class="ph">Your team knows <span class="keep">what <span class="nw">the&nbsp;innovation</span> <span class="nw">can&nbsp;do.</span></span></span> <span class="ph">They’re still <span class="nw">working out</span> <span class="key keep"><span class="nw">why someone</span> <span class="nw">would want&nbsp;it.</span></span></span></p>
+                    <article class="offer" id="two-days">
+                        <h3 class="offer-head"><span class="offer-days"><span class="chip">2&nbsp;days</span></span> <span class="offer-name">Product Concept Hackathon</span></h3>
+                        <p class="offer-case"><span class="ph">Your team knows <span class="keep">what <span class="nw">the&nbsp;innovation</span> <span class="nw">can&nbsp;do.</span></span></span> <span class="ph">They’re still <span class="nw">working out</span> <span class="keep"><span class="nw">why someone</span> <span class="nw">would want&nbsp;it.</span></span></span></p>
                         <div class="offer-flow">
                         <dl class="offer-body offer-steps">
-                            <div><dt>Day 1 · <span class="nw">Build the&nbsp;product concepts</span></dt><dd><span class="ph">We&nbsp;start with what people <span class="nw">struggle with today.</span></span> <span class="ph">Your team develops <span class="nw">product concepts</span> <span class="nw">around those needs.</span></span> <span class="ph">I&nbsp;challenge what makes <span class="nw">each one&nbsp;different</span> <span class="nw">and&nbsp;why your brand</span> <span class="nw">is&nbsp;the&nbsp;right one</span> <span class="nw">to&nbsp;offer&nbsp;it.</span></span> <span class="ph">You choose which <span class="nw">product concepts</span> <span class="nw">move forward.</span></span></dd></div>
-                            <div><dt>Day 2 · Build the&nbsp;pitches</dt><dd>We&nbsp;write and&nbsp;rehearse a&nbsp;pitch <span class="nw">for&nbsp;each</span> <span class="nw">product concept</span> <span class="nw">you select.</span></dd></div>
+                            <div><dt>Day 1 · <span class="nw">Build the&nbsp;product concepts</span></dt><dd><span class="ph">We&nbsp;start with what people <span class="nw">struggle with today.</span></span> <span class="ph">Your team develops <span class="nw">product concepts</span> <span class="nw">around those needs.</span></span> <span class="ph">I&nbsp;challenge what makes <span class="nw">each one</span> <span class="nw">worth choosing,</span> <span class="nw">and&nbsp;why your brand</span> <span class="nw">should be&nbsp;the&nbsp;one</span> <span class="nw">to&nbsp;offer&nbsp;it.</span></span> <b class="ph offer-pick">You decide which <span class="nw">product concepts</span> <span class="nw">move forward.</span></b></dd></div>
+                            <div><dt>Day 2 · Build the&nbsp;pitches</dt><dd>The&nbsp;Pitch Hackathon, <span class="nw">on&nbsp;the&nbsp;product concepts</span> <span class="nw">you selected.</span></dd></div>
                         </dl>
                         <div class="offer-out">
-                            <h3 class="offer-when label">What you leave with</h3>
+                            <h4 class="offer-when kick">What you leave with</h4>
                             <ul class="offer-list">
                                 <li>A&nbsp;shortlist of <span class="nw">product concepts.</span></li>
-                                <li>One&nbsp;page for&nbsp;each: <span class="nw">the&nbsp;consumer need,</span> the&nbsp;promise, <span class="nw">the&nbsp;evidence.</span></li>
+                                <li>One&nbsp;page <span class="nw">for&nbsp;each.</span></li>
                                 <li>A&nbsp;pitch for&nbsp;each&nbsp;one, written <span class="nw">and&nbsp;rehearsed.</span></li>
                             </ul>
                         </div>
@@ -1263,164 +1420,167 @@
                     </article>
                 </div>
             </div>
+            <div class="split onward reveal">
+                <h3 class="onward-title"><span class="ph">The&nbsp;Hackathon&nbsp;ends.</span> <span class="ph">The&nbsp;preparation continues.</span></h3>
+                <div>
+                    <p class="onward-text"><span class="ph">I&nbsp;can work individually with each presenter <span class="nw">until the&nbsp;day</span> <span class="nw">they present.</span></span> <span class="ph">I&nbsp;already know their <span class="nw">product concept,</span> the&nbsp;argument we&nbsp;built and&nbsp;the&nbsp;questions they’re likely <span class="nw">to&nbsp;face.</span></span></p>
+                    <p class="onward-more"><a href="#one-to-one" class="tlink"><span>See&nbsp;1:1 Pitch Coaching</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M8 1.5v12M3.5 9 8 13.5 12.5 9"/></svg></a></p>
+                </div>
+            </div>
         </section>
 
-        <section class="sec wrap">
+        <section class="sec chap wrap anchor" id="what-changes" data-n="02" data-short="What changes">
+            <header class="chap-head">
+                <div class="chap-id"><p class="chap-n" aria-hidden="true">02</p><h2 class="chap-title">What changes for&nbsp;you <span class="nw">and&nbsp;your team</span></h2></div>
+            </header>
             <div class="shift reveal">
                 <div class="shift-side">
-                    <p class="shift-when label">Today</p>
-                    <h2 class="shift-title"><span class="ph">They bring you <span class="nw">the&nbsp;parts<span class="dot">.</span></span></span> <span class="ph">You build <span class="nw">the&nbsp;story<span class="dot">.</span></span></span></h2>
+                    <p class="shift-when kick">Today</p>
+                    <h3 class="shift-title"><span class="ph">They bring you <span class="nw">the&nbsp;parts.</span></span> <span class="ph">You build <span class="nw">the&nbsp;story.</span></span></h3>
                     <p class="shift-text"><span class="ph">The&nbsp;consumer research is <span class="nw">on&nbsp;one&nbsp;slide.</span></span> <span class="ph">The&nbsp;test results are <span class="nw">on&nbsp;another.</span></span> <span class="ph">Somehow, <span class="nw">you’re the&nbsp;one</span> <span class="nw">who has to&nbsp;explain</span> <span class="nw">what one&nbsp;has to&nbsp;do</span> <span class="nw">with the&nbsp;other.</span></span> <span class="ph">Sometimes you end up rewriting the&nbsp;pitch <span class="nw">yourself.</span></span></p>
                 </div>
                 <span class="shift-to" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M1.5 8h12M9 3.5 13.5 8 9 12.5"/></svg></span>
                 <div class="shift-side is-after">
-                    <p class="shift-when label">With a&nbsp;Hackathon</p>
-                    <h2 class="shift-title"><span class="ph">They make <span class="nw">the&nbsp;case<span class="dot">.</span></span></span> <span class="ph"><span class="hl">You decide.</span></span></h2>
-                    <p class="shift-say say"><span class="ph">You’ve already told them <span class="nw">what needs to&nbsp;change.</span></span> <span class="ph">I&nbsp;show them what that change <span class="nw">looks like,</span> <span class="nw">on&nbsp;their own slides.</span></span></p>
-                    <p class="shift-text"><span class="ph"><span class="nw">I&nbsp;work with them</span> <span class="nw">on&nbsp;the&nbsp;argument</span> <span class="nw">and&nbsp;write</span> <span class="nw">the&nbsp;missing connections.</span></span> <span class="ph">When a&nbsp;decision needs&nbsp;you, <span class="nw">I&nbsp;tell you exactly</span> <span class="nw">what it&nbsp;is.</span></span></p>
+                    <p class="shift-when kick">With a&nbsp;Hackathon</p>
+                    <h3 class="shift-title"><span class="ph">They make <span class="nw">the&nbsp;case.</span></span> <span class="ph"><span class="hl">You decide.</span></span></h3>
+                    <p class="shift-lead"><span class="ph">You’ve already told them <span class="nw">what needs to&nbsp;change.</span></span> <span class="ph">I&nbsp;show them what that change <span class="nw">looks like,</span> <span class="nw">on&nbsp;their own slides.</span></span></p>
+                    <p class="shift-text">When a&nbsp;decision needs&nbsp;you, <span class="nw">I&nbsp;tell you exactly</span> <span class="nw">what it&nbsp;is.</span></p>
                     <p class="shift-join">We&nbsp;agree in&nbsp;advance <span class="nw">when you’ll join&nbsp;us.</span></p>
                 </div>
             </div>
         </section>
 
-        
-
-        <section class="sec wrap">
-            <header class="sec-head">
-                <h2 class="sec-title"><span class="ph">The&nbsp;work <span class="nw">gets done<span class="dot">.</span></span></span> <span class="ph gold">The&nbsp;team <span class="nw">gets better.</span></span></h2>
-            </header>
+        <section class="sec part wrap">
+            <h3 class="chap-line part-line"><span class="ph">The&nbsp;work <span class="nw">gets&nbsp;done.</span></span> <span class="ph">The&nbsp;team <span class="nw">gets better.</span></span></h3>
             <ul class="why reveal">
-                <li><h3 class="why-name">I&nbsp;do the <span class="nw">preparation.</span></h3><p class="why-line"><span class="ph">I&nbsp;read the&nbsp;decks and&nbsp;research <span class="nw">in&nbsp;advance.</span></span> <span class="ph">Your team works on <span class="nw">the&nbsp;presentation</span> <span class="nw">they already have</span> <span class="nw">to&nbsp;deliver.</span></span></p></li>
-                <li><h3 class="why-name">Several <span class="nw">product concepts</span> <span class="nw">move forward at&nbsp;once.</span></h3><p class="why-line"><span class="ph">Each group works on <span class="nw">its own</span> <span class="nw">product concept.</span></span> <span class="ph"><span class="nw">I&nbsp;move between them,</span> <span class="nw">challenging the&nbsp;thinking</span> <span class="nw">and&nbsp;writing the&nbsp;next version</span> <span class="nw">with&nbsp;them.</span></span></p></li>
-                <li class="is-team"><h3 class="why-name">They hear the <span class="nw">difference.</span></h3><p class="why-line"><span class="ph">I&nbsp;explain why I&nbsp;changed <span class="nw">the&nbsp;argument.</span></span> <span class="ph">They try the&nbsp;new version <span class="nw">out loud</span> <span class="nw">and&nbsp;hear</span> <span class="nw">what changes.</span></span></p></li>
+                <li><h4 class="why-name">I&nbsp;do the <span class="nw">preparation.</span></h4><p class="why-line">I&nbsp;read the&nbsp;decks <span class="nw">and&nbsp;research</span> <span class="nw">before we&nbsp;meet.</span></p></li>
+                <li><h4 class="why-name">Several <span class="nw">product concepts</span> <span class="nw">move forward at&nbsp;once.</span></h4><p class="why-line"><span class="ph">Each group works on <span class="nw">its own</span> <span class="nw">product concept.</span></span> <span class="ph">I&nbsp;spend the&nbsp;day <span class="nw">moving between&nbsp;them.</span></span></p></li>
+                <li><h4 class="why-name">They learn to&nbsp;make <span class="nw">these choices</span> <span class="nw">themselves.</span></h4><p class="why-line">I&nbsp;explain why one&nbsp;argument deserves <span class="nw">the&nbsp;opening</span> and&nbsp;another can wait <span class="nw">for&nbsp;questions.</span></p></li>
             </ul>
+            <div class="split sides reveal">
+                <h3 class="sides-title"><span class="ph">I&nbsp;also advise <span class="nw">senior executives</span> privately</span> <span class="ph">on&nbsp;their own <span class="nw">presentations.</span></span></h3>
+                <p class="sides-text"><span class="ph">I&nbsp;know where a&nbsp;good idea <span class="nw">gets challenged.</span></span> <span class="ph">I&nbsp;bring that perspective <span class="nw">to&nbsp;your&nbsp;team.</span></span></p>
+                
+            </div>
         </section>
 
         <figure class="wrap voice reveal">
             <blockquote class="voice-text say"><p><span class="ph voice-a">«&nbsp;You brought out</span> <span class="ph voice-a"><span class="gold nw">the&nbsp;very best</span></span> <span class="ph nw">in&nbsp;our&nbsp;team.&nbsp;»</span></p></blockquote>
-            <figcaption class="voice-by label">General Manager, <span class="nw">luxury beauty, Korea</span></figcaption>
+            <figcaption class="voice-by meta">General Manager, <span class="nw">luxury beauty, Korea</span></figcaption>
         </figure>
         <p class="wrap mid-go reveal"><a href="#contact" class="tlink"><span>Discuss a&nbsp;Hackathon</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M1.5 8h12M9 3.5 13.5 8 9 12.5"/></svg></a></p>
 
-        <section class="sec wrap anchor" id="product-concept">
-            <header class="sec-head">
-                <p class="tag label">Inside the <span class="nw">Product Concept Hackathon</span></p>
-                <h2 class="sec-title"><span class="ph">Every <span class="nw">assumption<span class="dot">.</span></span></span> <span class="ph">Challenged<span class="dot">.</span></span></h2>
-                <p class="verdict-sub">Two of&nbsp;the&nbsp;tests I&nbsp;use with <span class="nw">marketing teams.</span></p>
+        
+
+        <section class="sec chap wrap anchor" id="product-concept" data-n="03" data-short="Product Concept Hackathon">
+            <header class="chap-head">
+                <div class="chap-id"><p class="chap-n" aria-hidden="true">03</p><h2 class="chap-title">Inside the <span class="nw">Product Concept Hackathon</span></h2></div>
+                <p class="chap-line"><span class="nw">Every assumption.</span> <span class="nw">Challenged.</span></p>
+                <p class="chap-sub">Two of&nbsp;the&nbsp;tests I&nbsp;use with <span class="nw">marketing teams.</span></p>
             </header>
             <div class="tests">
                 <article class="test test-q cream reveal">
-                    <p class="test-tag label">On&nbsp;the&nbsp;consumer</p>
-                    <h3 class="test-big is-two say"><span class="ph">Did we&nbsp;discover <span class="brk">a&nbsp;consumer&nbsp;need?</span></span> <span class="ph">Or&nbsp;did we <span class="key">write</span> one <span class="brk">to&nbsp;fit the&nbsp;product?</span></span></h3>
+                    <h3 class="test-kind kick">The&nbsp;consumer</h3>
+                    <p class="ask-xl"><span class="ph">Did we&nbsp;discover <span class="brk">a&nbsp;consumer&nbsp;need?</span></span> <span class="ph">Or&nbsp;did we&nbsp;write one <span class="brk">to&nbsp;fit the&nbsp;product?</span></span></p>
                     <div class="test-two">
-                        <p class="test-more say"><span class="ph">I&nbsp;take the&nbsp;product out of <span class="nw">the&nbsp;consumer insight.</span></span> <span class="ph">What problem <span class="nw">is&nbsp;left?</span></span></p>
+                        <p class="ask-m"><span class="ph">I&nbsp;take the&nbsp;product out of <span class="nw">the&nbsp;consumer insight.</span></span> <span class="ph">What problem <span class="nw">is&nbsp;left?</span></span></p>
                         <p class="test-after test-do"><b><span class="ph">We&nbsp;look for&nbsp;the&nbsp;workarounds <span class="brk nw">people invent</span></span> <span class="ph">and&nbsp;the&nbsp;compromises <span class="brk keep">they’ve learned <span class="nw">to&nbsp;live&nbsp;with.</span></span></span></b></p>
                     </div>
                 </article>
                 <article class="test test-dark test-wide reveal">
                     <div class="test-l">
-                        <p class="test-tag label">On&nbsp;the&nbsp;brand</p>
-                        <h3 class="test-cap display"><span class="ph">Cover</span> <span class="ph">the <span class="hl">logo</span><span class="dot">.</span></span></h3>
+                        <h3 class="test-kind kick">The&nbsp;brand</h3>
+                        <p class="ask-xl"><span class="nw">Cover the&nbsp;logo.</span></p>
                     </div>
                     <div class="test-r">
-                        <p class="test-ask say"><span class="ph">You’ve convinced me <span class="nw">I&nbsp;need&nbsp;one.</span></span> <span class="ph">Why yours?</span></p>
-                        <p class="test-after"><span class="ph">Could another brand make the <span class="nw">same promise?</span></span> <b class="ph">Is&nbsp;the&nbsp;difference missing <span class="nw">from the&nbsp;pitch?</span></b> <b class="ph">Or&nbsp;from <span class="nw">the&nbsp;product concept itself?</span></b></p>
+                        <p class="ask-m"><span class="ph"><span class="nw">You’ve convinced me</span> <span class="nw">I&nbsp;need&nbsp;one.</span></span> <span class="ph">Why yours?</span></p>
+                        <p class="test-after"><span class="ph">Could another brand make the <span class="nw">same promise?</span></span> <span class="ph">If&nbsp;it&nbsp;could, we’ve made the&nbsp;case <span class="nw">for&nbsp;the&nbsp;category.</span></span> <b class="ph">We&nbsp;still have to&nbsp;make the&nbsp;case <span class="nw">for&nbsp;your brand.</span></b></p>
                     </div>
                 </article>
             </div>
-            <p class="verdict tf-end reveal"><span class="ph">Some problems <span class="nw">are solved</span> <span class="nw">with better words.</span></span> <span class="ph">Others require <span class="nw">a&nbsp;decision.</span></span> <span class="ph gold">I’ll tell you <span class="nw">which one&nbsp;you&nbsp;have.</span></span></p>
+            <p class="tf-close reveal"><span class="ph">Some problems are solved <span class="nw">with better words.</span></span> <span class="ph">Others require <span class="nw">a&nbsp;decision.</span></span> <b class="ph">I’ll tell you <span class="nw">which one&nbsp;you&nbsp;have.</span></b></p>
         </section>
 
-        <section class="sec wrap anchor" id="inside">
-            <header class="sec-head">
-                <p class="tag label">Inside the <span class="nw">Pitch Hackathon</span></p>
-                <h2 class="sec-title day-title">I&nbsp;stay for <span class="nw">the&nbsp;rewrite<span class="dot">.</span></span></h2>
-                <p class="verdict-sub"><span class="ph">Usually, feedback ends <span class="nw">the&nbsp;meeting.</span></span> <span class="ph">The&nbsp;next version comes back <span class="nw">days later.</span></span></p>
-                <p class="verdict-sub"><b class="ph"><span class="nw">I’m still sitting</span> <span class="nw">with the&nbsp;team</span> <span class="nw">when they write&nbsp;it.</span></b> <span class="ph">They pitch again that <span class="nw">same afternoon.</span></span></p>
+        <section class="sec chap wrap anchor" id="inside" data-n="04" data-short="Pitch Hackathon">
+            <header class="chap-head">
+                <div class="chap-id"><p class="chap-n" aria-hidden="true">04</p><h2 class="chap-title">Inside the <span class="nw">Pitch Hackathon</span></h2></div>
+                <p class="chap-line is-xl">I&nbsp;stay for <span class="nw">the&nbsp;rewrite.</span></p>
+                <p class="chap-sub"><span class="ph">Usually, feedback ends <span class="nw">the&nbsp;meeting.</span></span> <span class="ph">The&nbsp;next version comes back <span class="nw">days later.</span></span> <b class="ph"><span class="nw">I’m still sitting</span> <span class="nw">with the&nbsp;team</span> <span class="nw">when they write&nbsp;it.</span></b></p>
                 <p class="sec-note">Also day 2 <span class="nw">of&nbsp;the&nbsp;Product Concept Hackathon.</span></p>
             </header>
             <ol class="acts reveal">
                 <li class="act ink">
-                    <h3 class="act-title">The&nbsp;first pitch<span class="dot">.</span></h3>
-                    <p class="act-text"><span class="ph">Each group presents <span class="nw">its product concept</span> <span class="nw">as&nbsp;it&nbsp;stands.</span></span> <span class="ph">I&nbsp;tell them <span class="nw">what convinced me</span> <span class="nw">and&nbsp;where I&nbsp;lost</span> <span class="nw">the&nbsp;thread.</span></span> <span class="ph">Then I&nbsp;give them the&nbsp;argument <span class="nw">I’d lead&nbsp;with.</span></span></p>
+                    <h3 class="act-title">The&nbsp;first pitch</h3>
+                    <p class="act-text"><span class="ph">Each group presents <span class="nw">its product concept.</span></span> <span class="ph">I&nbsp;tell them where I&nbsp;lost <span class="nw">the&nbsp;thread</span> <span class="nw">and&nbsp;which connections</span> <span class="nw">I&nbsp;had to&nbsp;make</span> <span class="nw">for&nbsp;myself.</span></span> <span class="ph">Then I&nbsp;give them the&nbsp;argument <span class="nw">I’d lead&nbsp;with.</span></span></p>
                     <span class="act-next" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M1.5 8h12M9 3.5 13.5 8 9 12.5"/></svg></span>
                 </li>
                 <li class="act cream sun">
-                    <h3 class="act-title">The&nbsp;rewrite<span class="dot">.</span></h3>
-                    <p class="act-text"><span class="ph">We&nbsp;work on <span class="nw">their actual slides.</span></span> <span class="ph">I&nbsp;put <span class="nw">the&nbsp;strongest evidence</span> <span class="nw">next to&nbsp;the&nbsp;promise</span> <span class="nw">it&nbsp;supports.</span></span> <span class="ph"><span class="nw">Then we&nbsp;write</span> <span class="nw">the&nbsp;sentence</span> <span class="nw">that connects</span> <span class="nw">what the&nbsp;product does</span> <span class="nw">to&nbsp;why someone</span> <span class="nw">would choose&nbsp;it.</span></span></p>
+                    <h3 class="act-title">The&nbsp;rewrite</h3>
+                    <p class="act-text"><span class="ph">I&nbsp;write the&nbsp;opening <span class="nw">with&nbsp;them.</span></span> <span class="ph">We&nbsp;connect <span class="nw">what the&nbsp;product does</span> <span class="nw">to&nbsp;why someone</span> <span class="nw">would choose&nbsp;it.</span></span> <span class="ph">We&nbsp;put <span class="nw">the&nbsp;strongest evidence</span> <span class="nw">next to&nbsp;the&nbsp;promise</span> <span class="nw">it&nbsp;supports.</span></span></p>
                     <span class="act-next" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M1.5 8h12M9 3.5 13.5 8 9 12.5"/></svg></span>
                 </li>
                 <li class="act cream act-final">
-                    <h3 class="act-title">The&nbsp;second pitch<span class="dot">.</span></h3>
+                    <h3 class="act-title">The&nbsp;second pitch</h3>
                     <div>
-                        <p class="act-text"><span class="nw">Same group.</span> <span class="nw">Same afternoon.</span></p>
-                        <ul class="act-list">
-                            <li><span class="ph">From the <span class="nw">first sentence,</span></span> <span class="ph">I&nbsp;know why <span class="nw">it&nbsp;matters to&nbsp;me.</span></span></li>
-                            <li><span class="ph">By&nbsp;the&nbsp;last,</span> <span class="ph">I&nbsp;know what <span class="nw">I’m being asked</span> <span class="nw">to&nbsp;decide.</span></span></li>
-                        </ul>
+                        <p class="act-text"><span class="nw">Same group.</span> <span class="nw">Same product.</span> <span class="nw">Same afternoon.</span></p>
+                        <p class="act-say"><span class="ph">From the&nbsp;first sentence, <span class="nw">I&nbsp;know why</span> <span class="nw">this product matters.</span></span> <span class="ph">By&nbsp;the&nbsp;last, <span class="nw">I&nbsp;know exactly</span> <span class="nw">what I’m being asked</span> <span class="nw">to&nbsp;decide.</span></span></p>
                     </div>
                 </li>
             </ol>
             <figure class="voice-two reveal">
                 <blockquote class="voice-two-text say"><p><span class="ph voice-1">«&nbsp;The&nbsp;pitches were sharp, edgy</span> <span class="ph voice-1"><span class="nw">and&nbsp;spot-on</span> <span class="nw">for&nbsp;the&nbsp;Korean market.</span></span> <span class="ph voice-b">It&nbsp;felt like <span class="nw">the&nbsp;teams</span></span> <span class="ph voice-b"><span class="nw">had been doing this</span> <span class="nw"><span class="gold">for&nbsp;years.</span> »</span></span></p></blockquote>
-                <figcaption class="voice-by label">Marketing Director, <span class="nw">luxury beauty, Korea</span></figcaption>
+                <figcaption class="voice-by meta">Marketing Director, <span class="nw">luxury beauty, Korea</span></figcaption>
             </figure>
             <div class="aud reveal">
                 <h3 class="aud-title"><span class="ph">The&nbsp;product is <span class="nw">the&nbsp;same.</span></span> <span class="ph">The&nbsp;argument changes with <span class="nw">the&nbsp;audience.</span></span></h3>
                 <dl class="aud-list">
                     <div>
-                        <dt class="label">Your own management</dt>
+                        <dt class="kick">Your own management</dt>
                         <dd class="aud-open">We&nbsp;open with what <span class="nw">the&nbsp;business stands to&nbsp;gain</span> <span class="nw">by&nbsp;backing</span> <span class="nw">this product&nbsp;now.</span></dd>
                     </div>
                     <div>
-                        <dt class="label">A&nbsp;local market</dt>
+                        <dt class="kick">A&nbsp;local market</dt>
                         <dd class="aud-open">We&nbsp;open with what <span class="nw">consumers buy today</span> <span class="nw">and&nbsp;why they would switch</span> <span class="nw">at&nbsp;this price.</span></dd>
                     </div>
                 </dl>
             </div>
-            <article class="test test-dark test-wide test-alone reveal">
-                <div class="test-l">
-                    <p class="test-tag label">On&nbsp;the&nbsp;story</p>
-                    <h3 class="test-cap display"><span class="ph">«&nbsp;We&nbsp;should</span> <span class="ph"><span class="hl">also</span> mention…&nbsp;»</span></h3>
-                    <p class="test-after test-why">Four words that turn a&nbsp;story <span class="nw">into a&nbsp;list.</span></p>
-                </div>
-                <div class="test-r">
-                    <p class="test-ask say"><span class="ph">What if&nbsp;the&nbsp;point</span> <span class="ph">that comes after <span class="nw">«&nbsp;also&nbsp;»</span></span> <span class="ph">is&nbsp;the&nbsp;reason <span class="nw">to&nbsp;buy?</span></span></p>
-                    <p class="test-after"><b class="ph">If&nbsp;it&nbsp;is, I&nbsp;open <span class="nw">with&nbsp;it.</span></b> <b class="ph">If&nbsp;it&nbsp;answers an&nbsp;objection, I&nbsp;save it&nbsp;for <span class="nw">the&nbsp;questions.</span></b></p>
-                </div>
-            </article>
             <details class="more hours">
                 <summary><span class="tlink"><span>See a&nbsp;typical&nbsp;day, hour by&nbsp;hour</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M8 1.5v12M3.5 9 8 13.5 12.5 9"/></svg></span></summary>
-                <p class="day-strip"><span class="nw"><span class="label">09:00</span> I&nbsp;show how a&nbsp;strong pitch is&nbsp;built</span> <span class="nw"><span class="label">10:00</span> I&nbsp;challenge each group</span> <span class="nw"><span class="label">13:00</span> We&nbsp;write</span> <span class="nw"><span class="label">15:00</span> They pitch twice</span> <span class="nw"><span class="label">17:00</span> You decide</span> <span class="day-strip-lead label">Adapted to&nbsp;your brief</span></p>
+                <p class="day-strip"><span class="nw"><b class="at">09:00</b> I&nbsp;show how a&nbsp;strong pitch is&nbsp;built</span> <span class="nw"><b class="at">10:00</b> I&nbsp;challenge each group</span> <span class="nw"><b class="at">13:00</b> We&nbsp;write</span> <span class="nw"><b class="at">15:00</b> They pitch twice</span> <span class="nw"><b class="at">17:00</b> You decide</span> <span class="day-strip-lead meta">Adapted to&nbsp;your brief</span></p>
             </details>
         </section>
 
-        <section class="sec wrap anchor" id="extensions">
+        <section class="sec chap wrap anchor" id="extensions" data-n="05" data-short="Before and after">
+            <header class="chap-head">
+                <div class="chap-id"><p class="chap-n" aria-hidden="true">05</p><h2 class="chap-title">Before and&nbsp;after <span class="nw">the&nbsp;Hackathon</span></h2></div>
+            </header>
             <div class="ext reveal">
                 <article class="ext-row">
                     <div>
-                        <h2 class="ext-name">Retail Insight Tour</h2>
-                        <p class="ext-when label">Optional · <span class="nw">Before the&nbsp;Hackathon</span></p>
+                        <h3 class="ext-name">Retail Insight Tour</h3>
+                        <p class="ext-when kick">Optional · <span class="nw">Before the&nbsp;Hackathon</span></p>
                     </div>
                     <p class="ext-text">In&nbsp;Tokyo or&nbsp;Seoul, each group goes into the&nbsp;stores with one&nbsp;question about <span class="nw">its product concept.</span> <span class="nw">I&nbsp;build the&nbsp;route.</span> <span class="nw">What they observe</span> goes into the&nbsp;work <span class="nw">the&nbsp;same afternoon.</span></p>
                 </article>
                 <article class="ext-row" id="one-to-one">
                     <div>
-                        <h2 class="ext-name">1:1 Pitch Coaching</h2>
-                        <p class="ext-when label">Optional · <span class="nw">After the&nbsp;Hackathon</span></p>
+                        <h3 class="ext-name">1:1 Pitch Coaching</h3>
+                        <p class="ext-when kick">Optional · <span class="nw">After the&nbsp;Hackathon</span></p>
                     </div>
                     <div>
-                        <p class="ext-sig"><span class="ph">I&nbsp;don’t say «&nbsp;relax&nbsp;».</span> <span class="ph gold">I&nbsp;change the&nbsp;words <span class="nw">until they&nbsp;do.</span></span></p>
+                        <p class="ext-sig"><span class="ph">I&nbsp;don’t say «&nbsp;relax&nbsp;».</span> <span class="ph">I&nbsp;change the&nbsp;words <span class="nw">until they&nbsp;do.</span></span></p>
                         <p class="ext-text"><span class="ph">Each presenter pitches to&nbsp;me alone, against <span class="nw">the&nbsp;clock.</span></span> <span class="ph">Where a&nbsp;sentence is&nbsp;missing, <span class="nw">I&nbsp;give&nbsp;it.</span></span></p>
                         <details class="more said">
                             <summary><span class="tlink"><span>See how I&nbsp;give feedback</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M8 1.5v12M3.5 9 8 13.5 12.5 9"/></svg></span></summary>
                             <ol class="solo-list">
-                                <li><dl><div class="solo-said"><dt class="label">They say</dt><dd class="say">« Do I&nbsp;have to&nbsp;say <span class="nw">every number? »</span></dd></div>
-                            <div class="solo-ask"><dt class="label">I&nbsp;say</dt><dd class="say"><span class="ph">« Say the&nbsp;one <span class="nw">that <span class="key">surprises</span>.</span></span> <span class="ph">The&nbsp;others <span class="nw">stay written. »</span></span></dd></div></dl></li>
-                        <li><dl><div class="solo-said"><dt class="label">They say</dt><dd class="say">« We would <span class="nw">like to… »</span></dd></div>
-                            <div class="solo-ask"><dt class="label">I&nbsp;say</dt><dd class="say"><span class="ph">« Say <span class="nw"><span class="key">“we&nbsp;will”.</span></span></span> <span class="ph">Or <span class="nw">“our plan is”. »</span></span></dd></div></dl></li>
-                        <li><dl><div class="solo-said"><dt class="label">They say</dt><dd class="say">« What if&nbsp;they <span class="nw">don’t like it? »</span></dd></div>
-                            <div class="solo-ask"><dt class="label">I&nbsp;say</dt><dd class="say"><span class="ph">« They judge <span class="nw">the&nbsp;product concept.</span></span> <span class="ph"><span class="nw"><span class="key">Not&nbsp;you.</span> »</span></span></dd></div></dl></li>
+                                <li><dl><div class="solo-said"><dt class="kick">They say</dt><dd>« We should <span class="nw">also mention… »</span></dd></div>
+                            <div class="solo-ask"><dt class="kick">I&nbsp;say</dt><dd><span class="ph">« What if&nbsp;the&nbsp;point after <span class="nw">“also”</span> is&nbsp;the&nbsp;reason <span class="nw">to&nbsp;buy?</span></span> <span class="ph">If&nbsp;it&nbsp;is, <span class="nw">I&nbsp;open with&nbsp;it.</span></span> <span class="ph">If&nbsp;it&nbsp;answers an&nbsp;objection, <span class="nw">I&nbsp;save it</span> <span class="nw">for&nbsp;the&nbsp;questions. »</span></span></dd></div></dl></li>
+                        <li><dl><div class="solo-said"><dt class="kick">They say</dt><dd>« Do I&nbsp;have to&nbsp;say <span class="nw">every number? »</span></dd></div>
+                            <div class="solo-ask"><dt class="kick">I&nbsp;say</dt><dd><span class="ph">« Say the&nbsp;one <span class="nw">that surprises.</span></span> <span class="ph">The&nbsp;others <span class="nw">stay written. »</span></span></dd></div></dl></li>
+                        <li><dl><div class="solo-said"><dt class="kick">They say</dt><dd>« We would <span class="nw">like to… »</span></dd></div>
+                            <div class="solo-ask"><dt class="kick">I&nbsp;say</dt><dd><span class="ph">« Say <span class="nw">“we&nbsp;will”.</span></span> <span class="ph">Or <span class="nw">“our plan is”. »</span></span></dd></div></dl></li>
+                        <li><dl><div class="solo-said"><dt class="kick">They say</dt><dd>« What if&nbsp;they <span class="nw">don’t like it? »</span></dd></div>
+                            <div class="solo-ask"><dt class="kick">I&nbsp;say</dt><dd><span class="ph">« They judge <span class="nw">the&nbsp;product concept.</span></span> <span class="ph"><span class="nw">Not you. »</span></span></dd></div></dl></li>
                             </ol>
                         </details>
                     </div>
@@ -1428,38 +1588,58 @@
             </div>
         </section>
 
-        <section class="sec wrap">
+        <section class="sec chap wrap anchor" id="longer" data-n="06" data-short="Innovation directors">
+            <header class="chap-head">
+                <div class="chap-id"><p class="chap-n" aria-hidden="true">06</p><h2 class="chap-title">Working with <span class="nw">innovation directors</span></h2></div>
+            </header>
+            <div class="longer reveal">
+                <h3 class="longer-ask ask-xl"><span class="ph">Which decisions <span class="nw">should your team</span> <span class="nw">influence?</span></span> <span class="ph">And&nbsp;how early?</span></h3>
+                <div class="longer-two">
+                    <p class="longer-lead">A&nbsp;team can produce excellent <span class="nw">consumer insights</span> <span class="nw">and&nbsp;still be&nbsp;brought in</span> <span class="nw">after the&nbsp;important decisions</span> <span class="nw">have been&nbsp;made.</span></p>
+                    <div class="longer-body">
+                        <p class="longer-text"><span class="ph">I&nbsp;work with <span class="nw">innovation directors</span> over several months to&nbsp;define where <span class="nw">their team</span> can make <span class="nw">the&nbsp;biggest difference.</span></span> <span class="ph">Together, we&nbsp;work on&nbsp;the&nbsp;recommendations they bring <span class="nw">to&nbsp;management</span> <span class="nw">and&nbsp;the&nbsp;way</span> they make <span class="nw">their&nbsp;case.</span></span> <span class="ph">The&nbsp;work happens on&nbsp;current <span class="nw">business priorities,</span> <span class="nw">so&nbsp;the&nbsp;team develops</span> <span class="nw">as&nbsp;those projects</span> <span class="nw">move forward.</span></span></p>
+                        <p class="longer-go"><a href="#contact" class="tlink"><span>Discuss a&nbsp;longer engagement</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M1.5 8h12M9 3.5 13.5 8 9 12.5"/></svg></a></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="sec chap wrap anchor" id="about" data-n="07" data-short="About Sofian">
+            <header class="chap-head">
+                <div class="chap-id"><p class="chap-n" aria-hidden="true">07</p><h2 class="chap-title">About Sofian</h2></div>
+            </header>
             <div class="about cream reveal">
                 <div class="about-left">
                     <img src="/sofian-2026.jpg" alt="Sofian Meguellati" class="about-photo" width="1254" height="1254">
                 </div>
                 <div class="about-right">
                     <div>
-                        <h2 class="about-lead"><span class="ph">I&nbsp;work with the&nbsp;people <span class="nw">who pitch.</span></span> <span class="ph">And&nbsp;the&nbsp;people they <span class="nw">pitch&nbsp;to.</span></span></h2>
-                        <p class="about-text"><span class="ph">Privately, I&nbsp;also work <span class="nw">with senior leaders</span> <span class="nw">on&nbsp;their own presentations.</span></span> <span class="ph">Your team knows <span class="nw">the&nbsp;product.</span></span> <span class="ph">I&nbsp;know where <span class="nw">a&nbsp;good idea</span> <span class="nw">gets challenged.</span></span></p>
-                        <p class="about-text"><span class="ph">I&nbsp;say what I&nbsp;think, to&nbsp;them and <span class="nw">to&nbsp;you.</span></span></p>
+                        <h3 class="about-lead"><span class="ph">I&nbsp;work with the&nbsp;people <span class="nw">who pitch.</span></span> <span class="ph">And&nbsp;the&nbsp;people they <span class="nw">pitch&nbsp;to.</span></span></h3>
+                        <p class="about-text"><span class="ph">I&nbsp;work privately with senior leaders on&nbsp;the&nbsp;presentations they give to&nbsp;their <span class="nw">own management.</span></span> <span class="ph">I&nbsp;can tell your team where <span class="nw">their argument</span> <span class="nw">stops convincing&nbsp;me,</span> <span class="nw">and&nbsp;show them</span> <span class="nw">how I’d change&nbsp;it.</span></span></p>
+                        <p class="about-text"><b>Some things are easier <span class="nw">to&nbsp;hear</span> <span class="nw">from someone</span> <span class="nw">who isn’t your&nbsp;boss.</span></b></p>
                     </div>
                     <div class="about-base">
                         <p class="about-who">Sofian Meguellati</p>
-                        <p class="about-text"><span class="ph">10+ years shaping <span class="nw">product concepts</span> <span class="nw">and&nbsp;pitches.</span></span> <span class="ph">I&nbsp;design and&nbsp;lead <span class="nw">every engagement</span> personally.</span> <span class="ph">All materials and&nbsp;discussions <span class="nw">are confidential.</span></span></p>
-                        <p class="label about-facts"><span class="nw">In&nbsp;Asia since 2018</span></p>
+                        <p class="about-text"><b class="ph">I&nbsp;design and&nbsp;lead <span class="nw">every engagement</span> personally.</b> <span class="ph">All materials and&nbsp;discussions <span class="nw">remain confidential.</span></span></p>
+                        <p class="meta about-facts"><span class="nw">In&nbsp;Asia since 2018</span></p>
                     </div>
                 </div>
             </div>
         </section>
 
-        <section id="contact" class="sec wrap anchor">
+        <section id="contact" class="sec chap wrap anchor" data-short="Contact">
+            <h2 class="vh">Contact</h2>
             <div class="contact cream sun">
-                <h2 class="contact-title display"><span class="ph">What’s your team</span> <span class="ph">presenting next<span class="dot">?</span></span></h2>
+                <h3 class="contact-title display"><span class="ph">What’s your team</span> <span class="ph">working on<span class="dot">?</span></span></h3>
                 <div class="contact-body">
-                    <p class="contact-text"><span class="ph">Tell me where the&nbsp;work stands and&nbsp;who you need <span class="nw">to&nbsp;convince.</span></span> <span class="ph">I’ll recommend a&nbsp;format <span class="nw">and&nbsp;design the&nbsp;day</span> <span class="nw">around your priorities.</span></span></p>
+                    <p class="contact-text"><span class="ph">Tell me what’s <span class="nw">already decided</span> <span class="nw">and&nbsp;what’s</span> <span class="nw">still&nbsp;open.</span></span> <span class="ph">If&nbsp;there’s <span class="nw">a&nbsp;presentation</span> <span class="nw">coming&nbsp;up,</span> <span class="nw">tell me</span> <span class="nw">who’ll be&nbsp;there</span> <span class="nw">and&nbsp;when.</span></span> <span class="ph">I’ll recommend <span class="nw">where to&nbsp;start</span> <span class="nw">and&nbsp;design</span> <span class="nw">the&nbsp;program</span> <span class="nw">around your priorities.</span></span></p>
                     <p class="contact-mail">sofian@hack40.com</p>
                     <div class="contact-go">
-                        <a href="mailto:sofian@hack40.com?subject=Hackathon%20for%20our%20team%3A%20upcoming%20presentation&amp;body=Hello%20Sofian%2C%0D%0A%0D%0AOur%20team%20is%20preparing%20a%20presentation%20and%20we%20would%20like%20to%20discuss%20a%20Hackathon.%0D%0A%0D%0AWhat%20the%20team%20is%20working%20on%3A%0D%0AWho%20they%20need%20to%20convince%3A%0D%0AWhen%20they%20present%2C%20if%20known%3A%0D%0AWhere%20the%20product%20concepts%20stand%20today%20%28set%2C%20or%20still%20open%29%3A%0D%0A" class="btn">Write to&nbsp;me</a>
+                        <a href="mailto:sofian@hack40.com?subject=Our%20team%3A%20where%20the%20work%20stands&amp;body=Hello%20Sofian%2C%0D%0A%0D%0AHere%20is%20where%20our%20team%20stands.%0D%0A%0D%0AWhat%20the%20team%20is%20working%20on%3A%0D%0AWhat%20is%20already%20decided%3A%0D%0AWhat%20is%20still%20open%3A%0D%0AIf%20a%20presentation%20is%20coming%20up%2C%20who%20will%20be%20there%20and%20when%3A%0D%0A" class="btn">Write to&nbsp;me</a>
                         <button type="button" class="copy" data-copy="sofian@hack40.com" hidden>Copy email</button>
                     </div>
                     <p class="contact-note">No&nbsp;confidential documents needed <span class="nw">at&nbsp;this stage.</span></p>
-                    <p class="copy-said label" role="status"></p>
+                    <p class="copy-said meta" role="status"></p>
                 </div>
             </div>
         </section>
@@ -1467,8 +1647,8 @@
         <section class="door w-leaders" aria-label="Private Advisory">
             <div class="wrap">
                 <div class="door-card is-slim">
-                    <p class="door-tag label">Private Advisory</p>
-                    <h2 class="door-title">Preparing your own executive presentation?</h2>
+                    <p class="door-kind kick">Private Advisory</p>
+                    <p class="door-title">Preparing your own executive presentation?</p>
                     <a href="/" class="tlink door-go"><span>Explore Private Pitch Advisory</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M1.5 8h12M9 3.5 13.5 8 9 12.5"/></svg></a>
                 </div>
             </div>
@@ -1478,8 +1658,8 @@
 
     <div class="foot w-leaders"><div class="wrap">
         <footer class="footer">
-            <p class="label"><span class="nw">Carte Blanche</span> <span class="sep">&middot;</span> <span class="nw">Sharpness. Density. Precision.</span></p>
-            <p class="label"><span class="nw">&copy; 2026 Carte Blanche SAS</span> <span class="sep">&middot;</span> <span class="nw">Registered in France</span></p>
+            <p class="meta"><span class="nw">Carte Blanche</span> <span class="sep">&middot;</span> <span class="nw">Sharpness. Density. Precision.</span></p>
+            <p class="meta"><span class="nw">&copy; 2026 Carte Blanche SAS</span> <span class="sep">&middot;</span> <span class="nw">Registered in France</span></p>
         </footer>
     </div></div>
 
@@ -1510,11 +1690,75 @@
         })();
 
         (function () {
-            /* phones: the audience links leave with the first scroll, and come back at the top */
-            var navs = document.querySelectorAll('nav');
-            function away() { navs.forEach(function (n) { n.classList.toggle('is-away', window.scrollY > 40); }); }
-            window.addEventListener('scroll', away, { passive: true });
-            away();
+            /* phones: the menu follows the reader. At the top of a page the two pages sit under it. Reading down, one slim line stays:
+               the chapter being read and the contact. Scrolling back up brings the menu back, with the two pages */
+            var navs = [].slice.call(document.querySelectorAll('nav'));
+            var up = false, mark = window.scrollY, jumping = false, settle, waiting = false, readers = [];
+            /* which way the reader is going. A short move back does not count; a link inside the page keeps the slim line while the page moves */
+            function direction() {
+                var y = window.scrollY;
+                if (jumping) { up = false; mark = y; return; }
+                if (up) { if (y > mark + 8) { up = false; mark = y; } else if (y < mark) mark = y; }
+                else if (y < mark - 48) { up = true; mark = y; }
+                else if (y > mark) mark = y;
+            }
+            function paint() {
+                waiting = false;
+                direction();
+                var far = window.scrollY > 40;
+                readers.forEach(function (read) { read(); });
+                navs.forEach(function (nav) {
+                    nav.classList.toggle('is-away', far && !up);
+                    nav.classList.toggle('is-down', far && !up && nav.classList.contains('has-chap'));
+                });
+            }
+            function later() { if (!waiting) { waiting = true; requestAnimationFrame(paint); } }
+            function back() { up = true; mark = window.scrollY; later(); }
+            document.addEventListener('click', function (e) {
+                if (!e.target.closest || !e.target.closest('a[href^="#"]')) return;
+                jumping = true;
+                clearTimeout(settle);
+                settle = setTimeout(function () { jumping = false; }, 1400);
+            }, true);
+            window.addEventListener('scroll', function () {
+                if (jumping) { clearTimeout(settle); settle = setTimeout(function () { jumping = false; mark = window.scrollY; }, 180); }
+                later();
+            }, { passive: true });
+            window.addEventListener('resize', later);
+
+            /* the slim line: the chapter being read; a tap opens the list of chapters */
+            document.querySelectorAll('.toc').forEach(function (toc) {
+                var nav = toc.closest('nav'), scope = nav.closest('.page') || document;
+                var button = toc.querySelector('.toc-now'), list = toc.querySelector('.toc-list');
+                var number = button.querySelector('.toc-n'), name = button.querySelector('.toc-name');
+                var go = toc.querySelector('.toc-go');
+                var chapters = [].slice.call(scope.querySelectorAll('.chap'));
+                var links = chapters.map(function (chapter) { return list.querySelector('a[href="#' + chapter.id + '"]'); });
+                var current = -1;
+                function open(yes) { if (list.hidden === !yes) return; button.setAttribute('aria-expanded', yes ? 'true' : 'false'); list.hidden = !yes; }
+                readers.push(function () {
+                    var line = 56 + window.innerHeight * 0.3, now = -1;
+                    chapters.forEach(function (chapter, i) { if (chapter.offsetParent !== null && chapter.getBoundingClientRect().top <= line) now = i; });
+                    nav.classList.toggle('has-chap', now > -1);
+                    if (now < 0 || up) open(false);
+                    if (now < 0 || now === current) return;
+                    current = now;
+                    number.textContent = chapters[now].dataset.n || '';
+                    name.textContent = chapters[now].dataset.short;
+                    /* in the contact part itself, the contact link of the line has nothing to add */
+                    if (go) go.hidden = !chapters[now].dataset.n;
+                    links.forEach(function (a, i) { if (!a) return; if (i === now) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
+                });
+                toc.hidden = false;
+                button.addEventListener('click', function () { open(list.hidden); });
+                list.addEventListener('click', function (e) { if (e.target.closest('a')) open(false); });
+                document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !list.hidden) { open(false); button.focus(); } });
+                toc.addEventListener('focusout', function (e) { if (e.relatedTarget && !toc.contains(e.relatedTarget)) open(false); });
+                document.addEventListener('click', function (e) { if (!toc.contains(e.target)) open(false); });
+                /* a keyboard reaches the menu while it is away: it comes back */
+                nav.addEventListener('focusin', function (e) { if (!toc.contains(e.target) && nav.classList.contains('is-down')) back(); });
+            });
+            paint();
 
             /* copy the address; if the browser refuses, leave it selected */
             document.querySelectorAll('.copy').forEach(function (button) {
@@ -1545,18 +1789,20 @@
 
             /* soft reveal: only once the observer has answered, and only for blocks still below the screen */
             if (!('IntersectionObserver' in window) || !matchMedia('(prefers-reduced-motion: no-preference)').matches) return;
+            /* phones: a block starts to appear the moment it enters the screen, so a fast scroll never shows a pale lower half */
+            var phone = matchMedia('(max-width: 720px)').matches;
             var watcher = new IntersectionObserver(function (entries) {
                 var shown = 0;
                 entries.forEach(function (e) {
                     if (e.isIntersecting) {
-                        e.target.style.setProperty('--d', Math.min(shown++, 4) * 0.09 + 's');
+                        e.target.style.setProperty('--d', Math.min(shown++, 4) * (phone ? 0.05 : 0.09) + 's');
                         e.target.classList.remove('wait');
                         watcher.unobserve(e.target);
                     } else if (e.boundingClientRect.top > window.innerHeight * 0.9) {
                         e.target.classList.add('wait');
                     }
                 });
-            }, { rootMargin: '0px 0px -8% 0px' });
+            }, { rootMargin: phone ? '0px' : '0px 0px -8% 0px' });
             document.querySelectorAll('.reveal').forEach(function (el) { watcher.observe(el); });
         })();
     </script>
