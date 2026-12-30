@@ -535,9 +535,6 @@
         .w-leaders .hero-promise { max-width: 27.5em; }
         .w-teams .hero-team { font-size: clamp(1.1875rem, 1.5vw, 1.375rem); font-weight: 600; line-height: 1.3; letter-spacing: -0.015em; }
         .w-teams .hero-left .hero-for { color: var(--t-ink-body); }
-        .hero-prep { margin-top: 0.875rem; font-size: 1rem; font-weight: 400; line-height: 1.4; color: var(--body); }
-        .hero-prep b { font-weight: 700; color: var(--t-cream); }
-        .w-teams .hero-prep { font-size: 1.0625rem; }
         .hero-go {
             display: flex;
             flex-direction: column;
@@ -988,7 +985,6 @@
         }
         @media (min-width: 901px) {
             .w-leaders .hero-right .hero-go { padding-top: 1.125rem; }
-            .w-leaders .hero-prep { margin-top: 0.75rem; }
         }
         @media (min-width: 601px) {
             .w-teams .hero-meta { display: none; }
@@ -999,7 +995,6 @@
             .w-teams .hero-how { font-size: clamp(1rem, 1.42vw, 1.125rem); line-height: 1.44; }
             .w-teams .hero-how { margin-top: 0.625rem; }
             .w-teams .hero-right .hero-go { padding-top: 1.25rem; }
-            .w-teams .hero-prep { margin-top: 0.75rem; }
         }
         @media (min-width: 901px) and (max-width: 960px) {
             .w-leaders .hero-both { margin-top: 1.25rem; }
@@ -1119,7 +1114,6 @@
         .hero-fmt svg { flex: none; width: 0.9em; height: 0.9em; }
         .hero-fmt-if { display: block; font-size: 1rem; line-height: 1.4; color: var(--body); }
         .w-teams .sun .chip { background: #0B0F24; color: #FFFFFF; }
-        .w-teams .hero-prep { margin-top: 0.875rem; }
         @media (min-width: 901px) {
             .hero-fmts { margin-top: 0.875rem; }
             .hero-fmts li { padding: 0.5rem 0 0.55rem; }
@@ -1189,7 +1183,6 @@
         .w-teams .hero-team { font-size: var(--f-lead); }
         @media (min-width: 901px) {
             .w-leaders .hero-both { margin-top: 1.375rem; font-size: clamp(1.1875rem, 1.39vw, 1.25rem); }
-            .w-teams .hero-prep { margin-top: 0.75rem; }
         }
         @media (min-width: 901px) and (max-width: 960px) {
             .w-leaders .hero-left { padding-top: 2.25rem; padding-bottom: 2.25rem; }
@@ -1291,6 +1284,12 @@
             .longer-lead .nw { white-space: normal; }
         }
         .test-open { border-top: 1px solid var(--edge-ink); border-bottom: 0; }
+        @media (min-width: 901px) {
+            .hero-qs + .hero-both { margin-top: 1.625rem; font-size: min(1.5rem, calc(var(--hw) / 15.4)); }
+            .w-teams .hero-fmts { margin-top: 1.25rem; }
+            .w-teams .hero-fmts li { padding: 0.6rem 0 0.65rem; }
+            .w-teams .hero-how { margin-top: 0.875rem; }
+        }
         @media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }
 
     </style>
@@ -1364,7 +1363,6 @@
                             <li><a href="#two-days" class="hero-fmt"><span class="chip">2&nbsp;days</span> <span class="hero-fmt-name"><span class="nw">Product Concept</span> Hackathon</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M8 1.5v12M3.5 9 8 13.5 12.5 9"/></svg></a> <span class="hero-fmt-if">If&nbsp;we&nbsp;build <span class="nw">the&nbsp;product concepts first.</span></span></li>
                         </ul>
                         <p class="hero-how">We&nbsp;write and&nbsp;rehearse <span class="nw">each pitch together.</span></p>
-                        <p class="hero-prep"><b class="ph">No&nbsp;new slides to&nbsp;prepare.</b> <span class="ph">I&nbsp;read your decks and&nbsp;research <span class="nw">in&nbsp;advance.</span></span></p>
                         <p class="hero-go"><a href="#contact" class="btn">Discuss a&nbsp;Hackathon</a></p>
                     </div>
                     <p class="hero-meta meta"><span>Working across Asia &amp;&nbsp;Europe</span><span>English or&nbsp;French</span></p>
